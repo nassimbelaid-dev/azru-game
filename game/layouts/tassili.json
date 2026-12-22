@@ -1,14 +1,14 @@
 {
-  "b": 255,
+  "b": 18,
   "disableInputWhenNotFocused": true,
   "mangledName": "Tassili",
   "name": "Tassili",
-  "r": 247,
+  "r": 33,
   "renderer3DWorldScale": 100,
   "standardSortMethod": true,
   "stopSoundsOnStartup": true,
   "title": "",
-  "v": 249,
+  "v": 26,
   "uiSettings": {
     "grid": false,
     "gridType": "rectangular",

@@ -25,8 +25,8 @@
             },
             {
               "type": {
-                "value": "PlatformBehavior::PlatformerObjectBehavior::IsMovingEvenALittle",
-                "inverted": true
+                "inverted": true,
+                "value": "PlatformBehavior::PlatformerObjectBehavior::IsMovingEvenALittle"
               },
               "parameters": [
                 "Itri",
@@ -35,8 +35,8 @@
             },
             {
               "type": {
-                "value": "VarObjetTxt",
-                "inverted": true
+                "inverted": true,
+                "value": "VarObjetTxt"
               },
               "parameters": [
                 "Itri",
@@ -94,8 +94,8 @@
             },
             {
               "type": {
-                "value": "VarObjetTxt",
-                "inverted": true
+                "inverted": true,
+                "value": "VarObjetTxt"
               },
               "parameters": [
                 "Itri",
@@ -135,8 +135,8 @@
           "conditions": [
             {
               "type": {
-                "value": "PlatformBehavior::IsOnFloor",
-                "inverted": true
+                "inverted": true,
+                "value": "PlatformBehavior::IsOnFloor"
               },
               "parameters": [
                 "Itri",
@@ -154,8 +154,8 @@
             },
             {
               "type": {
-                "value": "PlatformBehavior::IsFalling",
-                "inverted": true
+                "inverted": true,
+                "value": "PlatformBehavior::IsFalling"
               },
               "parameters": [
                 "Itri",
@@ -164,8 +164,8 @@
             },
             {
               "type": {
-                "value": "VarObjetTxt",
-                "inverted": true
+                "inverted": true,
+                "value": "VarObjetTxt"
               },
               "parameters": [
                 "Itri",
@@ -205,8 +205,8 @@
           "conditions": [
             {
               "type": {
-                "value": "PlatformBehavior::IsOnFloor",
-                "inverted": true
+                "inverted": true,
+                "value": "PlatformBehavior::IsOnFloor"
               },
               "parameters": [
                 "Itri",
@@ -224,8 +224,8 @@
             },
             {
               "type": {
-                "value": "VarObjetTxt",
-                "inverted": true
+                "inverted": true,
+                "value": "VarObjetTxt"
               },
               "parameters": [
                 "Itri",

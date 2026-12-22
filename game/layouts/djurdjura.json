@@ -38,9 +38,69 @@
       "name": "Itri",
       "persistentUuid": "d599c257-24f4-4ff1-9488-15a7c669254a",
       "width": 350,
-      "x": 270,
-      "y": 600,
+      "x": 252,
+      "y": 599,
       "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 126,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "317c929f-2b96-4fee-95ce-36116f6d6d87",
+      "width": 529,
+      "x": 527,
+      "y": 493,
+      "zOrder": 3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 132,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "b1096802-1c36-4b94-a6e3-a1cca6bfc7a7",
+      "width": 395,
+      "x": 882,
+      "y": 407,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 232,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "b37a21eb-7518-4e9d-9b58-0492ec922cf1",
+      "width": 695,
+      "x": -1,
+      "y": 543,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 232,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "c1eff3cd-6fa6-4f96-bc4d-d9adaf97d1a1",
+      "width": 695,
+      "x": 1134,
+      "y": 543,
+      "zOrder": 6,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -422,6 +482,14 @@
     {
       "name": "Opacity",
       "type": "OpacityCapability::OpacityBehavior"
+    },
+    {
+      "name": "Platform",
+      "type": "PlatformBehavior::PlatformBehavior"
+    },
+    {
+      "name": "PlatformerObject",
+      "type": "PlatformBehavior::PlatformerObjectBehavior"
     },
     {
       "name": "Resizable",

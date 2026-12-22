@@ -368,7 +368,29 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "acceleration": 1800,
+          "canGoDownFromJumpthru": true,
+          "canGrabPlatforms": false,
+          "canGrabWithoutMoving": true,
+          "deceleration": 2200,
+          "gravity": 1500,
+          "ignoreDefaultControls": false,
+          "jumpSpeed": 650,
+          "jumpSustainTime": 0.1,
+          "ladderClimbingSpeed": 150,
+          "maxFallingSpeed": 900,
+          "maxSpeed": 300,
+          "name": "PlatformerObject",
+          "slopeMaxAngle": 60,
+          "type": "PlatformBehavior::PlatformerObjectBehavior",
+          "useLegacyTrajectory": false,
+          "useRepeatedJump": false,
+          "xGrabTolerance": 10,
+          "yGrabOffset": 0
+        }
+      ],
       "animations": [
         {
           "name": "Idle",
@@ -1833,6 +1855,7 @@
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
       "name": "GroundSprite",
+      "persistentUuid": "4b995079-fe30-46b6-852c-5bd175eec30a",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],

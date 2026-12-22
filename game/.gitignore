@@ -1,0 +1,16 @@
+# Sauvegardes automatiques GDevelop
+*.autosave
+
+# Exports et builds du jeu
+/exports/
+/build/
+/dist/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Configurations locales des éditeurs
+.vscode/
+.idea/

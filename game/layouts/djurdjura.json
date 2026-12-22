@@ -1,14 +1,14 @@
 {
-  "b": 255,
+  "b": 24,
   "disableInputWhenNotFocused": true,
   "mangledName": "Djurdjura",
   "name": "Djurdjura",
-  "r": 247,
+  "r": 44,
   "renderer3DWorldScale": 100,
   "standardSortMethod": true,
   "stopSoundsOnStartup": true,
   "title": "",
-  "v": 249,
+  "v": 61,
   "uiSettings": {
     "grid": false,
     "gridType": "rectangular",

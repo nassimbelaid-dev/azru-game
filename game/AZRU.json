@@ -2022,6 +2022,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/playerevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/cameraevents"
     }
   ],
   "externalEventsFolderStructure": {
@@ -2029,6 +2033,9 @@
     "children": [
       {
         "itemName": "PlayerEvents"
+      },
+      {
+        "itemName": "CameraEvents"
       }
     ]
   },

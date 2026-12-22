@@ -117,6 +117,13 @@
         "includeConfig": 0
       },
       "target": "PlayerEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "CameraEvents"
     }
   ],
   "layers": [

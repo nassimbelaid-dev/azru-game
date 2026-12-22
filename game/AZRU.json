@@ -131,6 +131,214 @@
         "name": "assets/characters/itri/idle/itri_idle_04.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/run/itri_run_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/run/itri_run_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/run/itri_run_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/run/itri_run_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/run/itri_run_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/run/itri_run_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/run/itri_run_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/run/itri_run_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/run/itri_run_05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/run/itri_run_05.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/run/itri_run_06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/run/itri_run_06.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/jump/itri_jump_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/jump/itri_jump_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/jump/itri_jump_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/jump/itri_jump_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/fall/itri_fall_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/fall/itri_fall_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/fall/itri_fall_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/fall/itri_fall_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/attack/itri_attack_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/attack/itri_attack_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/attack/itri_attack_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/attack/itri_attack_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/attack/itri_attack_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/attack/itri_attack_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/attack/itri_attack_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/attack/itri_attack_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/dash/itri_dash_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/dash/itri_dash_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/dash/itri_dash_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/dash/itri_dash_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/hurt/itri_hurt_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/hurt/itri_hurt_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/hurt/itri_hurt_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/hurt/itri_hurt_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/defeat/itri_defeat_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/defeat/itri_defeat_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/defeat/itri_defeat_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/defeat/itri_defeat_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/defeat/itri_defeat_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/defeat/itri_defeat_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/defeat/itri_defeat_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/defeat/itri_defeat_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/talk/itri_talk_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/talk/itri_talk_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/talk/itri_talk_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/talk/itri_talk_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/talk/itri_talk_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/talk/itri_talk_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/talk/itri_talk_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/talk/itri_talk_04.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -151,12 +359,1152 @@
           "useMultipleDirections": false,
           "directions": [
             {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
+              "looping": true,
+              "timeBetweenFrames": 0.3,
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
                   "image": "assets/characters/itri/idle/itri_idle_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/idle/itri_idle_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/idle/itri_idle_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/idle/itri_idle_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Run",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.09,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/run/itri_run_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/run/itri_run_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/run/itri_run_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/run/itri_run_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/run/itri_run_05.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/run/itri_run_06.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Jump",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.12,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/jump/itri_jump_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/jump/itri_jump_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fall",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/fall/itri_fall_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/fall/itri_fall_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Attack",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.1,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/attack/itri_attack_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/attack/itri_attack_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/attack/itri_attack_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/attack/itri_attack_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dash",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.1,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/dash/itri_dash_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/dash/itri_dash_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hurt",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/hurt/itri_hurt_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/hurt/itri_hurt_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Defeat",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/defeat/itri_defeat_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/defeat/itri_defeat_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/defeat/itri_defeat_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/defeat/itri_defeat_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Talk",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.25,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/talk/itri_talk_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/talk/itri_talk_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/talk/itri_talk_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/talk/itri_talk_04.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",

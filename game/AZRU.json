@@ -99,12 +99,111 @@
         "name": "assets/ui/azru_logo.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/idle/itri_idle_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/idle/itri_idle_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/idle/itri_idle_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/idle/itri_idle_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/idle/itri_idle_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/idle/itri_idle_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/characters/itri/idle/itri_idle_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/characters/itri/idle/itri_idle_04.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
-  "objects": [],
+  "objects": [
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Itri",
+      "persistentUuid": "453eb6ee-19c5-4bac-9421-712442605699",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/itri/idle/itri_idle_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 24,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 18
+                      },
+                      {
+                        "x": 253,
+                        "y": 642
+                      },
+                      {
+                        "x": 24,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "Itri"
+      }
+    ]
   },
   "objectsGroups": [],
   "variables": [

@@ -619,6 +619,38 @@
         "name": "assets/vfx/ancestral_wind.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/hazards/corrupted_rotor.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/hazards/corrupted_rotor.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hazards/corrupted_orb.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/hazards/corrupted_orb.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hazards/corruption_wave.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/hazards/corruption_wave.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hazards/danger_indicator.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/hazards/danger_indicator.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -3332,13 +3364,15 @@
       "variables": [
         {
           "name": "Restored",
+          "persistentUuid": "895a56fe-db62-4244-91c2-e281e84c73c1",
           "type": "boolean",
           "value": false
         },
         {
           "name": "UnlocksWind",
+          "persistentUuid": "1d859f39-9415-4086-99f1-177bc8f9b33f",
           "type": "boolean",
-          "value": false
+          "value": true
         }
       ],
       "effects": [],
@@ -3563,6 +3597,335 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CorruptedRotor",
+      "persistentUuid": "85f2e24d-b8d4-4a48-9a78-ea2384625eb8",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "1a6b002b-d265-4227-9472-a5e2ae445f04",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "HazardState",
+          "persistentUuid": "61cec4a1-4e79-4380-9653-d628b066ade5",
+          "type": "string",
+          "value": "Active"
+        },
+        {
+          "name": "RotationSpeed",
+          "persistentUuid": "a6d3b108-6855-4a64-930a-7832635d7601",
+          "type": "number",
+          "value": 120
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/hazards/corrupted_rotor.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 627
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 79,
+                        "y": 76
+                      },
+                      {
+                        "x": 1174,
+                        "y": 76
+                      },
+                      {
+                        "x": 1174,
+                        "y": 1178
+                      },
+                      {
+                        "x": 79,
+                        "y": 1178
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CorruptedOrb",
+      "persistentUuid": "94f69fa7-5108-48b0-bdff-609cd6ecddb4",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "d549d39f-cdca-462c-9b70-1081e8de5303",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "HazardState",
+          "persistentUuid": "5ca023ef-ea52-4133-85aa-ffc9bb5f0d09",
+          "type": "string",
+          "value": "Active"
+        },
+        {
+          "name": "OrbOriginX",
+          "persistentUuid": "0c7b2848-ea39-4e3e-b23c-d75cbd2fa9a0",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "TravelDistance",
+          "persistentUuid": "c4c88e5f-3e33-4e54-90b6-b47c62883316",
+          "type": "number",
+          "value": 160
+        },
+        {
+          "name": "TravelDuration",
+          "persistentUuid": "70fe3970-b12d-4c76-9727-6d714490dc01",
+          "type": "number",
+          "value": 1.5
+        },
+        {
+          "name": "OrbDirection",
+          "persistentUuid": "043ea5b4-3e19-4074-bada-391880346c42",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "Tween",
+          "type": "Tween::TweenBehavior"
+        }
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/hazards/corrupted_orb.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 627
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 292,
+                        "y": 310
+                      },
+                      {
+                        "x": 956,
+                        "y": 310
+                      },
+                      {
+                        "x": 956,
+                        "y": 951
+                      },
+                      {
+                        "x": 292,
+                        "y": 951
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CorruptionWave",
+      "persistentUuid": "efd22390-790f-4b02-add2-7baac60ebc21",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "5102df4b-d15c-42d1-a86d-b24aab1b39d0",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "HazardState",
+          "persistentUuid": "7699e0fe-7b01-42d5-b9f3-e98c779a25cf",
+          "type": "string",
+          "value": "Warning"
+        },
+        {
+          "name": "WarningDuration",
+          "persistentUuid": "57cd331f-2478-42c8-a468-1603c95ca385",
+          "type": "number",
+          "value": 0.8
+        },
+        {
+          "name": "ActiveDuration",
+          "persistentUuid": "78f7b1dd-1ade-4233-a204-90df0b319c0e",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "RestDuration",
+          "persistentUuid": "ae869e89-850e-4836-b499-93293f9c5b83",
+          "type": "number",
+          "value": 1.5
+        },
+        {
+          "name": "WaveWidth",
+          "persistentUuid": "499c3be8-dff0-486c-935b-0f3b1a5dd220",
+          "type": "number",
+          "value": 240
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Warning",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/hazards/danger_indicator.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 627
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 220,
+                        "y": 273
+                      },
+                      {
+                        "x": 1028,
+                        "y": 273
+                      },
+                      {
+                        "x": 1028,
+                        "y": 967
+                      },
+                      {
+                        "x": 220,
+                        "y": 967
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Active",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/hazards/corruption_wave.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 1086,
+                    "y": 362
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 220,
+                        "y": 273
+                      },
+                      {
+                        "x": 1028,
+                        "y": 273
+                      },
+                      {
+                        "x": 1028,
+                        "y": 967
+                      },
+                      {
+                        "x": 220,
+                        "y": 967
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -3604,6 +3967,15 @@
         "objectName": "StoneResonance"
       },
       {
+        "objectName": "CorruptedRotor"
+      },
+      {
+        "objectName": "CorruptedOrb"
+      },
+      {
+        "objectName": "CorruptionWave"
+      },
+      {
         "objectName": "AncestralWind"
       }
     ]
@@ -3624,31 +3996,37 @@
     },
     {
       "name": "Health",
+      "persistentUuid": "4f249c88-48e7-48ce-b44c-6d53b76414dc",
       "type": "number",
       "value": 5
     },
     {
       "name": "MaxHealth",
+      "persistentUuid": "6929d1c7-4f9e-4576-a740-15c1af1a4963",
       "type": "number",
       "value": 5
     },
     {
       "name": "WindUnlocked",
+      "persistentUuid": "d4d5be1c-836f-44fb-a1ad-b0f5414f08e7",
       "type": "boolean",
       "value": false
     },
     {
       "name": "MemoryDjurdjura",
+      "persistentUuid": "bb9f29a1-4480-4782-a4d7-32a4759ead3f",
       "type": "boolean",
       "value": false
     },
     {
       "name": "MemoryTassili",
+      "persistentUuid": "cad98ded-9fb7-4eed-b29d-a445e057405e",
       "type": "boolean",
       "value": false
     },
     {
       "name": "MemoryCitadelle",
+      "persistentUuid": "4d78cb9e-0f05-4534-863a-e41e9443fdfc",
       "type": "boolean",
       "value": false
     }
@@ -3733,6 +4111,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/powerevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/hazardevents"
     }
   ],
   "externalEventsFolderStructure": {
@@ -3755,6 +4137,9 @@
       },
       {
         "itemName": "PowerEvents"
+      },
+      {
+        "itemName": "HazardEvents"
       }
     ]
   },

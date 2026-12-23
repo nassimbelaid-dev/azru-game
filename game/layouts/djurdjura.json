@@ -80,6 +80,20 @@
           "name": "RestorationBridge"
         }
       ]
+    },
+    {
+      "name": "Hazards",
+      "objects": [
+        {
+          "name": "CorruptedRotor"
+        },
+        {
+          "name": "CorruptedOrb"
+        },
+        {
+          "name": "CorruptionWave"
+        }
+      ]
     }
   ],
   "variables": [
@@ -336,12 +350,19 @@
       "name": "RestorationStone",
       "persistentUuid": "cd02b49a-6865-41ba-84e1-b67723118650",
       "width": 444,
-      "x": 2801,
+      "x": 1030,
       "y": 189,
       "zOrder": 8,
       "numberProperties": [],
       "stringProperties": [],
-      "initialVariables": []
+      "initialVariables": [
+        {
+          "name": "UnlocksWind",
+          "persistentUuid": "1d859f39-9415-4086-99f1-177bc8f9b33f",
+          "type": "boolean",
+          "value": false
+        }
+      ]
     },
     {
       "angle": 0,
@@ -366,9 +387,54 @@
       "name": "GroundSprite",
       "persistentUuid": "f8699edb-2c8a-43bd-875d-1e403d95ab60",
       "width": 1422,
-      "x": 2248,
-      "y": 500,
+      "x": 2366,
+      "y": -24,
       "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 86.00000000000001,
+      "layer": "",
+      "name": "CorruptedRotor",
+      "persistentUuid": "732cf97e-a03d-4d26-8823-fc01557a662e",
+      "width": 86.00000000000001,
+      "x": 1006,
+      "y": 410,
+      "zOrder": 11,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 171,
+      "layer": "",
+      "name": "CorruptedOrb",
+      "persistentUuid": "348c7903-01c2-4b77-b7be-0a8759060596",
+      "width": 171,
+      "x": 1015,
+      "y": 187,
+      "zOrder": 12,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 148,
+      "layer": "",
+      "name": "CorruptionWave",
+      "persistentUuid": "527e1454-458e-461e-85be-0eb71f7f92ec",
+      "width": 144,
+      "x": 657,
+      "y": 407,
+      "zOrder": 13,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -743,20 +809,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 60,
-                        "y": 135
+                        "x": 55,
+                        "y": 180
                       },
                       {
-                        "x": 1660,
-                        "y": 135
+                        "x": 1440,
+                        "y": 180
                       },
                       {
-                        "x": 1660,
-                        "y": 575
+                        "x": 1440,
+                        "y": 580
                       },
                       {
-                        "x": 60,
-                        "y": 575
+                        "x": 55,
+                        "y": 580
                       }
                     ]
                   ]
@@ -809,6 +875,13 @@
         "includeConfig": 0
       },
       "target": "EnemyEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "HazardEvents"
     },
     {
       "type": "BuiltinCommonInstructions::Link",
@@ -1219,6 +1292,10 @@
     {
       "name": "Scale",
       "type": "ScalableCapability::ScalableBehavior"
+    },
+    {
+      "name": "Tween",
+      "type": "Tween::TweenBehavior"
     }
   ]
 }

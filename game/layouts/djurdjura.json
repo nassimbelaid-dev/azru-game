@@ -39,7 +39,7 @@
       "persistentUuid": "d599c257-24f4-4ff1-9488-15a7c669254a",
       "width": 350,
       "x": 252,
-      "y": 599,
+      "y": 602,
       "zOrder": 1,
       "numberProperties": [],
       "stringProperties": [],
@@ -53,8 +53,8 @@
       "name": "JumpThroughPlatform",
       "persistentUuid": "317c929f-2b96-4fee-95ce-36116f6d6d87",
       "width": 529,
-      "x": 527,
-      "y": 493,
+      "x": 1115,
+      "y": 325,
       "zOrder": 3,
       "numberProperties": [],
       "stringProperties": [],
@@ -68,8 +68,8 @@
       "name": "JumpThroughPlatform",
       "persistentUuid": "b1096802-1c36-4b94-a6e3-a1cca6bfc7a7",
       "width": 395,
-      "x": 882,
-      "y": 407,
+      "x": 1716,
+      "y": 206,
       "zOrder": 5,
       "numberProperties": [],
       "stringProperties": [],
@@ -83,7 +83,7 @@
       "name": "GroundSprite",
       "persistentUuid": "b37a21eb-7518-4e9d-9b58-0492ec922cf1",
       "width": 695,
-      "x": -1,
+      "x": 0,
       "y": 543,
       "zOrder": 6,
       "numberProperties": [],
@@ -98,17 +98,381 @@
       "name": "GroundSprite",
       "persistentUuid": "c1eff3cd-6fa6-4f96-bc4d-d9adaf97d1a1",
       "width": 695,
-      "x": 1134,
-      "y": 543,
+      "x": 685,
+      "y": 545,
       "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724,
+      "layer": "BG",
+      "name": "DjurdjuraMountains",
+      "persistentUuid": "09e2d08c-77d3-4b8e-bf7f-98f1df6398b8",
+      "width": 2172,
+      "x": 0,
+      "y": 0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724,
+      "layer": "BG_Near",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "804d6c73-24eb-456a-8dba-3a083945c653",
+      "width": 2172,
+      "x": 0,
+      "y": 0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724,
+      "layer": "BG_Near",
+      "name": "DjurdjuraVillage",
+      "persistentUuid": "0991e511-b68a-4b4e-9b70-a8d06b0ebc02",
+      "width": 2172,
+      "x": 33,
+      "y": 13,
+      "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 245,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "5df37aa5-f6f2-4d0f-a9d1-7b41d45a89f0",
+      "width": 490,
+      "x": -166,
+      "y": 498,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 245,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "31a1e2f4-d45c-4994-af01-d5f3dc718f3c",
+      "width": 490,
+      "x": 768,
+      "y": 542,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 232,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "73124656-252d-4d4a-95b7-fff61737a79e",
+      "width": 695,
+      "x": 1383,
+      "y": 547,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 320,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "c04a0207-0049-4509-8514-12787ba337ee",
+      "width": 640,
+      "x": 971,
+      "y": 493,
+      "zOrder": 0,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
     }
   ],
-  "objects": [],
+  "objects": [
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraMountains",
+      "persistentUuid": "ed6ec972-02cb-451a-b447-c07c84258c95",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/djurdjura/backgrounds/mountains.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 724
+                      },
+                      {
+                        "x": 0,
+                        "y": 724
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "28df908e-314b-47cd-a56e-b68be1d8ae9e",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/djurdjura/backgrounds/forest.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 217
+                      },
+                      {
+                        "x": 2172,
+                        "y": 217
+                      },
+                      {
+                        "x": 2172,
+                        "y": 724
+                      },
+                      {
+                        "x": 0,
+                        "y": 724
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraVillage",
+      "persistentUuid": "e764b8e5-2c10-4217-aa60-eed90c38efce",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/djurdjura/backgrounds/village.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 261
+                      },
+                      {
+                        "x": 2172,
+                        "y": 261
+                      },
+                      {
+                        "x": 2172,
+                        "y": 724
+                      },
+                      {
+                        "x": 0,
+                        "y": 724
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "02e168c2-0ac7-4a13-8ea9-97a09a7735ed",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/djurdjura/decorations/ferns.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 31,
+                        "y": 35
+                      },
+                      {
+                        "x": 1739,
+                        "y": 35
+                      },
+                      {
+                        "x": 1739,
+                        "y": 854
+                      },
+                      {
+                        "x": 31,
+                        "y": 854
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "DjurdjuraMountains"
+      },
+      {
+        "objectName": "DjurdjuraForest"
+      },
+      {
+        "objectName": "DjurdjuraVillage"
+      },
+      {
+        "objectName": "DjurdjuraFerns"
+      }
+    ]
   },
   "events": [
     {

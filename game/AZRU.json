@@ -355,6 +355,38 @@
         "name": "assets/environments/djurdjura/terrain/floating_platform.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/environments/djurdjura/backgrounds/mountains.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/djurdjura/backgrounds/mountains.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/djurdjura/backgrounds/forest.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/djurdjura/backgrounds/forest.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/djurdjura/backgrounds/village.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/djurdjura/backgrounds/village.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/djurdjura/decorations/ferns.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/djurdjura/decorations/ferns.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -369,6 +401,7 @@
       "variables": [
         {
           "name": "State",
+          "persistentUuid": "59159613-a63d-48ba-8ae8-d0717895b391",
           "type": "string",
           "value": "Idle"
         }
@@ -1953,11 +1986,13 @@
   "variables": [
     {
       "name": "Score",
+      "persistentUuid": "7e0f0ac0-8821-466e-a2e2-4bf16812b42a",
       "type": "number",
       "value": 0
     },
     {
       "name": "BestScore",
+      "persistentUuid": "e39e757b-e4a5-4f1d-aa5b-586cd688ffb6",
       "type": "number",
       "value": 0
     }

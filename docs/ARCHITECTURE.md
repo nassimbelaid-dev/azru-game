@@ -112,3 +112,42 @@ Les variables globales vivent pendant la session de jeu. BestScore nécessitera 
 Ont été vérifiés en binôme : ouverture et prévisualisation, sept scènes, six calques par chapitre, conversion multifichier, import d'une ressource et portabilité. Deux modifications distinctes, Djurdjura et Tassili, ont été intégrées par Pull Requests sans conflit de fusion. Une divergence de branche locale a été corrigée puis la version intégrée a été prévisualisée sur les deux ordinateurs.
 
 Ce test valide l'isolation des modifications de scènes ; il ne garantit pas la fusion automatique des modifications globales ou d'importations simultanées. Le gameplay et les critères d'exécution pédagogique restent à valider durant le MVP.
+
+## MVP.03 — Fondations techniques et personnage
+
+### Personnage principal
+
+- Objet global : `Itri`.
+- Neuf animations intégrées.
+- Sprites normalisés, points d'origine et masques de collision configurés.
+- Comportement natif `PlatformerObject`.
+- Variable d'objet `State` de type String, initialisée à `Idle`.
+
+### Terrain et plateformes
+
+- `Ground` : Tiled Sprite, comportement Platform.
+- `GroundSprite` : Sprite, comportement Platform.
+- `JumpThroughPlatform` : Sprite, comportement Jumpthru platform.
+
+### External Events
+
+- `PlayerEvents` : états Idle, Run, Jump et Fall, animations et orientation.
+- `CameraEvents` : suivi horizontal, cadrage et parallaxe.
+
+### Organisation graphique
+
+| Calque | Coefficient de défilement |
+|---|---:|
+| BG | 0,20 |
+| BG_Near | 0,50 |
+| Base Layer | 1,00 |
+| VFX | 1,00 |
+| FG | 1,10 |
+| UI | 0,00 |
+
+### Évolutions prévues
+
+- Définition des dimensions et limites définitives des niveaux.
+- Stabilisation du cadrage selon les besoins de chaque chapitre.
+- Réorganisation éventuelle des objets de terrain spécifiques aux scènes.
+- Implémentation du combat, des pouvoirs et des autres mécaniques de gameplay.

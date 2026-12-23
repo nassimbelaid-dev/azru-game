@@ -28,7 +28,73 @@
     "editorMode": "2d-editor"
   },
   "objectsGroups": [],
-  "variables": [],
+  "variables": [
+    {
+      "name": "TimeLimit",
+      "type": "number",
+      "value": 300
+    },
+    {
+      "name": "FragmentsRequired",
+      "type": "number",
+      "value": 3
+    },
+    {
+      "name": "NextScene",
+      "type": "string",
+      "value": "Tassili"
+    },
+    {
+      "name": "FallLimitY",
+      "type": "number",
+      "value": 1000
+    },
+    {
+      "name": "GameState",
+      "type": "string",
+      "value": "Playing"
+    },
+    {
+      "name": "FragmentsCollected",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "CheckpointX",
+      "type": "number",
+      "value": 252
+    },
+    {
+      "name": "CheckpointY",
+      "type": "number",
+      "value": 602
+    },
+    {
+      "name": "DamageRequest",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "HealRequest",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "FallRequested",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "RespawnRequested",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "InteractionConsumed",
+      "type": "boolean",
+      "value": false
+    }
+  ],
   "instances": [
     {
       "angle": 0,

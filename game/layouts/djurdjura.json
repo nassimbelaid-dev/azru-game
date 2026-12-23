@@ -52,6 +52,14 @@
           "name": "GroundSprite"
         }
       ]
+    },
+    {
+      "name": "Enemies",
+      "objects": [
+        {
+          "name": "CombatTarget"
+        }
+      ]
     }
   ],
   "variables": [
@@ -560,6 +568,78 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CombatTarget",
+      "persistentUuid": "acbc2fa1-169f-4dce-9d47-51cf22011d97",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "EnemyHealth",
+          "type": "number",
+          "value": 3
+        },
+        {
+          "name": "LastHitAttackId",
+          "type": "number",
+          "value": -1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/idle/stone_guardian_idle_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 17
+                      },
+                      {
+                        "x": 286,
+                        "y": 17
+                      },
+                      {
+                        "x": 286,
+                        "y": 559
+                      },
+                      {
+                        "x": 16,
+                        "y": 559
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -576,6 +656,9 @@
       },
       {
         "objectName": "DjurdjuraFerns"
+      },
+      {
+        "objectName": "CombatTarget"
       }
     ]
   },
@@ -586,6 +669,13 @@
         "includeConfig": 0
       },
       "target": "GameSessionEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "CombatEvents"
     },
     {
       "type": "BuiltinCommonInstructions::Link",

@@ -15,22 +15,48 @@
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
-              "type": {"value": "StringVariable"},
-              "parameters": ["GameState", "=", "\"Playing\""]
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
             },
             {
-              "type": {"value": "BooleanObjectVariable"},
-              "parameters": ["Itri", "Invulnerable", "True", ""]
+              "type": {
+                "value": "BooleanObjectVariable"
+              },
+              "parameters": [
+                "Itri",
+                "Invulnerable",
+                "True",
+                ""
+              ]
             },
             {
-              "type": {"value": "CompareObjectTimer"},
-              "parameters": ["Itri", "\"invulnerability\"", ">=", "1.2"]
+              "type": {
+                "value": "CompareObjectTimer"
+              },
+              "parameters": [
+                "Itri",
+                "\"invulnerability\"",
+                ">=",
+                "1.2"
+              ]
             }
           ],
           "actions": [
             {
-              "type": {"value": "SetObjectVariableAsBoolean"},
-              "parameters": ["Itri", "Invulnerable", "False"]
+              "type": {
+                "value": "SetObjectVariableAsBoolean"
+              },
+              "parameters": [
+                "Itri",
+                "Invulnerable",
+                "False"
+              ]
             }
           ]
         },
@@ -38,34 +64,76 @@
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
-              "type": {"value": "StringVariable"},
-              "parameters": ["GameState", "=", "\"Playing\""]
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
             },
             {
-              "type": {"value": "NumberVariable"},
-              "parameters": ["Health", ">", "0"]
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Health",
+                ">",
+                "0"
+              ]
             },
             {
-              "type": {"value": "NumberVariable"},
-              "parameters": ["DamageRequest", ">", "0"]
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "DamageRequest",
+                ">",
+                "0"
+              ]
             },
             {
-              "type": {"value": "BooleanObjectVariable"},
-              "parameters": ["Itri", "Invulnerable", "False", ""]
+              "type": {
+                "value": "BooleanObjectVariable"
+              },
+              "parameters": [
+                "Itri",
+                "Invulnerable",
+                "False",
+                ""
+              ]
             }
           ],
           "actions": [
             {
-              "type": {"value": "SetNumberVariable"},
-              "parameters": ["Health", "=", "max(0, Health - DamageRequest)"]
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Health",
+                "=",
+                "max(0, Health - DamageRequest)"
+              ]
             },
             {
-              "type": {"value": "SetObjectVariableAsBoolean"},
-              "parameters": ["Itri", "Invulnerable", "True"]
+              "type": {
+                "value": "SetObjectVariableAsBoolean"
+              },
+              "parameters": [
+                "Itri",
+                "Invulnerable",
+                "True"
+              ]
             },
             {
-              "type": {"value": "ResetObjectTimer"},
-              "parameters": ["Itri", "\"invulnerability\""]
+              "type": {
+                "value": "ResetObjectTimer"
+              },
+              "parameters": [
+                "Itri",
+                "\"invulnerability\""
+              ]
             }
           ],
           "events": [
@@ -73,20 +141,38 @@
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
-                  "type": {"value": "NumberVariable"},
-                  "parameters": ["Health", ">", "0"]
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Health",
+                    ">",
+                    "0"
+                  ]
                 }
               ],
               "actions": [
                 {
-                  "type": {"value": "ModVarObjetTxt"},
-                  "parameters": ["Itri", "State", "=", "\"Hurt\""]
+                  "type": {
+                    "value": "ModVarObjetTxt"
+                  },
+                  "parameters": [
+                    "Itri",
+                    "State",
+                    "=",
+                    "\"Hurt\""
+                  ]
                 },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
-                  "parameters": ["Itri", "Animation", "=", "\"Hurt\""]
+                  "parameters": [
+                    "Itri",
+                    "Animation",
+                    "=",
+                    "\"Hurt\""
+                  ]
                 }
               ]
             }
@@ -96,14 +182,26 @@
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
-              "type": {"value": "NumberVariable"},
-              "parameters": ["DamageRequest", ">", "0"]
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "DamageRequest",
+                ">",
+                "0"
+              ]
             }
           ],
           "actions": [
             {
-              "type": {"value": "SetNumberVariable"},
-              "parameters": ["DamageRequest", "=", "0"]
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "DamageRequest",
+                "=",
+                "0"
+              ]
             }
           ]
         },
@@ -111,44 +209,96 @@
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
-              "type": {"value": "StringVariable"},
-              "parameters": ["GameState", "=", "\"Playing\""]
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
             },
             {
-              "type": {"value": "NumberVariable"},
-              "parameters": ["Health", "<=", "0"]
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Health",
+                "<=",
+                "0"
+              ]
             }
           ],
           "actions": [
             {
-              "type": {"value": "SetNumberVariable"},
-              "parameters": ["Health", "=", "0"]
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Health",
+                "=",
+                "0"
+              ]
             },
             {
-              "type": {"value": "SetStringVariable"},
-              "parameters": ["GameState", "=", "\"Defeat\""]
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Defeat\""
+              ]
             },
             {
-              "type": {"value": "ModVarObjetTxt"},
-              "parameters": ["Itri", "State", "=", "\"Defeat\""]
+              "type": {
+                "value": "ModVarObjetTxt"
+              },
+              "parameters": [
+                "Itri",
+                "State",
+                "=",
+                "\"Defeat\""
+              ]
             },
             {
-              "type": {"value": "SetObjectVariableAsBoolean"},
-              "parameters": ["Itri", "Invulnerable", "False"]
+              "type": {
+                "value": "SetObjectVariableAsBoolean"
+              },
+              "parameters": [
+                "Itri",
+                "Invulnerable",
+                "False"
+              ]
             },
             {
-              "type": {"value": "ActivateBehavior"},
-              "parameters": ["Itri", "PlatformerObject", "no"]
+              "type": {
+                "value": "ActivateBehavior"
+              },
+              "parameters": [
+                "Itri",
+                "PlatformerObject",
+                "no"
+              ]
             },
             {
-              "type": {"value": "ClearForces"},
-              "parameters": ["Itri"]
+              "type": {
+                "value": "ClearForces"
+              },
+              "parameters": [
+                "Itri"
+              ]
             },
             {
               "type": {
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
-              "parameters": ["Itri", "Animation", "=", "\"Defeat\""]
+              "parameters": [
+                "Itri",
+                "Animation",
+                "=",
+                "\"Defeat\""
+              ]
             }
           ]
         },
@@ -156,22 +306,46 @@
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
-              "type": {"value": "StringVariable"},
-              "parameters": ["GameState", "=", "\"Playing\""]
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
             },
             {
-              "type": {"value": "NumberVariable"},
-              "parameters": ["Health", ">", "0"]
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Health",
+                ">",
+                "0"
+              ]
             },
             {
-              "type": {"value": "NumberVariable"},
-              "parameters": ["HealRequest", ">", "0"]
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "HealRequest",
+                ">",
+                "0"
+              ]
             }
           ],
           "actions": [
             {
-              "type": {"value": "SetNumberVariable"},
-              "parameters": ["Health", "=", "min(MaxHealth, Health + HealRequest)"]
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Health",
+                "=",
+                "min(MaxHealth, Health + HealRequest)"
+              ]
             }
           ]
         },
@@ -179,14 +353,26 @@
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
-              "type": {"value": "NumberVariable"},
-              "parameters": ["HealRequest", ">", "0"]
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "HealRequest",
+                ">",
+                "0"
+              ]
             }
           ],
           "actions": [
             {
-              "type": {"value": "SetNumberVariable"},
-              "parameters": ["HealRequest", "=", "0"]
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "HealRequest",
+                "=",
+                "0"
+              ]
             }
           ]
         },
@@ -194,30 +380,58 @@
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
-              "type": {"value": "StringVariable"},
-              "parameters": ["GameState", "=", "\"Playing\""]
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
             },
             {
-              "type": {"value": "VarObjetTxt"},
-              "parameters": ["Itri", "State", "=", "\"Hurt\""]
+              "type": {
+                "value": "VarObjetTxt"
+              },
+              "parameters": [
+                "Itri",
+                "State",
+                "=",
+                "\"Hurt\""
+              ]
             },
             {
               "type": {
                 "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
               },
-              "parameters": ["Itri", "Animation"]
+              "parameters": [
+                "Itri",
+                "Animation"
+              ]
             }
           ],
           "actions": [
             {
-              "type": {"value": "ModVarObjetTxt"},
-              "parameters": ["Itri", "State", "=", "\"Idle\""]
+              "type": {
+                "value": "ModVarObjetTxt"
+              },
+              "parameters": [
+                "Itri",
+                "State",
+                "=",
+                "\"Idle\""
+              ]
             },
             {
               "type": {
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
-              "parameters": ["Itri", "Animation", "=", "\"Idle\""]
+              "parameters": [
+                "Itri",
+                "Animation",
+                "=",
+                "\"Idle\""
+              ]
             }
           ]
         },
@@ -225,28 +439,56 @@
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
-              "type": {"value": "StringVariable"},
-              "parameters": ["GameState", "=", "\"Defeat\""]
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Defeat\""
+              ]
             },
             {
-              "type": {"value": "VarObjetTxt"},
-              "parameters": ["Itri", "State", "=", "\"Defeat\""]
+              "type": {
+                "value": "VarObjetTxt"
+              },
+              "parameters": [
+                "Itri",
+                "State",
+                "=",
+                "\"Defeat\""
+              ]
             },
             {
               "type": {
                 "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
               },
-              "parameters": ["Itri", "Animation"]
+              "parameters": [
+                "Itri",
+                "Animation"
+              ]
             }
           ],
           "actions": [
             {
-              "type": {"value": "SetStringVariable"},
-              "parameters": ["GameState", "=", "\"Transition\""]
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Transition\""
+              ]
             },
             {
-              "type": {"value": "Scene"},
-              "parameters": ["", "\"GameOver\"", "no"]
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"GameOver\"",
+                "no"
+              ]
             }
           ]
         }

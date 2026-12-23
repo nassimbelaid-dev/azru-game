@@ -347,6 +347,17 @@
                     },
                     {
                       "type": {
+                        "value": "ModVarObjetTxt"
+                      },
+                      "parameters": [
+                        "Enemies",
+                        "EnemyState",
+                        "=",
+                        "\"Hit\""
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "Create"
                       },
                       "parameters": [
@@ -498,45 +509,6 @@
               },
               "parameters": [
                 "AttackImpact",
-                ""
-              ]
-            }
-          ]
-        }
-      ],
-      "parameters": []
-    },
-    {
-      "colorB": 100,
-      "colorG": 100,
-      "colorR": 220,
-      "creationTime": 0,
-      "name": "Combat — Temporary Target",
-      "source": "",
-      "type": "BuiltinCommonInstructions::Group",
-      "events": [
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "VarObjet"
-              },
-              "parameters": [
-                "CombatTarget",
-                "EnemyHealth",
-                "<=",
-                "0"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "Delete"
-              },
-              "parameters": [
-                "CombatTarget",
                 ""
               ]
             }

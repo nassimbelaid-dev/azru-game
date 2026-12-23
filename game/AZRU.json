@@ -413,11 +413,13 @@
         },
         {
           "name": "Invulnerable",
+          "persistentUuid": "5ab86d48-1649-443e-ac6c-6dfe182f4988",
           "type": "boolean",
           "value": false
         },
         {
           "name": "AttackId",
+          "persistentUuid": "4b6d8d3e-d4ef-400f-9341-6394410d6b61",
           "type": "number",
           "value": 0
         }

@@ -27,70 +27,109 @@
     "gameEditorMode": "instances-editor",
     "editorMode": "2d-editor"
   },
-  "objectsGroups": [],
+  "objectsGroups": [
+    {
+      "name": "Platforms",
+      "objects": [
+        {
+          "name": "Ground"
+        },
+        {
+          "name": "GroundSprite"
+        },
+        {
+          "name": "JumpThroughPlatform"
+        }
+      ]
+    },
+    {
+      "name": "SolidPlatforms",
+      "objects": [
+        {
+          "name": "Ground"
+        },
+        {
+          "name": "GroundSprite"
+        }
+      ]
+    }
+  ],
   "variables": [
     {
       "name": "TimeLimit",
+      "persistentUuid": "bc56f7a4-9860-4e92-b976-954971f3dfca",
       "type": "number",
       "value": 300
     },
     {
       "name": "FragmentsRequired",
+      "persistentUuid": "47e441df-9810-439d-9871-70df31b54076",
       "type": "number",
       "value": 3
     },
     {
       "name": "NextScene",
+      "persistentUuid": "06617831-5f40-4d8c-8aa8-5d4f1d7777eb",
       "type": "string",
       "value": "Tassili"
     },
     {
       "name": "FallLimitY",
+      "persistentUuid": "3b51353a-877a-459b-92bf-4493aae8b5b1",
       "type": "number",
       "value": 1000
     },
     {
       "name": "GameState",
+      "persistentUuid": "3e1a1c93-b95e-4c31-ad82-997a5571c470",
       "type": "string",
       "value": "Playing"
     },
     {
       "name": "FragmentsCollected",
+      "persistentUuid": "9c212fd1-0b43-4538-8fcb-f84c70e38830",
       "type": "number",
       "value": 0
     },
     {
       "name": "CheckpointX",
+      "persistentUuid": "13b45c2c-1127-4b9b-8388-d47974b47df4",
       "type": "number",
       "value": 252
     },
     {
       "name": "CheckpointY",
+      "persistentUuid": "cc8a1254-6df8-498e-9f83-569d0a2761d3",
       "type": "number",
       "value": 602
     },
     {
       "name": "DamageRequest",
+      "persistentUuid": "41ebcbce-11d6-4164-b291-3d2f8b8905cd",
       "type": "number",
       "value": 0
     },
     {
       "name": "HealRequest",
+      "persistentUuid": "730309d2-067a-4aeb-8ab0-3b1e5338c596",
       "type": "number",
       "value": 0
     },
     {
       "name": "FallRequested",
+      "persistentUuid": "1f376815-1605-401e-8f99-9afc64ffec24",
       "type": "boolean",
       "value": false
     },
     {
       "name": "RespawnRequested",
+      "persistentUuid": "2614324a-f3b5-4a59-a941-5ea5ed7683dd",
       "type": "boolean",
       "value": false
     },
     {
       "name": "InteractionConsumed",
+      "persistentUuid": "3032db4e-4443-4e26-814a-14aa9e4ffeec",
       "type": "boolean",
       "value": false
     }

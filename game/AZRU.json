@@ -93,14 +93,6 @@
   "resources": {
     "resources": [
       {
-        "file": "assets/ui/azru_logo.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/ui/azru_logo.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
         "file": "assets/characters/itri/idle/itri_idle_01.png",
         "kind": "image",
         "metadata": "",
@@ -387,6 +379,14 @@
         "name": "assets/environments/djurdjura/decorations/ferns.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/branding/azru_logo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/branding/azru_logo.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -404,6 +404,24 @@
           "persistentUuid": "59159613-a63d-48ba-8ae8-d0717895b391",
           "type": "string",
           "value": "Idle"
+        },
+        {
+          "name": "Facing",
+          "persistentUuid": "6e82974d-1ee9-4784-bee4-68b578fb8459",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "Invulnerable",
+          "persistentUuid": "5ab86d48-1649-443e-ac6c-6dfe182f4988",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "AttackId",
+          "persistentUuid": "4b6d8d3e-d4ef-400f-9341-6394410d6b61",
+          "type": "number",
+          "value": 0
         }
       ],
       "effects": [],
@@ -1995,6 +2013,36 @@
       "persistentUuid": "e39e757b-e4a5-4f1d-aa5b-586cd688ffb6",
       "type": "number",
       "value": 0
+    },
+    {
+      "name": "Health",
+      "type": "number",
+      "value": 5
+    },
+    {
+      "name": "MaxHealth",
+      "type": "number",
+      "value": 5
+    },
+    {
+      "name": "WindUnlocked",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "MemoryDjurdjura",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "MemoryTassili",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "MemoryCitadelle",
+      "type": "boolean",
+      "value": false
     }
   ],
   "layouts": [
@@ -2061,6 +2109,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/cameraevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/gamesessionevents"
     }
   ],
   "externalEventsFolderStructure": {
@@ -2071,6 +2123,9 @@
       },
       {
         "itemName": "CameraEvents"
+      },
+      {
+        "itemName": "GameSessionEvents"
       }
     ]
   },

@@ -4,7 +4,7 @@
 
 | Élément | Configuration |
 |---|---|
-| Moteur | GDevelop Desktop 5.6.289 |
+| Moteur | GDevelop Desktop 5.7.290 |
 | Plateforme cible | Ordinateur, jeu 2D à défilement horizontal |
 | Résolution | 1280 × 720, ratio 16:9 |
 | Redimensionnement | Résolution logique fixe |
@@ -151,3 +151,107 @@ Ce test valide l'isolation des modifications de scènes ; il ne garantit pas la 
 - Stabilisation du cadrage selon les besoins de chaque chapitre.
 - Réorganisation éventuelle des objets de terrain spécifiques aux scènes.
 - Implémentation du combat, des pouvoirs et des autres mécaniques de gameplay.
+
+## MVP.04.01 — Préparation des mécaniques communes
+
+### Variables globales
+
+| Variable | Type | Valeur initiale |
+|---|---|---|
+| Score | Number | 0 |
+| BestScore | Number | 0 |
+| Health | Number | 5 |
+| MaxHealth | Number | 5 |
+| WindUnlocked | Boolean | False |
+| MemoryDjurdjura | Boolean | False |
+| MemoryTassili | Boolean | False |
+| MemoryCitadelle | Boolean | False |
+
+### Variables de scène
+
+| Variable | Type | Valeur initiale (Djurdjura) |
+|---|---|---|
+| GameState | String | Playing |
+| TimeLimit | Number | 300 |
+| FragmentsRequired | Number | 3 |
+| FragmentsCollected | Number | 0 |
+| NextScene | String | Tassili |
+| CheckpointX | Number | 252 |
+| CheckpointY | Number | 602 |
+| FallLimitY | Number | 1000 |
+| DamageRequest | Number | 0 |
+| HealRequest | Number | 0 |
+| FallRequested | Boolean | False |
+| RespawnRequested | Boolean | False |
+| InteractionConsumed | Boolean | False |
+
+### Variables de l'objet Itri
+
+| Variable | Type | Valeur initiale |
+|---|---|---|
+| State | String | Idle |
+| Facing | Number | 1 |
+| Invulnerable | Boolean | False |
+| AttackId | Number | 0 |
+
+### Groupes d'objets
+
+- Platforms : Ground, GroundSprite, JumpThroughPlatform.
+- SolidPlatforms : Ground, GroundSprite.
+- Les groupes de terrain sont propres à chaque chapitre.
+
+### External Events
+
+- GameSessionEvents : initialisation du chapitre et contrôle
+  commun des interactions.
+- PlayerEvents : états, animations et orientation d'Itri.
+- CameraEvents : suivi du joueur et parallaxe.
+
+Ordre actuel des liens dans Djurdjura :
+
+1. GameSessionEvents
+2. PlayerEvents
+3. CameraEvents
+
+Les autres feuilles d'événements seront créées progressivement
+lors de l'implémentation des mécaniques correspondantes.
+
+### Gestion des états d'Itri
+
+États de locomotion : Idle, Run, Jump, Fall.
+
+États prioritaires réservés : Attack, Dash, Hurt, Talk, Defeat.
+
+Les événements de locomotion et d'orientation sont exécutés
+uniquement lorsque GameState vaut Playing et qu'Itri se trouve
+dans un état de locomotion.
+
+Convention d'orientation :
+- Facing = -1 : gauche.
+- Facing = 1 : droite.
+
+### Communication entre les systèmes
+
+- DamageRequest : demande de dégâts.
+- HealRequest : demande de soins.
+- FallRequested : détection d'une chute.
+- RespawnRequested : demande de réapparition.
+- InteractionConsumed : verrou commun des interactions avec E.
+
+La gestion de la santé sera centralisée dans PlayerEvents.
+Les autres systèmes transmettront leurs demandes sans modifier
+directement Health.
+
+Le verrou d'interaction est libéré lorsque E n'est plus maintenue.
+
+### Initialisation du chapitre
+
+GameSessionEvents initialise les données de scène et capture
+automatiquement la position initiale d'Itri comme checkpoint.
+
+Les données globales ne sont pas réinitialisées au début
+d'un chapitre.
+
+Le combat, les pouvoirs, les ennemis, les collectibles,
+les chronomètres et les transitions seront implémentés
+dans les prochaines étapes de MVP.04.

@@ -10,74 +10,75 @@
       "name": "Camera — Player Following",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
-      "events": [],
-      "parameters": []
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [],
-      "actions": [
+      "events": [
         {
-          "type": {
-            "value": "CenterCameraOnObject"
-          },
-          "parameters": [
-            "",
-            "Itri",
-            "no",
-            "",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetCameraCenterX"
-          },
-          "parameters": [
-            "",
-            "=",
-            "max(CameraCenterX(\"\",0), CameraWidth(\"\",0)/2)",
-            "",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetCameraCenterY"
-          },
-          "parameters": [
-            "",
-            "=",
-            "CameraHeight(\"\",0)/2",
-            "",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetCameraCenterX"
-          },
-          "parameters": [
-            "",
-            "=",
-            "CameraCenterX(\"\",0)",
-            "\"VFX\"",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetCameraCenterY"
-          },
-          "parameters": [
-            "",
-            "=",
-            "CameraCenterY(\"\",0)",
-            "\"VFX\"",
-            ""
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "CenterCameraOnObject"
+              },
+              "parameters": [
+                "",
+                "Itri",
+                "no",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "max(CameraCenterX(\"\",0), CameraWidth(\"\",0)/2)",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraHeight(\"\",0)/2",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraCenterX(\"\",0)",
+                "\"VFX\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraCenterY(\"\",0)",
+                "\"VFX\"",
+                ""
+              ]
+            }
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "colorB": 228,
@@ -87,86 +88,87 @@
       "name": "Camera — Parallax",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
-      "events": [],
-      "parameters": []
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [],
-      "actions": [
+      "events": [
         {
-          "type": {
-            "value": "SetCameraCenterX"
-          },
-          "parameters": [
-            "",
-            "=",
-            "CameraWidth(\"BG\",0)/2 + max(0, CameraCenterX(\"\",0)-CameraWidth(\"\",0)/2)*0.2",
-            "\"BG\"",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetCameraCenterY"
-          },
-          "parameters": [
-            "",
-            "=",
-            "CameraHeight(\"BG\",0)/2",
-            "\"BG\"",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetCameraCenterX"
-          },
-          "parameters": [
-            "",
-            "=",
-            "CameraWidth(\"BG_Near\",0)/2 + max(0, CameraCenterX(\"\",0)-CameraWidth(\"\",0)/2)*0.5",
-            "\"BG_Near\"",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetCameraCenterY"
-          },
-          "parameters": [
-            "",
-            "=",
-            "CameraHeight(\"BG_Near\",0)/2",
-            "\"BG_Near\"",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetCameraCenterX"
-          },
-          "parameters": [
-            "",
-            "=",
-            "CameraWidth(\"FG\",0)/2 + (CameraCenterX(\"\",0)-CameraWidth(\"\",0)/2)*1.1",
-            "\"FG\"",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetCameraCenterY"
-          },
-          "parameters": [
-            "",
-            "=",
-            "CameraCenterY(\"\",0)",
-            "\"FG\"",
-            ""
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraWidth(\"BG\",0)/2 + max(0, CameraCenterX(\"\",0)-CameraWidth(\"\",0)/2)*0.2",
+                "\"BG\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraHeight(\"BG\",0)/2",
+                "\"BG\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraWidth(\"BG_Near\",0)/2 + max(0, CameraCenterX(\"\",0)-CameraWidth(\"\",0)/2)*0.5",
+                "\"BG_Near\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraHeight(\"BG_Near\",0)/2",
+                "\"BG_Near\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraWidth(\"FG\",0)/2 + (CameraCenterX(\"\",0)-CameraWidth(\"\",0)/2)*1.1",
+                "\"FG\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraCenterY(\"\",0)",
+                "\"FG\"",
+                ""
+              ]
+            }
           ]
         }
-      ]
+      ],
+      "parameters": []
     }
   ]
 }

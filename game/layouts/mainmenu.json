@@ -52,7 +52,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/ui/azru_logo.png",
+                  "image": "assets/ui/branding/azru_logo.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",

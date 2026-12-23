@@ -2109,6 +2109,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/cameraevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/gamesessionevents"
     }
   ],
   "externalEventsFolderStructure": {
@@ -2119,6 +2123,9 @@
       },
       {
         "itemName": "CameraEvents"
+      },
+      {
+        "itemName": "GameSessionEvents"
       }
     ]
   },

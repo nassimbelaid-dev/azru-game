@@ -20,9 +20,17 @@ Si le dépôt est déjà cloné, fermer GDevelop, se placer sur `main` avec `git
 
 La résolution logique est de 1280 × 720 (16:9), le moteur utilise le mode de sauvegarde multifichier et les ressources sont conservées localement dans `game/assets/`.
 
+
 ## État du projet
 
-MVP.01 — socle technique : sept scènes, six calques dans chacun des trois chapitres, ressources portables, variables Score et BestScore, workflow Git collaboratif testé. Le gameplay, les transitions, les sauvegardes de progression et le contenu des niveaux restent à implémenter.
+- MVP.01 — Initialisation et architecture technique : terminé.
+- MVP.02 — Préparation des ressources graphiques : terminé.
+- MVP.03 — Fondations techniques et personnage : terminé.
+- MVP.04.01 — Préparation technique commune : terminée après
+  validation et intégration.
+- MVP.04 — Mécaniques et systèmes communs : en cours.
+
+Version de référence : GDevelop Desktop 5.7.290.
 
 ## Documentation
 

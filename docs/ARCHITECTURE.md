@@ -4,7 +4,7 @@
 
 | Élément | Configuration |
 |---|---|
-| Moteur | GDevelop Desktop 5.6.289 |
+| Moteur | GDevelop Desktop 5.7.290 |
 | Plateforme cible | Ordinateur, jeu 2D à défilement horizontal |
 | Résolution | 1280 × 720, ratio 16:9 |
 | Redimensionnement | Résolution logique fixe |

@@ -4,7 +4,7 @@ Jeu original de plateforme, réflexion et action-aventure 2D à défilement hori
 
 ## Démarrage
 
-- GDevelop Desktop **5.6.289** (même version pour les deux membres).
+- GDevelop Desktop **5.7.290** (même version pour les deux membres).
 - Git et accès au dépôt GitHub privé `azru-game`.
 
 ```powershell

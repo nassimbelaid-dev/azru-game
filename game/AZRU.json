@@ -387,6 +387,270 @@
         "name": "assets/ui/branding/azru_logo.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/vfx/impact.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/vfx/impact.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/idle/stone_guardian_idle_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/idle/stone_guardian_idle_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/idle/stone_guardian_idle_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/idle/stone_guardian_idle_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/idle/stone_guardian_idle_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/idle/stone_guardian_idle_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/idle/stone_guardian_idle_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/idle/stone_guardian_idle_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/walk/stone_guardian_walk_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/walk/stone_guardian_walk_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/walk/stone_guardian_walk_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/walk/stone_guardian_walk_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/walk/stone_guardian_walk_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/walk/stone_guardian_walk_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/walk/stone_guardian_walk_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/walk/stone_guardian_walk_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/purify/stone_guardian_purify_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/purify/stone_guardian_purify_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/purify/stone_guardian_purify_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/purify/stone_guardian_purify_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/purify/stone_guardian_purify_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/purify/stone_guardian_purify_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/stone_guardian/purify/stone_guardian_purify_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/stone_guardian/purify/stone_guardian_purify_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/fly/flying_spirit_fly_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/fly/flying_spirit_fly_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/fly/flying_spirit_fly_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/fly/flying_spirit_fly_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/fly/flying_spirit_fly_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/fly/flying_spirit_fly_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/fly/flying_spirit_fly_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/fly/flying_spirit_fly_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/hurt/flying_spirit_hurt_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/hurt/flying_spirit_hurt_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/hurt/flying_spirit_hurt_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/hurt/flying_spirit_hurt_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/purify/flying_spirit_purify_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/purify/flying_spirit_purify_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/purify/flying_spirit_purify_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/purify/flying_spirit_purify_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/purify/flying_spirit_purify_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/purify/flying_spirit_purify_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/flying_spirit/purify/flying_spirit_purify_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/flying_spirit/purify/flying_spirit_purify_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/ancestral_stones/restoration_stone_inactive.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/ancestral_stones/restoration_stone_inactive.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/ancestral_stones/restoration_stone_active.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/ancestral_stones/restoration_stone_active.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/bridges/destroyed_bridge.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/bridges/destroyed_bridge.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/djurdjura/decorations/ancient_bridge.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/djurdjura/decorations/ancient_bridge.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/stone_resonance.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/vfx/stone_resonance.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/ancestral_wind.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/vfx/ancestral_wind.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hazards/corrupted_rotor.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/hazards/corrupted_rotor.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hazards/corrupted_orb.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/hazards/corrupted_orb.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hazards/corruption_wave.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/hazards/corruption_wave.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hazards/danger_indicator.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/hazards/danger_indicator.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -422,6 +686,36 @@
           "persistentUuid": "4b6d8d3e-d4ef-400f-9341-6394410d6b61",
           "type": "number",
           "value": 0
+        },
+        {
+          "name": "DashActive",
+          "persistentUuid": "933d6f69-45de-4c90-b23c-d420a33865c9",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "DashSpeed",
+          "persistentUuid": "57771232-649f-48b3-beb6-64c84ba167c7",
+          "type": "number",
+          "value": 850
+        },
+        {
+          "name": "DashDuration",
+          "persistentUuid": "a30de149-9e50-44dc-a2c5-9928a1da7598",
+          "type": "number",
+          "value": 0.2
+        },
+        {
+          "name": "DashCooldown",
+          "persistentUuid": "abaecb53-b072-46d1-9763-a75ba716423a",
+          "type": "number",
+          "value": 0.9
+        },
+        {
+          "name": "NormalMaxSpeed",
+          "persistentUuid": "41b61572-0d5a-47c4-91b9-1b9a3155258d",
+          "type": "number",
+          "value": 300
         }
       ],
       "effects": [],
@@ -429,13 +723,13 @@
         {
           "name": "PlatformerObject",
           "type": "PlatformBehavior::PlatformerObjectBehavior",
+          "ignoreDefaultControls": true,
           "acceleration": 1800,
           "canGoDownFromJumpthru": true,
           "canGrabPlatforms": false,
           "canGrabWithoutMoving": true,
           "deceleration": 2200,
           "gravity": 1500,
-          "ignoreDefaultControls": false,
           "jumpSpeed": 650,
           "jumpSustainTime": 0.1,
           "ladderClimbingSpeed": 150,
@@ -1976,6 +2270,1662 @@
           ]
         }
       ]
+    },
+    {
+      "assetStoreId": "",
+      "height": 150,
+      "name": "AttackHitbox",
+      "persistentUuid": "51e5b144-eb21-4693-9180-bf62c945e945",
+      "texture": "assets/vfx/impact.png",
+      "type": "TiledSpriteObject::TiledSprite",
+      "width": 145,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "AttackImpact",
+      "persistentUuid": "4a6d7d6b-e7c9-43b3-86b8-2609e3de3ada",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Impact",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/vfx/impact.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 104,
+                        "y": 147
+                      },
+                      {
+                        "x": 1127,
+                        "y": 147
+                      },
+                      {
+                        "x": 1127,
+                        "y": 1027
+                      },
+                      {
+                        "x": 104,
+                        "y": 1027
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "StoneGuardian",
+      "persistentUuid": "6bf8f1cc-84f8-4055-a6bb-12158771958e",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "EnemyHealth",
+          "persistentUuid": "da6afa73-d181-41d0-8595-c98f2ca7c08e",
+          "type": "number",
+          "value": 3
+        },
+        {
+          "name": "LastHitAttackId",
+          "persistentUuid": "3e6b95ee-5fc2-45e8-91eb-32ab1267baa7",
+          "type": "number",
+          "value": -1
+        },
+        {
+          "name": "ContactDamage",
+          "persistentUuid": "dee86380-93af-4ceb-8174-33b1e58bf298",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "EnemyState",
+          "persistentUuid": "915073e9-7754-4ec4-afc5-8136daeb0551",
+          "type": "string",
+          "value": "Active"
+        },
+        {
+          "name": "EnemyFacing",
+          "persistentUuid": "53662af4-f63c-4ef6-bc04-af95467779b5",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "PatrolSpeed",
+          "persistentUuid": "2aef3c9f-e6a1-4891-9ec6-0869838054ba",
+          "type": "number",
+          "value": 90
+        },
+        {
+          "name": "PatrolRange",
+          "persistentUuid": "762b11a1-7a58-4e9d-9201-36155f6e9612",
+          "type": "number",
+          "value": 100
+        },
+        {
+          "name": "PatrolOriginX",
+          "persistentUuid": "bdd8a964-39cb-46b6-beb7-cd52b95eb0f3",
+          "type": "number",
+          "value": 0
+        }
+      ],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "PlatformerObject",
+          "type": "PlatformBehavior::PlatformerObjectBehavior",
+          "acceleration": 1200,
+          "canGoDownFromJumpthru": true,
+          "canGrabPlatforms": false,
+          "canGrabWithoutMoving": true,
+          "deceleration": 1200,
+          "gravity": 1500,
+          "ignoreDefaultControls": false,
+          "jumpSpeed": 0,
+          "jumpSustainTime": 0.2,
+          "ladderClimbingSpeed": 150,
+          "maxFallingSpeed": 900,
+          "maxSpeed": 90,
+          "slopeMaxAngle": 60,
+          "useLegacyTrajectory": false,
+          "useRepeatedJump": false,
+          "xGrabTolerance": 10,
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "Walk",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/walk/stone_guardian_walk_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/walk/stone_guardian_walk_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/walk/stone_guardian_walk_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/walk/stone_guardian_walk_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.25,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/idle/stone_guardian_idle_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/idle/stone_guardian_idle_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/idle/stone_guardian_idle_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/idle/stone_guardian_idle_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Purify",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/purify/stone_guardian_purify_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/purify/stone_guardian_purify_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/purify/stone_guardian_purify_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/stone_guardian/purify/stone_guardian_purify_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 200,
+                    "y": 515
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 200,
+                    "y": 255
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160.5,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 34.5
+                      },
+                      {
+                        "x": 300,
+                        "y": 517
+                      },
+                      {
+                        "x": 160.5,
+                        "y": 517
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "FlyingSpirit",
+      "persistentUuid": "4ef4d825-7a68-4a6a-9c28-92b21e08de95",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "EnemyHealth",
+          "persistentUuid": "7066c4d3-d397-4345-9372-850473a9aaf3",
+          "type": "number",
+          "value": 2
+        },
+        {
+          "name": "LastHitAttackId",
+          "persistentUuid": "9bd8b6f2-8ee2-4bbc-b447-ab17a56c6ff7",
+          "type": "number",
+          "value": -1
+        },
+        {
+          "name": "ContactDamage",
+          "persistentUuid": "8974f991-2aec-4b82-933a-4252a588dd5d",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "EnemyState",
+          "persistentUuid": "7705e424-81f1-4e04-81a6-c9c57727c978",
+          "type": "string",
+          "value": "Active"
+        },
+        {
+          "name": "EnemyFacing",
+          "persistentUuid": "ca07b5e3-0571-4925-b355-756a22b61683",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "PatrolSpeed",
+          "persistentUuid": "27287022-a084-4e07-b5a0-14c7252e498e",
+          "type": "number",
+          "value": 130
+        },
+        {
+          "name": "PatrolRange",
+          "persistentUuid": "82b827a3-ced4-4d4c-846c-112414221856",
+          "type": "number",
+          "value": 150
+        },
+        {
+          "name": "PatrolOriginX",
+          "persistentUuid": "74e78cb3-3b50-49e1-9566-61ebf8f4529f",
+          "type": "number",
+          "value": 0
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Fly",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/fly/flying_spirit_fly_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/fly/flying_spirit_fly_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/fly/flying_spirit_fly_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/fly/flying_spirit_fly_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hurt",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/hurt/flying_spirit_hurt_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/hurt/flying_spirit_hurt_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Purify",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/purify/flying_spirit_purify_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/purify/flying_spirit_purify_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/purify/flying_spirit_purify_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/flying_spirit/purify/flying_spirit_purify_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 288.5,
+                    "y": 180.5
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 33
+                      },
+                      {
+                        "x": 422,
+                        "y": 268
+                      },
+                      {
+                        "x": 17,
+                        "y": 268
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "RestorationStone",
+      "persistentUuid": "dd88d54d-763c-4415-88cf-452c59fe2a2c",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "Restored",
+          "persistentUuid": "895a56fe-db62-4244-91c2-e281e84c73c1",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "UnlocksWind",
+          "persistentUuid": "1d859f39-9415-4086-99f1-177bc8f9b33f",
+          "type": "boolean",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Inactive",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/ancestral_stones/restoration_stone_inactive.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 417,
+                        "y": 131
+                      },
+                      {
+                        "x": 815,
+                        "y": 131
+                      },
+                      {
+                        "x": 815,
+                        "y": 1174
+                      },
+                      {
+                        "x": 417,
+                        "y": 1174
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Restored",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/ancestral_stones/restoration_stone_active.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 417,
+                        "y": 131
+                      },
+                      {
+                        "x": 815,
+                        "y": 131
+                      },
+                      {
+                        "x": 815,
+                        "y": 1174
+                      },
+                      {
+                        "x": 417,
+                        "y": 1174
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "StoneResonance",
+      "persistentUuid": "91b18c8c-0366-4abc-90a0-78d78ce164c2",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Resonance",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/vfx/stone_resonance.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 170,
+                        "y": 168
+                      },
+                      {
+                        "x": 998,
+                        "y": 168
+                      },
+                      {
+                        "x": 998,
+                        "y": 1052
+                      },
+                      {
+                        "x": 170,
+                        "y": 1052
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "AncestralWind",
+      "persistentUuid": "2119d301-ba10-4f71-9f76-9319eb84b433",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Wind",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/vfx/ancestral_wind.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 316,
+                        "y": 240
+                      },
+                      {
+                        "x": 1915,
+                        "y": 240
+                      },
+                      {
+                        "x": 1915,
+                        "y": 477
+                      },
+                      {
+                        "x": 316,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CorruptedRotor",
+      "persistentUuid": "85f2e24d-b8d4-4a48-9a78-ea2384625eb8",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "1a6b002b-d265-4227-9472-a5e2ae445f04",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "HazardState",
+          "persistentUuid": "61cec4a1-4e79-4380-9653-d628b066ade5",
+          "type": "string",
+          "value": "Active"
+        },
+        {
+          "name": "RotationSpeed",
+          "persistentUuid": "a6d3b108-6855-4a64-930a-7832635d7601",
+          "type": "number",
+          "value": 120
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/hazards/corrupted_rotor.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 627
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 79,
+                        "y": 76
+                      },
+                      {
+                        "x": 1174,
+                        "y": 76
+                      },
+                      {
+                        "x": 1174,
+                        "y": 1178
+                      },
+                      {
+                        "x": 79,
+                        "y": 1178
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CorruptedOrb",
+      "persistentUuid": "94f69fa7-5108-48b0-bdff-609cd6ecddb4",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "d549d39f-cdca-462c-9b70-1081e8de5303",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "HazardState",
+          "persistentUuid": "5ca023ef-ea52-4133-85aa-ffc9bb5f0d09",
+          "type": "string",
+          "value": "Active"
+        },
+        {
+          "name": "OrbOriginX",
+          "persistentUuid": "0c7b2848-ea39-4e3e-b23c-d75cbd2fa9a0",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "TravelDistance",
+          "persistentUuid": "c4c88e5f-3e33-4e54-90b6-b47c62883316",
+          "type": "number",
+          "value": 160
+        },
+        {
+          "name": "TravelDuration",
+          "persistentUuid": "70fe3970-b12d-4c76-9727-6d714490dc01",
+          "type": "number",
+          "value": 1.5
+        },
+        {
+          "name": "OrbDirection",
+          "persistentUuid": "043ea5b4-3e19-4074-bada-391880346c42",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "Tween",
+          "type": "Tween::TweenBehavior"
+        }
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/hazards/corrupted_orb.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 627
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 292,
+                        "y": 310
+                      },
+                      {
+                        "x": 956,
+                        "y": 310
+                      },
+                      {
+                        "x": 956,
+                        "y": 951
+                      },
+                      {
+                        "x": 292,
+                        "y": 951
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CorruptionWave",
+      "persistentUuid": "efd22390-790f-4b02-add2-7baac60ebc21",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "5102df4b-d15c-42d1-a86d-b24aab1b39d0",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "HazardState",
+          "persistentUuid": "7699e0fe-7b01-42d5-b9f3-e98c779a25cf",
+          "type": "string",
+          "value": "Warning"
+        },
+        {
+          "name": "WarningDuration",
+          "persistentUuid": "57cd331f-2478-42c8-a468-1603c95ca385",
+          "type": "number",
+          "value": 0.8
+        },
+        {
+          "name": "ActiveDuration",
+          "persistentUuid": "78f7b1dd-1ade-4233-a204-90df0b319c0e",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "RestDuration",
+          "persistentUuid": "ae869e89-850e-4836-b499-93293f9c5b83",
+          "type": "number",
+          "value": 1.5
+        },
+        {
+          "name": "WaveWidth",
+          "persistentUuid": "499c3be8-dff0-486c-935b-0f3b1a5dd220",
+          "type": "number",
+          "value": 240
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Warning",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/hazards/danger_indicator.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 627
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 220,
+                        "y": 273
+                      },
+                      {
+                        "x": 1028,
+                        "y": 273
+                      },
+                      {
+                        "x": 1028,
+                        "y": 967
+                      },
+                      {
+                        "x": 220,
+                        "y": 967
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Active",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/hazards/corruption_wave.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 1086,
+                    "y": 362
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 220,
+                        "y": 273
+                      },
+                      {
+                        "x": 1028,
+                        "y": 273
+                      },
+                      {
+                        "x": 1028,
+                        "y": 967
+                      },
+                      {
+                        "x": 220,
+                        "y": 967
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -1997,6 +3947,36 @@
       },
       {
         "objectName": "Itri"
+      },
+      {
+        "objectName": "AttackHitbox"
+      },
+      {
+        "objectName": "AttackImpact"
+      },
+      {
+        "objectName": "FlyingSpirit"
+      },
+      {
+        "objectName": "StoneGuardian"
+      },
+      {
+        "objectName": "RestorationStone"
+      },
+      {
+        "objectName": "StoneResonance"
+      },
+      {
+        "objectName": "CorruptedRotor"
+      },
+      {
+        "objectName": "CorruptedOrb"
+      },
+      {
+        "objectName": "CorruptionWave"
+      },
+      {
+        "objectName": "AncestralWind"
       }
     ]
   },
@@ -2016,31 +3996,37 @@
     },
     {
       "name": "Health",
+      "persistentUuid": "4f249c88-48e7-48ce-b44c-6d53b76414dc",
       "type": "number",
       "value": 5
     },
     {
       "name": "MaxHealth",
+      "persistentUuid": "6929d1c7-4f9e-4576-a740-15c1af1a4963",
       "type": "number",
       "value": 5
     },
     {
       "name": "WindUnlocked",
+      "persistentUuid": "d4d5be1c-836f-44fb-a1ad-b0f5414f08e7",
       "type": "boolean",
       "value": false
     },
     {
       "name": "MemoryDjurdjura",
+      "persistentUuid": "bb9f29a1-4480-4782-a4d7-32a4759ead3f",
       "type": "boolean",
       "value": false
     },
     {
       "name": "MemoryTassili",
+      "persistentUuid": "cad98ded-9fb7-4eed-b29d-a445e057405e",
       "type": "boolean",
       "value": false
     },
     {
       "name": "MemoryCitadelle",
+      "persistentUuid": "4d78cb9e-0f05-4534-863a-e41e9443fdfc",
       "type": "boolean",
       "value": false
     }
@@ -2113,6 +4099,22 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/gamesessionevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/combatevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/enemyevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/powerevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/hazardevents"
     }
   ],
   "externalEventsFolderStructure": {
@@ -2126,13 +4128,30 @@
       },
       {
         "itemName": "GameSessionEvents"
+      },
+      {
+        "itemName": "CombatEvents"
+      },
+      {
+        "itemName": "EnemyEvents"
+      },
+      {
+        "itemName": "PowerEvents"
+      },
+      {
+        "itemName": "HazardEvents"
       }
     ]
   },
   "testsFolderStructure": {
     "folderName": "__ROOT"
   },
-  "eventsFunctionsExtensions": [],
+  "eventsFunctionsExtensions": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/spritemultitouchjoystick"
+    }
+  ],
   "eventsFunctionsExtensionsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
@@ -2140,7 +4159,12 @@
         "folderName": "Custom"
       },
       {
-        "folderName": "GDevelop Store"
+        "folderName": "GDevelop Store",
+        "children": [
+          {
+            "itemName": "SpriteMultitouchJoystick"
+          }
+        ]
       }
     ]
   },

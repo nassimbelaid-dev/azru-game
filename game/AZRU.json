@@ -93,14 +93,6 @@
   "resources": {
     "resources": [
       {
-        "file": "assets/ui/azru_logo.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/ui/azru_logo.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
         "file": "assets/characters/itri/idle/itri_idle_01.png",
         "kind": "image",
         "metadata": "",
@@ -385,6 +377,14 @@
         "kind": "image",
         "metadata": "",
         "name": "assets/environments/djurdjura/decorations/ferns.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/branding/azru_logo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/branding/azru_logo.png",
         "smoothed": true,
         "userAdded": false
       }

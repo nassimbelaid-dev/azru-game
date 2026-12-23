@@ -39,6 +39,9 @@
         },
         {
           "name": "JumpThroughPlatform"
+        },
+        {
+          "name": "RestorationBridge"
         }
       ]
     },
@@ -50,6 +53,9 @@
         },
         {
           "name": "GroundSprite"
+        },
+        {
+          "name": "RestorationBridge"
         }
       ]
     },
@@ -61,6 +67,17 @@
         },
         {
           "name": "FlyingSpirit"
+        }
+      ]
+    },
+    {
+      "name": "RestorableObjects",
+      "objects": [
+        {
+          "name": "RestorationStone"
+        },
+        {
+          "name": "RestorationBridge"
         }
       ]
     }
@@ -169,8 +186,8 @@
       "name": "JumpThroughPlatform",
       "persistentUuid": "317c929f-2b96-4fee-95ce-36116f6d6d87",
       "width": 529,
-      "x": 1115,
-      "y": 325,
+      "x": 1326,
+      "y": 95,
       "zOrder": 3,
       "numberProperties": [],
       "stringProperties": [],
@@ -208,21 +225,6 @@
     },
     {
       "angle": 0,
-      "customSize": true,
-      "height": 232,
-      "layer": "",
-      "name": "GroundSprite",
-      "persistentUuid": "c1eff3cd-6fa6-4f96-bc4d-d9adaf97d1a1",
-      "width": 695,
-      "x": 685,
-      "y": 545,
-      "zOrder": 6,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
       "customSize": false,
       "height": 724,
       "layer": "BG",
@@ -238,12 +240,12 @@
     },
     {
       "angle": 0,
-      "customSize": false,
+      "customSize": true,
       "height": 724,
       "layer": "BG_Near",
       "name": "DjurdjuraForest",
       "persistentUuid": "804d6c73-24eb-456a-8dba-3a083945c653",
-      "width": 2172,
+      "width": 2358,
       "x": 0,
       "y": 0,
       "zOrder": 0,
@@ -289,8 +291,8 @@
       "name": "DjurdjuraFerns",
       "persistentUuid": "31a1e2f4-d45c-4994-af01-d5f3dc718f3c",
       "width": 490,
-      "x": 768,
-      "y": 542,
+      "x": 820,
+      "y": 548,
       "zOrder": 0,
       "numberProperties": [],
       "stringProperties": [],
@@ -304,8 +306,8 @@
       "name": "GroundSprite",
       "persistentUuid": "73124656-252d-4d4a-95b7-fff61737a79e",
       "width": 695,
-      "x": 1383,
-      "y": 547,
+      "x": 695,
+      "y": 543,
       "zOrder": 6,
       "numberProperties": [],
       "stringProperties": [],
@@ -319,9 +321,54 @@
       "name": "DjurdjuraFerns",
       "persistentUuid": "c04a0207-0049-4509-8514-12787ba337ee",
       "width": 640,
-      "x": 971,
-      "y": 493,
+      "x": 2318,
+      "y": 565,
       "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 444,
+      "layer": "",
+      "name": "RestorationStone",
+      "persistentUuid": "cd02b49a-6865-41ba-84e1-b67723118650",
+      "width": 444,
+      "x": 2801,
+      "y": 189,
+      "zOrder": 8,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 409,
+      "layer": "",
+      "name": "RestorationBridge",
+      "persistentUuid": "132c773c-1a3a-4513-b26e-1754977e83eb",
+      "width": 1225.9999999999998,
+      "x": 1288,
+      "y": 511,
+      "zOrder": 9,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 412,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "f8699edb-2c8a-43bd-875d-1e403d95ab60",
+      "width": 1422,
+      "x": 2248,
+      "y": 500,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -571,6 +618,154 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "RestorationBridge",
+      "persistentUuid": "01ff2974-c009-40fe-b274-181f5c41e76c",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "Restored",
+          "persistentUuid": "0e746fd0-1d4e-428b-916f-504b9c55f6a7",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "UnlocksWind",
+          "persistentUuid": "ec5a95e8-8224-481e-8c68-a91800fe77b2",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior",
+          "canBeGrabbed": true,
+          "platformType": "NormalPlatform",
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "Inactive",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/bridges/destroyed_bridge.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 1260,
+                        "y": 180
+                      },
+                      {
+                        "x": 2100,
+                        "y": 180
+                      },
+                      {
+                        "x": 2106,
+                        "y": 240
+                      },
+                      {
+                        "x": 1260,
+                        "y": 240
+                      }
+                    ],
+                    [
+                      {
+                        "x": 70,
+                        "y": 180
+                      },
+                      {
+                        "x": 900,
+                        "y": 180
+                      },
+                      {
+                        "x": 900,
+                        "y": 240
+                      },
+                      {
+                        "x": 70,
+                        "y": 240
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Restored",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/djurdjura/decorations/ancient_bridge.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 60,
+                        "y": 135
+                      },
+                      {
+                        "x": 1660,
+                        "y": 135
+                      },
+                      {
+                        "x": 1660,
+                        "y": 575
+                      },
+                      {
+                        "x": 60,
+                        "y": 575
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -587,6 +782,9 @@
       },
       {
         "objectName": "DjurdjuraFerns"
+      },
+      {
+        "objectName": "RestorationBridge"
       }
     ]
   },
@@ -618,6 +816,13 @@
         "includeConfig": 0
       },
       "target": "PlayerEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "PowerEvents"
     },
     {
       "type": "BuiltinCommonInstructions::Link",

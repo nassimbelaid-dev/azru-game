@@ -571,6 +571,54 @@
         "name": "assets/enemies/flying_spirit/purify/flying_spirit_purify_04.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/interactables/ancestral_stones/restoration_stone_inactive.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/ancestral_stones/restoration_stone_inactive.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/ancestral_stones/restoration_stone_active.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/ancestral_stones/restoration_stone_active.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/bridges/destroyed_bridge.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/bridges/destroyed_bridge.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/djurdjura/decorations/ancient_bridge.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/djurdjura/decorations/ancient_bridge.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/stone_resonance.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/vfx/stone_resonance.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/ancestral_wind.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/vfx/ancestral_wind.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -606,6 +654,36 @@
           "persistentUuid": "4b6d8d3e-d4ef-400f-9341-6394410d6b61",
           "type": "number",
           "value": 0
+        },
+        {
+          "name": "DashActive",
+          "persistentUuid": "933d6f69-45de-4c90-b23c-d420a33865c9",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "DashSpeed",
+          "persistentUuid": "57771232-649f-48b3-beb6-64c84ba167c7",
+          "type": "number",
+          "value": 850
+        },
+        {
+          "name": "DashDuration",
+          "persistentUuid": "a30de149-9e50-44dc-a2c5-9928a1da7598",
+          "type": "number",
+          "value": 0.2
+        },
+        {
+          "name": "DashCooldown",
+          "persistentUuid": "abaecb53-b072-46d1-9763-a75ba716423a",
+          "type": "number",
+          "value": 0.9
+        },
+        {
+          "name": "NormalMaxSpeed",
+          "persistentUuid": "41b61572-0d5a-47c4-91b9-1b9a3155258d",
+          "type": "number",
+          "value": 300
         }
       ],
       "effects": [],
@@ -613,13 +691,13 @@
         {
           "name": "PlatformerObject",
           "type": "PlatformBehavior::PlatformerObjectBehavior",
+          "ignoreDefaultControls": true,
           "acceleration": 1800,
           "canGoDownFromJumpthru": true,
           "canGrabPlatforms": false,
           "canGrabWithoutMoving": true,
           "deceleration": 2200,
           "gravity": 1500,
-          "ignoreDefaultControls": false,
           "jumpSpeed": 650,
           "jumpSustainTime": 0.1,
           "ladderClimbingSpeed": 150,
@@ -3243,6 +3321,248 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "RestorationStone",
+      "persistentUuid": "dd88d54d-763c-4415-88cf-452c59fe2a2c",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "Restored",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "UnlocksWind",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Inactive",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/ancestral_stones/restoration_stone_inactive.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 417,
+                        "y": 131
+                      },
+                      {
+                        "x": 815,
+                        "y": 131
+                      },
+                      {
+                        "x": 815,
+                        "y": 1174
+                      },
+                      {
+                        "x": 417,
+                        "y": 1174
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Restored",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/ancestral_stones/restoration_stone_active.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 417,
+                        "y": 131
+                      },
+                      {
+                        "x": 815,
+                        "y": 131
+                      },
+                      {
+                        "x": 815,
+                        "y": 1174
+                      },
+                      {
+                        "x": 417,
+                        "y": 1174
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "StoneResonance",
+      "persistentUuid": "91b18c8c-0366-4abc-90a0-78d78ce164c2",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Resonance",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/vfx/stone_resonance.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 170,
+                        "y": 168
+                      },
+                      {
+                        "x": 998,
+                        "y": 168
+                      },
+                      {
+                        "x": 998,
+                        "y": 1052
+                      },
+                      {
+                        "x": 170,
+                        "y": 1052
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "AncestralWind",
+      "persistentUuid": "2119d301-ba10-4f71-9f76-9319eb84b433",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Wind",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/vfx/ancestral_wind.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 316,
+                        "y": 240
+                      },
+                      {
+                        "x": 1915,
+                        "y": 240
+                      },
+                      {
+                        "x": 1915,
+                        "y": 477
+                      },
+                      {
+                        "x": 316,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -3276,6 +3596,15 @@
       },
       {
         "objectName": "StoneGuardian"
+      },
+      {
+        "objectName": "RestorationStone"
+      },
+      {
+        "objectName": "StoneResonance"
+      },
+      {
+        "objectName": "AncestralWind"
       }
     ]
   },
@@ -3400,6 +3729,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/enemyevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/powerevents"
     }
   ],
   "externalEventsFolderStructure": {
@@ -3419,13 +3752,21 @@
       },
       {
         "itemName": "EnemyEvents"
+      },
+      {
+        "itemName": "PowerEvents"
       }
     ]
   },
   "testsFolderStructure": {
     "folderName": "__ROOT"
   },
-  "eventsFunctionsExtensions": [],
+  "eventsFunctionsExtensions": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/spritemultitouchjoystick"
+    }
+  ],
   "eventsFunctionsExtensionsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
@@ -3433,7 +3774,12 @@
         "folderName": "Custom"
       },
       {
-        "folderName": "GDevelop Store"
+        "folderName": "GDevelop Store",
+        "children": [
+          {
+            "itemName": "SpriteMultitouchJoystick"
+          }
+        ]
       }
     ]
   },

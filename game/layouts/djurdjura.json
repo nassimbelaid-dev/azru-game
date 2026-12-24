@@ -174,6 +174,12 @@
       "persistentUuid": "3032db4e-4443-4e26-814a-14aa9e4ffeec",
       "type": "boolean",
       "value": false
+    },
+    {
+      "name": "TimeRemaining",
+      "persistentUuid": "ea656f5a-b844-4679-97eb-5749a30958a7",
+      "type": "number",
+      "value": 300
     }
   ],
   "instances": [
@@ -360,7 +366,7 @@
           "name": "UnlocksWind",
           "persistentUuid": "1d859f39-9415-4086-99f1-177bc8f9b33f",
           "type": "boolean",
-          "value": true
+          "value": false
         }
       ]
     },
@@ -540,6 +546,21 @@
       "x": 1260,
       "y": 602,
       "zOrder": 20,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "TimerTestLabel",
+      "persistentUuid": "7c936727-58c2-40c2-8f60-761507bba4ea",
+      "width": 0,
+      "x": 24,
+      "y": 20,
+      "zOrder": 100,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -937,6 +958,36 @@
           ]
         }
       ]
+    },
+    {
+      "assetStoreId": "",
+      "name": "TimerTestLabel",
+      "persistentUuid": "f40f78b6-b52c-4296-bf1d-f05026f377da",
+      "type": "TextObject::Text",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "bold": true,
+        "characterSize": 24,
+        "color": "255;255;255",
+        "font": "",
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "lineHeight": 0,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "text": "Temps : 05:00 | Etat : Playing | P : pause test / O : reprise test",
+        "textAlignment": "left",
+        "underlined": false,
+        "verticalTextAlignment": "top"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -956,10 +1007,107 @@
       },
       {
         "objectName": "RestorationBridge"
+      },
+      {
+        "objectName": "TimerTestLabel"
       }
     ]
   },
   "events": [
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Test — Chapter Timer Controls (temporary)",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "KeyFromTextJustPressed"
+              },
+              "parameters": [
+                "",
+                "\"p\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "TimeRemaining",
+                ">",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Paused\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Paused\""
+              ]
+            },
+            {
+              "type": {
+                "value": "KeyFromTextJustPressed"
+              },
+              "parameters": [
+                "",
+                "\"o\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
     {
       "type": "BuiltinCommonInstructions::Link",
       "include": {
@@ -1022,6 +1170,97 @@
         "includeConfig": 0
       },
       "target": "CameraEvents"
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Test — Chapter Timer Display (temporary)",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextObject::ChangeColor"
+              },
+              "parameters": [
+                "TimerTestLabel",
+                "\"255;255;255\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::Text::SetFontSize"
+              },
+              "parameters": [
+                "TimerTestLabel",
+                "=",
+                "24"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::Text::SetOutlineEnabled"
+              },
+              "parameters": [
+                "TimerTestLabel",
+                "yes"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::Text::SetOutlineColor"
+              },
+              "parameters": [
+                "TimerTestLabel",
+                "\"0;0;0\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::Text::SetOutlineThickness"
+              },
+              "parameters": [
+                "TimerTestLabel",
+                "=",
+                "2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TimerTestLabel",
+                "Text",
+                "=",
+                "\"Temps : \" + SubStr(ToString(100 + floor(ceil(TimeRemaining) / 60)), 1, 2) + \":\" + SubStr(ToString(100 + ceil(TimeRemaining) - 60 * floor(ceil(TimeRemaining) / 60)), 1, 2) + \" | Etat : \" + GameState + \" | P : pause test / O : reprise test\""
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
     }
   ],
   "layers": [

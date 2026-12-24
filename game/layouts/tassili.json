@@ -28,7 +28,20 @@
     "editorMode": "2d-editor"
   },
   "objectsGroups": [],
-  "variables": [],
+  "variables": [
+    {
+      "name": "TimeLimit",
+      "persistentUuid": "38c8ac92-95f7-4e42-81f5-ad5c62d70fae",
+      "type": "number",
+      "value": 420
+    },
+    {
+      "name": "TimeRemaining",
+      "persistentUuid": "2f09ebc2-439d-4456-9942-82ba9acacc22",
+      "type": "number",
+      "value": 420
+    }
+  ],
   "instances": [
     {
       "angle": 0,

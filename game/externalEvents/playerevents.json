@@ -323,7 +323,36 @@
                 "=",
                 "\"Defeat\""
               ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Defeat\""
+              ]
             },
+            {
+              "type": {
+                "value": "VarObjetTxt",
+                "inverted": true
+              },
+              "parameters": [
+                "Itri",
+                "State",
+                "=",
+                "\"Defeat\""
+              ]
+            }
+          ],
+          "actions": [
             {
               "type": {
                 "value": "ModVarObjetTxt"

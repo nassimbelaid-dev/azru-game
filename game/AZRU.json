@@ -4604,6 +4604,18 @@
       "persistentUuid": "4d78cb9e-0f05-4534-863a-e41e9443fdfc",
       "type": "boolean",
       "value": false
+    },
+    {
+      "name": "RunResult",
+      "persistentUuid": "94c62a06-222f-4dac-865b-afdb258b04d0",
+      "type": "string",
+      "value": "InProgress"
+    },
+    {
+      "name": "ScoreStorage",
+      "persistentUuid": "247c8d92-0772-4dba-9302-153d8108c681",
+      "type": "string",
+      "value": "AZRU"
     }
   ],
   "layouts": [
@@ -4698,6 +4710,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/progressionevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/scoreevents"
     }
   ],
   "externalEventsFolderStructure": {
@@ -4729,6 +4745,9 @@
       },
       {
         "itemName": "ProgressionEvents"
+      },
+      {
+        "itemName": "ScoreEvents"
       }
     ]
   },

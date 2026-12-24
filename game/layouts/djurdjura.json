@@ -543,8 +543,8 @@
       "name": "Portal",
       "persistentUuid": "40a5a8da-a65d-4e1f-a946-cd763d9d286e",
       "width": 250,
-      "x": 1260,
-      "y": 602,
+      "x": 1661,
+      "y": 616,
       "zOrder": 20,
       "numberProperties": [],
       "stringProperties": [],
@@ -961,21 +961,30 @@
     },
     {
       "assetStoreId": "",
+      "bold": true,
+      "italic": false,
       "name": "TimerTestLabel",
       "persistentUuid": "f40f78b6-b52c-4296-bf1d-f05026f377da",
+      "smoothed": false,
       "type": "TextObject::Text",
+      "underlined": false,
       "variables": [],
       "effects": [],
       "behaviors": [],
+      "string": "Temps : 05:00 | Score : 0 | Record : 0 | AZRU | Playing | P/O pause | V test",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 24,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
       "content": {
         "bold": true,
-        "characterSize": 24,
-        "color": "255;255;255",
-        "font": "",
         "isOutlineEnabled": true,
         "isShadowEnabled": false,
         "italic": false,
-        "lineHeight": 0,
         "outlineColor": "0;0;0",
         "outlineThickness": 2,
         "shadowAngle": 90,
@@ -983,10 +992,15 @@
         "shadowColor": "0;0;0",
         "shadowDistance": 4,
         "shadowOpacity": 127,
-        "text": "Temps : 05:00 | Etat : Playing | P : pause test / O : reprise test",
-        "textAlignment": "left",
+        "smoothed": false,
         "underlined": false,
-        "verticalTextAlignment": "top"
+        "text": "Temps : 05:00 | Score : 0 | Record : 0 | AZRU | Playing | P/O pause | V test",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 24,
+        "lineHeight": 0,
+        "color": "255;255;255"
       }
     }
   ],
@@ -1114,6 +1128,238 @@
         "includeConfig": 0
       },
       "target": "GameSessionEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "ScoreEvents"
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Test — Score and Record (temporary)",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "KeyFromTextJustPressed"
+              },
+              "parameters": [
+                "",
+                "\"v\""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "ScoreStorage",
+                "=",
+                "\"AZRU_TEST\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "ScoreStorage",
+                "=",
+                "\"AZRU_TEST\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "BestScore",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "GroupExists"
+                  },
+                  "parameters": [
+                    "ScoreStorage",
+                    "\"BestScore\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ReadNumberFromStorage"
+                  },
+                  "parameters": [
+                    "ScoreStorage",
+                    "\"BestScore\"",
+                    "",
+                    "BestScore"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "ScoreStorage",
+                "=",
+                "\"AZRU_TEST\""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "NextScene",
+                "=",
+                "\"Victory\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "NextScene",
+                "=",
+                "\"Victory\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "",
+                "StoneGuardian",
+                "930",
+                "602",
+                "\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetSize"
+              },
+              "parameters": [
+                "StoneGuardian",
+                "Resizable",
+                "145",
+                "203"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "StoneGuardian",
+                "=",
+                "930",
+                "=",
+                "602"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberObjectVariable"
+              },
+              "parameters": [
+                "StoneGuardian",
+                "PatrolOriginX",
+                "=",
+                "StoneGuardian.X()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberObjectVariable"
+              },
+              "parameters": [
+                "StoneGuardian",
+                "PatrolRange",
+                "=",
+                "45"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberObjectVariable"
+              },
+              "parameters": [
+                "StoneGuardian",
+                "PatrolSpeed",
+                "=",
+                "60"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::MaxSpeed"
+              },
+              "parameters": [
+                "StoneGuardian",
+                "PlatformerObject",
+                "=",
+                "StoneGuardian.Variable(PatrolSpeed)"
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
     },
     {
       "type": "BuiltinCommonInstructions::Link",
@@ -1254,7 +1500,7 @@
                 "TimerTestLabel",
                 "Text",
                 "=",
-                "\"Temps : \" + SubStr(ToString(100 + floor(ceil(TimeRemaining) / 60)), 1, 2) + \":\" + SubStr(ToString(100 + ceil(TimeRemaining) - 60 * floor(ceil(TimeRemaining) / 60)), 1, 2) + \" | Etat : \" + GameState + \" | P : pause test / O : reprise test\""
+                "\"Temps : \" + SubStr(ToString(100 + floor(ceil(TimeRemaining) / 60)), 1, 2) + \":\" + SubStr(ToString(100 + ceil(TimeRemaining) - 60 * floor(ceil(TimeRemaining) / 60)), 1, 2) + \" | Score : \" + ToString(Score) + \" | Record : \" + ToString(BestScore) + \" | \" + ScoreStorage + \" | \" + GameState + \" | P/O pause | V test\""
               ]
             }
           ]

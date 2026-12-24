@@ -454,12 +454,57 @@
             },
             {
               "type": {
-                "value": "Scene"
+                "value": "SetNumberVariable"
               },
               "parameters": [
-                "",
-                "NextScene",
-                "no"
+                "Score",
+                "+",
+                "floor(max(0, TimeRemaining))"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "NextScene",
+                    "=",
+                    "\"Victory\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "RunResult",
+                    "=",
+                    "\"Victory\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Scene"
+                  },
+                  "parameters": [
+                    "",
+                    "NextScene",
+                    "no"
+                  ]
+                }
               ]
             }
           ]

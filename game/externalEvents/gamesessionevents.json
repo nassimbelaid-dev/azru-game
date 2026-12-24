@@ -252,8 +252,8 @@
           "conditions": [
             {
               "type": {
-                "value": "StringVariable",
-                "inverted": true
+                "inverted": true,
+                "value": "StringVariable"
               },
               "parameters": [
                 "GameState",
@@ -263,8 +263,8 @@
             },
             {
               "type": {
-                "value": "TimerPaused",
-                "inverted": true
+                "inverted": true,
+                "value": "TimerPaused"
               },
               "parameters": [
                 "",

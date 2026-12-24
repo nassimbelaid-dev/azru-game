@@ -166,7 +166,8 @@
           ]
         },
         {
-          "type": "BuiltinCommonInstructions::Standard",
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "Enemies",
           "conditions": [
             {
               "type": {
@@ -200,6 +201,16 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Score",
+                "+",
+                "100"
+              ]
+            },
             {
               "type": {
                 "value": "Delete"

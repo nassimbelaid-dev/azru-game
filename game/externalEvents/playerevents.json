@@ -341,8 +341,8 @@
             },
             {
               "type": {
-                "value": "VarObjetTxt",
-                "inverted": true
+                "inverted": true,
+                "value": "VarObjetTxt"
               },
               "parameters": [
                 "Itri",
@@ -581,6 +581,16 @@
                 "GameState",
                 "=",
                 "\"Transition\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "RunResult",
+                "=",
+                "\"Defeat\""
               ]
             },
             {

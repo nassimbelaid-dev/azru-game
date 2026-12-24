@@ -101,7 +101,15 @@
       }
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "ScoreEvents"
+    }
+  ],
   "layers": [
     {
       "ambientLightColorB": 200,

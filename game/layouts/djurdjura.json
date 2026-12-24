@@ -360,7 +360,7 @@
           "name": "UnlocksWind",
           "persistentUuid": "1d859f39-9415-4086-99f1-177bc8f9b33f",
           "type": "boolean",
-          "value": false
+          "value": true
         }
       ]
     },
@@ -510,6 +510,36 @@
       "x": 570,
       "y": 530,
       "zOrder": 18,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 172,
+      "layer": "",
+      "name": "Checkpoint",
+      "persistentUuid": "3aceb983-9e87-4187-98dc-5b911a236278",
+      "width": 172,
+      "x": 810,
+      "y": 602,
+      "zOrder": 19,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 250,
+      "layer": "",
+      "name": "Portal",
+      "persistentUuid": "40a5a8da-a65d-4e1f-a946-cd763d9d286e",
+      "width": 250,
+      "x": 1260,
+      "y": 602,
+      "zOrder": 20,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -978,6 +1008,13 @@
         "includeConfig": 0
       },
       "target": "PowerEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "ProgressionEvents"
     },
     {
       "type": "BuiltinCommonInstructions::Link",

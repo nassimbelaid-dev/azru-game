@@ -683,6 +683,38 @@
         "name": "assets/vfx/collection.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/interactables/checkpoints/checkpoint_inactive.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/checkpoints/checkpoint_inactive.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/checkpoints/checkpoint_active.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/checkpoints/checkpoint_active.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/portals/portal_closed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/portals/portal_closed.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/portals/portal_open.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/portals/portal_open.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -4223,6 +4255,224 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Checkpoint",
+      "persistentUuid": "70f9245c-54d3-463d-a81e-fdedf5d16103",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Inactive",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/checkpoints/checkpoint_inactive.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 995
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 627,
+                    "y": 625
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 200,
+                        "y": 350
+                      },
+                      {
+                        "x": 1054,
+                        "y": 350
+                      },
+                      {
+                        "x": 1054,
+                        "y": 995
+                      },
+                      {
+                        "x": 200,
+                        "y": 995
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Active",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/checkpoints/checkpoint_active.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 995
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 627,
+                    "y": 625
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 200,
+                        "y": 350
+                      },
+                      {
+                        "x": 1054,
+                        "y": 350
+                      },
+                      {
+                        "x": 1054,
+                        "y": 995
+                      },
+                      {
+                        "x": 200,
+                        "y": 995
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Portal",
+      "persistentUuid": "ad579cc3-3d7b-4379-a067-8e6110657497",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Closed",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/portals/portal_closed.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 1170
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 627,
+                    "y": 626
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 410,
+                        "y": 400
+                      },
+                      {
+                        "x": 844,
+                        "y": 400
+                      },
+                      {
+                        "x": 844,
+                        "y": 1170
+                      },
+                      {
+                        "x": 410,
+                        "y": 1170
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Open",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/portals/portal_open.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 1170
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 627,
+                    "y": 626
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 410,
+                        "y": 400
+                      },
+                      {
+                        "x": 844,
+                        "y": 400
+                      },
+                      {
+                        "x": 844,
+                        "y": 1170
+                      },
+                      {
+                        "x": 410,
+                        "y": 1170
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -4289,6 +4539,17 @@
           },
           {
             "objectName": "CollectionEffect"
+          }
+        ]
+      },
+      {
+        "folderName": "Progression",
+        "children": [
+          {
+            "objectName": "Checkpoint"
+          },
+          {
+            "objectName": "Portal"
           }
         ]
       }
@@ -4433,6 +4694,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/collectibleevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/progressionevents"
     }
   ],
   "externalEventsFolderStructure": {
@@ -4461,6 +4726,9 @@
       },
       {
         "itemName": "CollectibleEvents"
+      },
+      {
+        "itemName": "ProgressionEvents"
       }
     ]
   },

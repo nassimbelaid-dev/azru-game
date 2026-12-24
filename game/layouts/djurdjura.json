@@ -438,6 +438,81 @@
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 82,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "c6974136-105f-4803-9659-46c2bc52a83f",
+      "width": 82,
+      "x": 100,
+      "y": 510,
+      "zOrder": 14,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 82,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "e5c6a435-7955-471f-a169-7381588391d2",
+      "width": 82,
+      "x": 240,
+      "y": 510,
+      "zOrder": 15,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 82,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "6b1c7c1b-1dde-4c40-9dcb-473e20ae00a7",
+      "width": 82,
+      "x": 500,
+      "y": 510,
+      "zOrder": 16,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 76,
+      "layer": "",
+      "name": "GrimoirePage",
+      "persistentUuid": "c6d16af1-ffe9-4796-aaea-99c25f4b9a79",
+      "width": 76,
+      "x": 340,
+      "y": 510,
+      "zOrder": 17,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 84,
+      "layer": "",
+      "name": "HealthTalisman",
+      "persistentUuid": "3856e458-dab6-4105-b419-934ef8d43222",
+      "width": 84,
+      "x": 570,
+      "y": 530,
+      "zOrder": 18,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
     }
   ],
   "objects": [
@@ -889,6 +964,13 @@
         "includeConfig": 0
       },
       "target": "PlayerEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "CollectibleEvents"
     },
     {
       "type": "BuiltinCommonInstructions::Link",

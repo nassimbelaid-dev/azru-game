@@ -137,19 +137,24 @@ class TestMVP0506Enemies(unittest.TestCase):
 
 
     def test_07_transition_decor_keeps_wind_stone_clear(self):
-        decor=[(i["name"],i["x"],i["width"]) for i in self.instances
-               if i["name"] in ("DjurdjuraBrokenColumn","DjurdjuraAncientColumn")
-               and 3100 <= i["x"] <= 4650]
-        self.assertEqual(sorted(decor,key=lambda i:i[1]),[
-            ("DjurdjuraBrokenColumn",3280,210),
-            ("DjurdjuraAncientColumn",4110,125),
-            ("DjurdjuraBrokenColumn",4450,190)])
-        for name, x, width in decor:
-            self.assertLess(x+width/2,4650)
-            self.assertEqual(self.objects[name]["behaviors"],[])
+        reserved={"DjurdjuraBrokenColumn","DjurdjuraAncientColumn"}
+        self.assertTrue(reserved.isdisjoint(self.objects))
+        self.assertTrue(reserved.isdisjoint(i["name"] for i in self.instances))
         self.assertEqual(len(self.named("RestorationStone")),1)
-        self.assertFalse(any(i["name"]=="DjurdjuraSanctuary" and 4650<=i["x"]<=5300
-                             for i in self.instances))
+        houses=self.named("DjurdjuraKabyleHouse")
+        sanctuaries=self.named("DjurdjuraSanctuary")
+        self.assertEqual(len(houses),9)
+        self.assertEqual(len(sanctuaries),3)
+        self.assertFalse(any(4650<=i["x"]<=5300 for i in sanctuaries))
+        self.assertTrue(all(self.objects[i["name"]]["behaviors"]==[]
+                            for i in houses+sanctuaries))
+        # Keep the assets registered for future Citadelle construction.
+        resources={r["file"] for r in self.project["resources"]["resources"]}
+        for path in ("assets/environments/citadelle/decorations/broken_column.png",
+                     "assets/environments/citadelle/decorations/ancient_column.png"):
+            self.assertIn(path,resources)
+        self.assertGreaterEqual(sum(4200<=i["x"]<=5650
+                                    for i in self.named("DjurdjuraFerns")),10)
 
 
 if __name__ == "__main__":

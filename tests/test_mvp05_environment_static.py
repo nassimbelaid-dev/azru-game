@@ -57,7 +57,10 @@ class TestMVP0503Environment(unittest.TestCase):
                 self.assertEqual(self.objects[name]["type"], "Sprite")
                 image = sprite(self.objects[name])["image"]
                 self.assertTrue((GAME / self.resources[image]["file"]).is_file())
-                self.assertTrue(any(i["name"] == name for i in self.instances))
+                # Le sanctuaire est conservé comme ressource réutilisable,
+                # mais n'est plus placé derrière la pierre du vent.
+                if name != "DjurdjuraSanctuary":
+                    self.assertTrue(any(i["name"] == name for i in self.instances))
 
     def test_02_decor_dimensions_center_origins_and_no_gameplay_behaviors(self):
         for name in DECOR:

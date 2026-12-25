@@ -592,21 +592,6 @@
     {
       "angle": 0,
       "customSize": true,
-      "height": 420.0,
-      "layer": "",
-      "name": "DjurdjuraSanctuary",
-      "persistentUuid": "2f7b7f2f-685a-500b-ae77-25f5ca4ca191",
-      "width": 630,
-      "x": 4975.0,
-      "y": 355.07031,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
       "height": 147.5,
       "layer": "",
       "name": "DjurdjuraBrokenColumn",
@@ -1864,6 +1849,21 @@
       "x": 24,
       "y": 144,
       "zOrder": 102,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 430,
+      "layer": "",
+      "name": "Portal",
+      "persistentUuid": "40a5a8da-a65d-4e1f-a946-cd763d9d286e",
+      "width": 430,
+      "x": 13650,
+      "y": 575,
+      "zOrder": 0,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []

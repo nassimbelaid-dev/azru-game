@@ -45,7 +45,7 @@
               "parameters": [
                 "",
                 "=",
-                "max(CameraCenterX(\"\",0), CameraWidth(\"\",0)/2)",
+                "min(max(CameraCenterX(\"\",0), LevelLeft + CameraWidth(\"\",0)/2), max(LevelLeft + CameraWidth(\"\",0)/2, LevelRight - CameraWidth(\"\",0)/2))",
                 "",
                 ""
               ]
@@ -57,7 +57,7 @@
               "parameters": [
                 "",
                 "=",
-                "CameraHeight(\"\",0)/2",
+                "max(CameraHeight(\"\",0)/2 - CameraRiseLimit, min(CameraHeight(\"\",0)/2, CameraCenterY(\"\",0) + 120))",
                 "",
                 ""
               ]
@@ -122,7 +122,7 @@
               "parameters": [
                 "",
                 "=",
-                "CameraWidth(\"BG\",0)/2 + max(0, CameraCenterX(\"\",0)-CameraWidth(\"\",0)/2)*0.2",
+                "CameraWidth(\"BG\",0)/2 + max(0, CameraCenterX(\"\",0)-LevelLeft-CameraWidth(\"\",0)/2)*0.2",
                 "\"BG\"",
                 ""
               ]
@@ -146,7 +146,7 @@
               "parameters": [
                 "",
                 "=",
-                "CameraWidth(\"BG_Near\",0)/2 + max(0, CameraCenterX(\"\",0)-CameraWidth(\"\",0)/2)*0.5",
+                "CameraWidth(\"BG_Near\",0)/2 + max(0, CameraCenterX(\"\",0)-LevelLeft-CameraWidth(\"\",0)/2)*0.5",
                 "\"BG_Near\"",
                 ""
               ]
@@ -170,7 +170,7 @@
               "parameters": [
                 "",
                 "=",
-                "CameraWidth(\"FG\",0)/2 + (CameraCenterX(\"\",0)-CameraWidth(\"\",0)/2)*1.1",
+                "CameraWidth(\"FG\",0)/2 + max(0, CameraCenterX(\"\",0)-LevelLeft-CameraWidth(\"\",0)/2)*1.1",
                 "\"FG\"",
                 ""
               ]

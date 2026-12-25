@@ -94,6 +94,32 @@
           "name": "CorruptionWave"
         }
       ]
+    },
+    {
+      "name": "MirroredDecorations",
+      "objects": [
+        {
+          "name": "DjurdjuraMountains"
+        },
+        {
+          "name": "DjurdjuraForest"
+        },
+        {
+          "name": "DjurdjuraFerns"
+        },
+        {
+          "name": "DjurdjuraKabyleHouse"
+        },
+        {
+          "name": "DjurdjuraSanctuary"
+        },
+        {
+          "name": "DjurdjuraBrokenColumn"
+        },
+        {
+          "name": "DjurdjuraAncientColumn"
+        }
+      ]
     }
   ],
   "variables": [
@@ -192,6 +218,24 @@
       "persistentUuid": "1e3b85b9-4908-43f6-bb65-5cef43861bfb",
       "type": "string",
       "value": ""
+    },
+    {
+      "name": "LevelLeft",
+      "persistentUuid": "e90f5d13-0030-5413-b289-0071fb9623c9",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "LevelRight",
+      "persistentUuid": "31701ecb-0b53-520d-a319-0fc03c2104bc",
+      "type": "number",
+      "value": 14000
+    },
+    {
+      "name": "CameraRiseLimit",
+      "persistentUuid": "3c2dce37-1ff4-57b9-98b2-7fe6751565d8",
+      "type": "number",
+      "value": 300
     }
   ],
   "instances": [
@@ -257,81 +301,6 @@
     },
     {
       "angle": 0,
-      "customSize": false,
-      "height": 724,
-      "layer": "BG",
-      "name": "DjurdjuraMountains",
-      "persistentUuid": "09e2d08c-77d3-4b8e-bf7f-98f1df6398b8",
-      "width": 2172,
-      "x": 0,
-      "y": 0,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 724,
-      "layer": "BG_Near",
-      "name": "DjurdjuraForest",
-      "persistentUuid": "804d6c73-24eb-456a-8dba-3a083945c653",
-      "width": 2358,
-      "x": 0,
-      "y": 0,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 724,
-      "layer": "BG_Near",
-      "name": "DjurdjuraVillage",
-      "persistentUuid": "0991e511-b68a-4b4e-9b70-a8d06b0ebc02",
-      "width": 2172,
-      "x": 33,
-      "y": 13,
-      "zOrder": 1,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 245,
-      "layer": "FG",
-      "name": "DjurdjuraFerns",
-      "persistentUuid": "5df37aa5-f6f2-4d0f-a9d1-7b41d45a89f0",
-      "width": 490,
-      "x": -166,
-      "y": 498,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 245,
-      "layer": "FG",
-      "name": "DjurdjuraFerns",
-      "persistentUuid": "31a1e2f4-d45c-4994-af01-d5f3dc718f3c",
-      "width": 490,
-      "x": 820,
-      "y": 548,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
       "customSize": true,
       "height": 232,
       "layer": "",
@@ -341,21 +310,6 @@
       "x": 695,
       "y": 543,
       "zOrder": 6,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 320,
-      "layer": "FG",
-      "name": "DjurdjuraFerns",
-      "persistentUuid": "c04a0207-0049-4509-8514-12787ba337ee",
-      "width": 640,
-      "x": 2318,
-      "y": 565,
-      "zOrder": 0,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -591,6 +545,1088 @@
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG",
+      "name": "DjurdjuraMountains",
+      "persistentUuid": "09e2d08c-77d3-4b8e-bf7f-98f1df6398b8",
+      "width": 2172,
+      "x": 1086.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG",
+      "name": "DjurdjuraMountains",
+      "persistentUuid": "e6ef39fa-7eb7-557d-a9df-1e982460ee44",
+      "width": 2172,
+      "x": 3258.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "f9ace722-8b3f-5906-abc9-f981976a1067",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG",
+      "name": "DjurdjuraMountains",
+      "persistentUuid": "b6777494-625d-5828-9dc5-aff0a7f8dca8",
+      "width": 2172,
+      "x": 5430.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "804d6c73-24eb-456a-8dba-3a083945c653",
+      "width": 2172,
+      "x": 1086.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "41081f80-4be8-5e0f-9348-5a799f288d25",
+      "width": 2172,
+      "x": 3258.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "9f909a9e-ecbe-5783-b8f2-8a8444690278",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "cd600df5-3944-5b04-9bd8-49971d6d23ec",
+      "width": 2172,
+      "x": 5430.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "c1324e36-8285-5caf-98e8-f68a431c1b06",
+      "width": 2172,
+      "x": 7602.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "10a88068-d03d-5282-a52f-eff88da1b5ee",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraVillage",
+      "persistentUuid": "0991e511-b68a-4b4e-9b70-a8d06b0ebc02",
+      "width": 2172,
+      "x": 806.0,
+      "y": 362.0,
+      "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 280.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "f87baa3c-5bee-54fc-bcb7-efa7e0e30947",
+      "width": 560,
+      "x": 290.0,
+      "y": 515.51409,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 227.5,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "5e76afdb-ecc9-5eb6-84cb-ff15e5cd0b0b",
+      "width": 455,
+      "x": 790.0,
+      "y": 535.6677,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "4b2ac9fd-4e35-59ca-9da6-74d3c6a19b14",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 190.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "61841688-d355-5c0e-944b-a4076f68c4d8",
+      "width": 380,
+      "x": 1190.0,
+      "y": 550.06313,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 420.0,
+      "layer": "",
+      "name": "DjurdjuraSanctuary",
+      "persistentUuid": "2f7b7f2f-685a-500b-ae77-25f5ca4ca191",
+      "width": 630,
+      "x": 4975.0,
+      "y": 355.07031,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 147.5,
+      "layer": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "76648ff9-c3ff-52b0-a000-eb3d2b0d5fd5",
+      "width": 295,
+      "x": 10030.0,
+      "y": 528.52847,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 172.5,
+      "layer": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "495fe5b6-dd0f-5da5-b0b0-0ab71040b333",
+      "width": 345,
+      "x": 10900.0,
+      "y": 480.14346,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "75656b13-332f-501d-a2f9-870e3fbc4448",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 137.5,
+      "layer": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "51a331a0-282b-5bd5-b67a-8807a25650bc",
+      "width": 275,
+      "x": 11530.0,
+      "y": 491.88247,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 165.0,
+      "layer": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "7cea5408-0a8d-504b-b619-cd963609d1eb",
+      "width": 330,
+      "x": 12110.0,
+      "y": 552.65896,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "bb777a03-28aa-55fb-958b-9950c719293b",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 130.0,
+      "layer": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "55d4db0e-afa9-5d07-aa98-c91d0e852d96",
+      "width": 260,
+      "x": 12510.0,
+      "y": 534.39797,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 150.0,
+      "layer": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "1682085c-562d-5842-a4fc-47a79e5efe67",
+      "width": 300,
+      "x": 13100.0,
+      "y": 527.68997,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "c7540b86-32cd-5ce5-955f-2b38e3526305",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 120.0,
+      "layer": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "c29f3ee9-d775-5541-9979-14f5e96bfb8e",
+      "width": 240,
+      "x": 13825.0,
+      "y": 537.75197,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 330.0,
+      "layer": "",
+      "name": "DjurdjuraAncientColumn",
+      "persistentUuid": "c0f70947-c5a8-5467-a57d-a3aa35d8fbde",
+      "width": 165,
+      "x": 10150.0,
+      "y": 415.41826,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 360.0,
+      "layer": "",
+      "name": "DjurdjuraAncientColumn",
+      "persistentUuid": "2ca35f08-7823-575d-9984-7c544be27d70",
+      "width": 180,
+      "x": 11420.0,
+      "y": 360.63811,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "4c37c28b-3e01-53e8-9dc3-c0fa54620c27",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 340.0,
+      "layer": "",
+      "name": "DjurdjuraAncientColumn",
+      "persistentUuid": "a5867f2a-7db2-5d99-b197-5441534189b4",
+      "width": 170,
+      "x": 12270.0,
+      "y": 440.49154,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "5df37aa5-f6f2-4d0f-a9d1-7b41d45a89f0",
+      "width": 180,
+      "x": 125.0,
+      "y": 582.46449,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 95.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "31a1e2f4-d45c-4994-af01-d5f3dc718f3c",
+      "width": 190,
+      "x": 570.0,
+      "y": 580.21251,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6eedc24b-6789-58d5-96a4-763e93db1f6a",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "c04a0207-0049-4509-8514-12787ba337ee",
+      "width": 200,
+      "x": 1310.0,
+      "y": 577.96054,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 95.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "6cdde16e-3524-5b6d-8b90-998547bc4b98",
+      "width": 190,
+      "x": 1660.0,
+      "y": 500.21251,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 112.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "c3971136-bf06-5f0e-b5ea-e7d92835397e",
+      "width": 225,
+      "x": 1960.0,
+      "y": 552.33061,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "7580b482-aee0-5520-a6fd-92f58c73f979",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "71e169b3-7b04-5adf-b902-3d092ddba51e",
+      "width": 180,
+      "x": 2310.0,
+      "y": 562.46449,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "6fb80949-90c3-5c82-86a7-cecd297499fe",
+      "width": 220,
+      "x": 2760.0,
+      "y": 503.4566,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "a35acad2-f2dd-5ec9-b0c0-25bc3b927abd",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 85.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "233a407d-6572-59bd-960b-951b0df19ea4",
+      "width": 170,
+      "x": 3050.0,
+      "y": 514.71646,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 115.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "cc63788c-df75-5b98-861a-b1f142e36142",
+      "width": 230,
+      "x": 3450.0,
+      "y": 576.20462,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6c97081f-baac-5b8d-aa87-3aff253cfaa1",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 125.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "807c9872-61d6-5370-8d8d-a958b74a3306",
+      "width": 250,
+      "x": 3840.0,
+      "y": 521.70068,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 105.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "fa9b9ebc-fdaf-5bb0-a444-33bc390e4f0b",
+      "width": 210,
+      "x": 4330.0,
+      "y": 530.70857,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "5290a512-4d94-518a-a873-f3b27a09b8fe",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 87.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "d73ef3d1-4ecb-5ea7-b7cd-d3a2a32ca083",
+      "width": 175,
+      "x": 4560.0,
+      "y": 538.59047,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 107.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "993fa3ab-e5ba-5f83-8095-cd2630124817",
+      "width": 215,
+      "x": 5400.0,
+      "y": 529.58258,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "9e57e7f8-1c00-59fc-aa40-cdcd303b6c1f",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "8552658a-a35c-5509-8b33-da65aad0cf7a",
+      "width": 200,
+      "x": 5890.0,
+      "y": 532.96054,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 95.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "835ec5f1-3cc0-5a86-828e-669d2ff15c30",
+      "width": 190,
+      "x": 6710.0,
+      "y": 535.21251,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "34c48abf-273e-50fd-a77e-213b65fe57ef",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "5db0a6fd-7844-55a3-8321-574590e7cfea",
+      "width": 180,
+      "x": 9390.0,
+      "y": 537.46449,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "50059489-40e0-5ffe-bf96-eb8424041edf",
+      "width": 220,
+      "x": 9740.0,
+      "y": 528.4566,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "2cb764a0-4657-5cac-9e53-7880bb0ec513",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 67.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "aa5a5e07-88a4-5115-b8bc-b1a677e9a106",
+      "width": 135,
+      "x": 10240.0,
+      "y": 547.59837,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "d2daf0ab-309c-5e27-828f-df345d55f403",
+      "width": 180,
+      "x": 11230.0,
+      "y": 497.46449,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "f8c5158f-28fc-5d48-918b-aa28d9931965",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 67.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "88ec0a70-d188-5b6c-a492-b1a29681edd8",
+      "width": 135,
+      "x": 11920.0,
+      "y": 577.59837,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 85.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "c76b96a8-f156-5f08-9299-4898efc39c3c",
+      "width": 170,
+      "x": 12600.0,
+      "y": 539.71646,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "7deac4de-602f-50a0-a496-22aefbf6c1a2",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 80.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "d788070a-6b2b-59c6-aa85-3e79d01f291a",
+      "width": 160,
+      "x": 13420.0,
+      "y": 541.96843,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "deaa16de-107b-52d5-aba7-8a71f9165a95",
+      "width": 200,
+      "x": 13900.0,
+      "y": 532.96054,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "613d6133-177d-5b73-b37c-fcf62e822eb1",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 155.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "e7df3f98-9506-5d22-aecc-8c33248ed3e6",
+      "width": 310,
+      "x": 46.0,
+      "y": 697.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 130.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "50551ab4-5934-5e38-a0a5-c1189941d238",
+      "width": 260,
+      "x": 1069.0,
+      "y": 700.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "8f9cc9ea-3fce-5718-ab25-bc61b3d57108",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 140.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "c31fb247-3c71-57a5-9f26-0cb9cc059cc9",
+      "width": 280,
+      "x": 1839.0,
+      "y": 700.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 160.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "8eef4508-a6d4-5d35-a179-b3de6c8d752f",
+      "width": 320,
+      "x": 2477.0,
+      "y": 710.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "0ca4adcf-2370-50b5-a641-fa9ca0a0ca42",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 122.5,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "ca971343-7c3f-5f89-8383-d4f92866e9fc",
+      "width": 245,
+      "x": 3027.0,
+      "y": 693.75,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 165.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "f9b96c4f-882d-5a79-a092-514f01fd28f6",
+      "width": 330,
+      "x": 3819.0,
+      "y": 702.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "a7a55576-d84f-5ecc-9660-e8591a8411e1",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 142.5,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "4907b46c-e4bd-50ec-beae-2b11be5b195f",
+      "width": 285,
+      "x": 4611.0,
+      "y": 698.75,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 135.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "36eac8c4-3503-5b34-abb0-da99a6ada398",
+      "width": 270,
+      "x": 5975.0,
+      "y": 697.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "4bf0d8da-2daa-57c5-bd1f-dbb4da0c73ef",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 150.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "55bf7596-b01f-5109-813c-83846d82d82a",
+      "width": 300,
+      "x": 7350.0,
+      "y": 700.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 140.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "1135fa7a-447f-53fc-b4e6-726b8b135f6d",
+      "width": 280,
+      "x": 10331.0,
+      "y": 700.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "089b0a65-c3bb-5f63-9de7-d26ec8ea3491",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 125.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "dbba78e1-7747-5d5c-a109-feef5ec7ae42",
+      "width": 250,
+      "x": 11156.0,
+      "y": 702.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 120.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "1a0bc962-8d7f-5148-a473-cdea893ba689",
+      "width": 240,
+      "x": 12421.0,
+      "y": 705.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "0c1c4a2c-2999-5285-921c-05cf47705e79",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 122.5,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "2be4a73a-4974-58a3-b04b-09f9979c467d",
+      "width": 245,
+      "x": 13818.0,
+      "y": 698.75,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 132.5,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "fabda5ee-147e-5574-8cba-deb6a67ff3f6",
+      "width": 265,
+      "x": 14588.0,
+      "y": 703.75,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "60d355f9-68b1-522b-a62a-107969a4c208",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 155.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "1aab204c-f651-5f64-b189-4c62df787705",
+      "width": 310,
+      "x": 15292.0,
+      "y": 702.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
     }
   ],
   "objects": [
@@ -601,7 +1637,14 @@
       "persistentUuid": "ed6ec972-02cb-451a-b447-c07c84258c95",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "b2551721-7273-512e-a33a-6fd433c0e5cb",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -619,8 +1662,8 @@
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
-                    "y": 0
+                    "x": 1086.0,
+                    "y": 362.0
                   },
                   "centerPoint": {
                     "automatic": true,
@@ -662,7 +1705,14 @@
       "persistentUuid": "28df908e-314b-47cd-a56e-b68be1d8ae9e",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "8e6b04fd-8e5d-52fe-8836-c347ee4ea2b3",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -680,8 +1730,8 @@
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
-                    "y": 0
+                    "x": 1086.0,
+                    "y": 362.0
                   },
                   "centerPoint": {
                     "automatic": true,
@@ -741,8 +1791,8 @@
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
-                    "y": 0
+                    "x": 1086.0,
+                    "y": 362.0
                   },
                   "centerPoint": {
                     "automatic": true,
@@ -784,7 +1834,14 @@
       "persistentUuid": "02e168c2-0ac7-4a13-8ea9-97a09a7735ed",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "ee7d147b-b499-5d90-9361-cf9b3de811b8",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -802,8 +1859,8 @@
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
-                    "y": 0
+                    "x": 887.0,
+                    "y": 443.5
                   },
                   "centerPoint": {
                     "automatic": true,
@@ -1097,6 +2154,278 @@
         "lineHeight": 0,
         "color": "255;255;255"
       }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "80e34c87-07d4-5efa-b27a-32923d47684a",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "742b57f7-dfb2-53f3-a149-22f5027396aa",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/djurdjura/decorations/kabyle_house.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 887.0,
+                    "y": 443.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1774,
+                        "y": 0
+                      },
+                      {
+                        "x": 1774,
+                        "y": 887
+                      },
+                      {
+                        "x": 0,
+                        "y": 887
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraSanctuary",
+      "persistentUuid": "30036e15-c25c-5380-a996-0d5041f1af95",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "372d83ba-e78a-5ad4-b1f1-7bfd5ad6e0a3",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/djurdjura/decorations/sanctuary.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 768.0,
+                    "y": 512.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1536,
+                        "y": 0
+                      },
+                      {
+                        "x": 1536,
+                        "y": 1024
+                      },
+                      {
+                        "x": 0,
+                        "y": 1024
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "5316c50a-af4b-53dc-a631-4637eabffe9a",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "9ff885fb-5c48-5932-bb00-4263958c8cab",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/citadelle/decorations/broken_column.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 887.0,
+                    "y": 443.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1774,
+                        "y": 0
+                      },
+                      {
+                        "x": 1774,
+                        "y": 887
+                      },
+                      {
+                        "x": 0,
+                        "y": 887
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraAncientColumn",
+      "persistentUuid": "3cb118c3-d6ba-5a9f-9367-abdd75465ed5",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "a58a1ddb-e77d-5429-90a1-7d207b750ee5",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/citadelle/decorations/ancient_column.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 443.5,
+                    "y": 887.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 887,
+                        "y": 0
+                      },
+                      {
+                        "x": 887,
+                        "y": 1774
+                      },
+                      {
+                        "x": 0,
+                        "y": 1774
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -1122,10 +2451,79 @@
       },
       {
         "objectName": "SessionOverlay"
+      },
+      {
+        "objectName": "DjurdjuraKabyleHouse"
+      },
+      {
+        "objectName": "DjurdjuraSanctuary"
+      },
+      {
+        "objectName": "DjurdjuraBrokenColumn"
+      },
+      {
+        "objectName": "DjurdjuraAncientColumn"
       }
     ]
   },
   "events": [
+    {
+      "colorB": 133,
+      "colorG": 177,
+      "colorR": 80,
+      "creationTime": 0,
+      "name": "Environment — Initialize Decorations",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "MirroredDecorations",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "MirroredDecorations",
+                    "MirrorX",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "FlippableCapability::FlippableBehavior::FlipX"
+                  },
+                  "parameters": [
+                    "MirroredDecorations",
+                    "Flippable",
+                    "yes"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
     {
       "type": "BuiltinCommonInstructions::Link",
       "include": {

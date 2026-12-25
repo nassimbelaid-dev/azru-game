@@ -715,6 +715,38 @@
         "name": "assets/interactables/portals/portal_open.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/environments/djurdjura/decorations/kabyle_house.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/djurdjura/decorations/kabyle_house.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/djurdjura/decorations/sanctuary.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/djurdjura/decorations/sanctuary.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/citadelle/decorations/broken_column.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/citadelle/decorations/broken_column.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/citadelle/decorations/ancient_column.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/citadelle/decorations/ancient_column.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },

@@ -1867,6 +1867,244 @@
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 95,
+      "layer": "",
+      "name": "CorruptedRotor",
+      "persistentUuid": "356a5dcb-36c4-4d8b-99c0-88a3d369cd1d",
+      "width": 95,
+      "x": 2100,
+      "y": 535,
+      "zOrder": 11,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "RotationSpeed",
+          "persistentUuid": "a6d3b108-6855-4a64-930a-7832635d7601",
+          "type": "number",
+          "value": 90
+        },
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "1a6b002b-d265-4227-9472-a5e2ae445f04",
+          "type": "number",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 115,
+      "layer": "",
+      "name": "CorruptedRotor",
+      "persistentUuid": "a6c545a4-f780-4266-83cb-e91036db1fec",
+      "width": 115,
+      "x": 11050,
+      "y": 470,
+      "zOrder": 11,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "RotationSpeed",
+          "persistentUuid": "a6d3b108-6855-4a64-930a-7832635d7601",
+          "type": "number",
+          "value": 145
+        },
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "1a6b002b-d265-4227-9472-a5e2ae445f04",
+          "type": "number",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 300,
+      "layer": "",
+      "name": "StoneGuardian",
+      "persistentUuid": "b98048d2-729b-4f49-a9b5-8c730b8e3056",
+      "width": 214.3646408839779,
+      "x": 12200,
+      "y": 605,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "EnemyHealth",
+          "persistentUuid": "da6afa73-d181-41d0-8595-c98f2ca7c08e",
+          "type": "number",
+          "value": 4
+        },
+        {
+          "name": "ContactDamage",
+          "persistentUuid": "dee86380-93af-4ceb-8174-33b1e58bf298",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "PatrolSpeed",
+          "persistentUuid": "2aef3c9f-e6a1-4891-9ec6-0869838054ba",
+          "type": "number",
+          "value": 110
+        },
+        {
+          "name": "PatrolRange",
+          "persistentUuid": "762b11a1-7a58-4e9d-9201-36155f6e9612",
+          "type": "number",
+          "value": 120
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 105.0,
+      "layer": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "bb2d4734-7976-4d30-a27d-4dab2269f99d",
+      "width": 210,
+      "x": 3280,
+      "y": 589.3094701,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "9ff885fb-5c48-5932-bb00-4263958c8cab",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 250.0,
+      "layer": "",
+      "name": "DjurdjuraAncientColumn",
+      "persistentUuid": "aaeb3a6c-d92e-4ac5-bbe6-5611ef8b40f0",
+      "width": 125,
+      "x": 4110,
+      "y": 451.6910936,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 95.0,
+      "layer": "",
+      "name": "DjurdjuraBrokenColumn",
+      "persistentUuid": "2df47df3-9598-4827-83fa-080bd6100497",
+      "width": 190,
+      "x": 4450,
+      "y": 542.7085682,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "c6974136-105f-4803-9659-46c2bc52a83f",
+      "width": 110,
+      "x": 2900,
+      "y": 280,
+      "zOrder": 14,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "e5c6a435-7955-471f-a169-7381588391d2",
+      "width": 110,
+      "x": 9580,
+      "y": 205,
+      "zOrder": 15,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "6b1c7c1b-1dde-4c40-9dcb-473e20ae00a7",
+      "width": 110,
+      "x": 12740,
+      "y": 195,
+      "zOrder": 16,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 112,
+      "layer": "",
+      "name": "GrimoirePage",
+      "persistentUuid": "c6d16af1-ffe9-4796-aaea-99c25f4b9a79",
+      "width": 112,
+      "x": 12020,
+      "y": 225,
+      "zOrder": 17,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100,
+      "layer": "",
+      "name": "HealthTalisman",
+      "persistentUuid": "3856e458-dab6-4105-b419-934ef8d43222",
+      "width": 100,
+      "x": 3400,
+      "y": 530,
+      "zOrder": 18,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100,
+      "layer": "",
+      "name": "HealthTalisman",
+      "persistentUuid": "99e0f5d5-2826-4561-a0db-18e1fa2c7fb4",
+      "width": 100,
+      "x": 11690,
+      "y": 515,
+      "zOrder": 18,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
     }
   ],
   "objects": [

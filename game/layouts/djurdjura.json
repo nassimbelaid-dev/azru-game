@@ -163,13 +163,13 @@
       "name": "CheckpointX",
       "persistentUuid": "13b45c2c-1127-4b9b-8388-d47974b47df4",
       "type": "number",
-      "value": 252
+      "value": 320
     },
     {
       "name": "CheckpointY",
       "persistentUuid": "cc8a1254-6df8-498e-9f83-569d0a2761d3",
       "type": "number",
-      "value": 602
+      "value": 620
     },
     {
       "name": "DamageRequest",
@@ -236,6 +236,66 @@
       "persistentUuid": "3c2dce37-1ff4-57b9-98b2-7fe6751565d8",
       "type": "number",
       "value": 300
+    },
+    {
+      "name": "TerrainProbeEnabled",
+      "persistentUuid": "56219a68-6c85-5387-a5de-a3c919560af7",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "TerrainProbeReady",
+      "persistentUuid": "7267051d-39f7-5ffb-a864-7a852c8aa2f3",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "TerrainProbeActive",
+      "persistentUuid": "f151ba3b-245d-57d0-890c-a854913109f5",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "TerrainProbeGroundX",
+      "persistentUuid": "f96d637c-2f5b-58ba-9fe6-225c5e2db9ca",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "TerrainProbeGroundY",
+      "persistentUuid": "9dc2a83b-cff7-5c6f-a46a-e411ee6eb5d8",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "TerrainProbeStartX",
+      "persistentUuid": "f4517a4a-83ab-577b-83fb-4684066e6bdf",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "TerrainProbeStartY",
+      "persistentUuid": "47499ced-edc0-545f-a319-c2945e0b5963",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "TerrainProbeMinY",
+      "persistentUuid": "ea8e9955-973c-547c-abaf-6fa798703df3",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "TerrainProbeHealth",
+      "persistentUuid": "3e91163d-7086-52ac-aed2-f29ec4d7d7fe",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "TerrainProbeMessage",
+      "persistentUuid": "5c666695-993d-54be-96cd-a90349fcc0f4",
+      "type": "string",
+      "value": "Mesure prête : sautez depuis le sol."
     }
   ],
   "instances": [
@@ -247,69 +307,9 @@
       "name": "Itri",
       "persistentUuid": "d599c257-24f4-4ff1-9488-15a7c669254a",
       "width": 350,
-      "x": 420,
-      "y": 602,
+      "x": 320,
+      "y": 620,
       "zOrder": 1,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 126,
-      "layer": "",
-      "name": "JumpThroughPlatform",
-      "persistentUuid": "317c929f-2b96-4fee-95ce-36116f6d6d87",
-      "width": 529,
-      "x": 1326,
-      "y": 95,
-      "zOrder": 3,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 132,
-      "layer": "",
-      "name": "JumpThroughPlatform",
-      "persistentUuid": "b1096802-1c36-4b94-a6e3-a1cca6bfc7a7",
-      "width": 395,
-      "x": 1716,
-      "y": 206,
-      "zOrder": 5,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 232,
-      "layer": "",
-      "name": "GroundSprite",
-      "persistentUuid": "b37a21eb-7518-4e9d-9b58-0492ec922cf1",
-      "width": 695,
-      "x": 0,
-      "y": 543,
-      "zOrder": 6,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 232,
-      "layer": "",
-      "name": "GroundSprite",
-      "persistentUuid": "73124656-252d-4d4a-95b7-fff61737a79e",
-      "width": 695,
-      "x": 695,
-      "y": 543,
-      "zOrder": 6,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -322,8 +322,8 @@
       "name": "RestorationStone",
       "persistentUuid": "cd02b49a-6865-41ba-84e1-b67723118650",
       "width": 444,
-      "x": 1030,
-      "y": 189,
+      "x": 4688.0,
+      "y": 119.3253589,
       "zOrder": 8,
       "numberProperties": [],
       "stringProperties": [],
@@ -339,149 +339,14 @@
     {
       "angle": 0,
       "customSize": true,
-      "height": 409,
+      "height": 853.4381139,
       "layer": "",
       "name": "RestorationBridge",
       "persistentUuid": "132c773c-1a3a-4513-b26e-1754977e83eb",
-      "width": 1225.9999999999998,
-      "x": 1288,
-      "y": 511,
+      "width": 2560.3143418,
+      "x": 6817.4852652,
+      "y": 362.8192534,
       "zOrder": 9,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 412,
-      "layer": "",
-      "name": "GroundSprite",
-      "persistentUuid": "f8699edb-2c8a-43bd-875d-1e403d95ab60",
-      "width": 1422,
-      "x": 2366,
-      "y": -24,
-      "zOrder": 10,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 86.00000000000001,
-      "layer": "",
-      "name": "CorruptedRotor",
-      "persistentUuid": "732cf97e-a03d-4d26-8823-fc01557a662e",
-      "width": 86.00000000000001,
-      "x": 1006,
-      "y": 410,
-      "zOrder": 11,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 171,
-      "layer": "",
-      "name": "CorruptedOrb",
-      "persistentUuid": "348c7903-01c2-4b77-b7be-0a8759060596",
-      "width": 171,
-      "x": 1015,
-      "y": 187,
-      "zOrder": 12,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 148,
-      "layer": "",
-      "name": "CorruptionWave",
-      "persistentUuid": "527e1454-458e-461e-85be-0eb71f7f92ec",
-      "width": 144,
-      "x": 657,
-      "y": 407,
-      "zOrder": 13,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 82,
-      "layer": "",
-      "name": "MemoryFragment",
-      "persistentUuid": "c6974136-105f-4803-9659-46c2bc52a83f",
-      "width": 82,
-      "x": 100,
-      "y": 510,
-      "zOrder": 14,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 82,
-      "layer": "",
-      "name": "MemoryFragment",
-      "persistentUuid": "e5c6a435-7955-471f-a169-7381588391d2",
-      "width": 82,
-      "x": 240,
-      "y": 510,
-      "zOrder": 15,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 82,
-      "layer": "",
-      "name": "MemoryFragment",
-      "persistentUuid": "6b1c7c1b-1dde-4c40-9dcb-473e20ae00a7",
-      "width": 82,
-      "x": 500,
-      "y": 510,
-      "zOrder": 16,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 76,
-      "layer": "",
-      "name": "GrimoirePage",
-      "persistentUuid": "c6d16af1-ffe9-4796-aaea-99c25f4b9a79",
-      "width": 76,
-      "x": 340,
-      "y": 510,
-      "zOrder": 17,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 84,
-      "layer": "",
-      "name": "HealthTalisman",
-      "persistentUuid": "3856e458-dab6-4105-b419-934ef8d43222",
-      "width": 84,
-      "x": 570,
-      "y": 530,
-      "zOrder": 18,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -494,24 +359,9 @@
       "name": "Checkpoint",
       "persistentUuid": "3aceb983-9e87-4187-98dc-5b911a236278",
       "width": 172,
-      "x": 810,
-      "y": 602,
+      "x": 5740,
+      "y": 575,
       "zOrder": 19,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 250,
-      "layer": "",
-      "name": "Portal",
-      "persistentUuid": "40a5a8da-a65d-4e1f-a946-cd763d9d286e",
-      "width": 250,
-      "x": 1661,
-      "y": 616,
-      "zOrder": 20,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -1627,6 +1477,396 @@
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 233.3333333,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "b37a21eb-7518-4e9d-9b58-0492ec922cf1",
+      "width": 700.0,
+      "x": 0.0,
+      "y": 560.6998158,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 233.3333333,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "a235fe94-23c7-56a0-a389-2421fe554cda",
+      "width": 700.0,
+      "x": 700.0,
+      "y": 560.6998158,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 268.1481481,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "a18f5ac6-a81a-5d34-ba55-6e3421973d62",
+      "width": 400.0,
+      "x": 1400.0,
+      "y": 471.8518519,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 213.3333333,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "297cede7-2b27-5805-8c3c-661280a1ee6f",
+      "width": 640.0,
+      "x": 1800.0,
+      "y": 545.7826888,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 254.7407407,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "0cc0dd86-636e-51d2-a317-859b4c3bd555",
+      "width": 510.0,
+      "x": 2620.0,
+      "y": 485.2592593,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 173.3333333,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "090483b0-f375-524f-a7d0-170bd071313d",
+      "width": 520.0,
+      "x": 3130.0,
+      "y": 580.9484346,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 221.2222222,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "d58d943f-0cec-57e1-b99d-036416826c4a",
+      "width": 500.0,
+      "x": 3650.0,
+      "y": 518.7777778,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 221.2222222,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "962ad506-1a21-5249-b901-c3b0df7764a0",
+      "width": 500.0,
+      "x": 4150.0,
+      "y": 518.7777778,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 274.8518519,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "e7f7b1cf-24bf-52a6-9486-d7f21bd3fd38",
+      "width": 650.0,
+      "x": 4650.0,
+      "y": 465.1481481,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 246.6666667,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "84d684da-c693-5861-a4e2-7981ffc28063",
+      "width": 740.0,
+      "x": 5300.0,
+      "y": 512.3112339,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 221.2222222,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "5f7b3b76-ef3c-5e66-a740-b5a86250b7a0",
+      "width": 510,
+      "x": 6440,
+      "y": 518.7777778,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 225.0,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "4a4c638d-bb26-502d-89e0-146ffd90edf0",
+      "width": 675.0,
+      "x": 9250.0,
+      "y": 517.8176796,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 225.0,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "932cb722-9778-5f3c-9b66-ad2070e18389",
+      "width": 675.0,
+      "x": 9925.0,
+      "y": 517.8176796,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 290.0,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "302a9286-c2ad-55f6-933e-889a193265e5",
+      "width": 870.0,
+      "x": 10780.0,
+      "y": 461.2983425,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 250.0,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "a3820ff4-66f7-5fa5-8803-635dfea3cb5f",
+      "width": 750.0,
+      "x": 11650.0,
+      "y": 541.4640884,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 266.6666667,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "7c8d6afc-a6f6-5ce6-94f1-a5e176d5904a",
+      "width": 800.0,
+      "x": 12400.0,
+      "y": 507.2283609,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 266.6666667,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "256425b6-a681-5e3a-ae8f-62c060b577e7",
+      "width": 800.0,
+      "x": 13200.0,
+      "y": 507.2283609,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 123.690205,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "317c929f-2b96-4fee-95ce-36116f6d6d87",
+      "width": 371.070615,
+      "x": 2714.4646925,
+      "y": 366.9476082,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 86.5831435,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "b1096802-1c36-4b94-a6e3-a1cca6bfc7a7",
+      "width": 259.7494305,
+      "x": 9225.1252847,
+      "y": 414.8633257,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 109.2596811,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "ccb7e783-a81d-5572-913d-26823295c520",
+      "width": 327.7790433,
+      "x": 9403.6104784,
+      "y": 286.9703872,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 115.4441913,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "0e04fbc9-93c2-5f17-8262-f7bf175c7d76",
+      "width": 346.332574,
+      "x": 11356.833713,
+      "y": 359.8177677,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 144.3052392,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "1341bcc7-9d24-5504-9a7b-3a4d95db0aaf",
+      "width": 432.9157175,
+      "x": 11748.5421412,
+      "y": 264.7722096,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 53.5990888,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "3d3600d8-0902-510b-9d2e-430b2d873b77",
+      "width": 160.7972665,
+      "x": 12464.6013667,
+      "y": 421.3439636,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 57.7220957,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "82c0c47e-35a2-55bb-a023-a00bb2ea6c8c",
+      "width": 173.166287,
+      "x": 12643.4168565,
+      "y": 294.9088838,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 172,
+      "layer": "",
+      "name": "Checkpoint",
+      "persistentUuid": "86de7077-1c3b-5d58-9414-ab11d6418c34",
+      "width": 172,
+      "x": 9650,
+      "y": 575,
+      "zOrder": 19,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "TerrainProbeHUD",
+      "persistentUuid": "99ca7130-5ec2-54bc-9d39-2080f7d039d2",
+      "width": 0,
+      "x": 24,
+      "y": 144,
+      "zOrder": 102,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
     }
   ],
   "objects": [
@@ -2426,6 +2666,50 @@
           ]
         }
       ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": true,
+      "italic": false,
+      "name": "TerrainProbeHUD",
+      "persistentUuid": "9511813d-45cc-561d-bb7e-02081f3b2e17",
+      "smoothed": false,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": true,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": false,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -2463,6 +2747,9 @@
       },
       {
         "objectName": "DjurdjuraAncientColumn"
+      },
+      {
+        "objectName": "TerrainProbeHUD"
       }
     ]
   },
@@ -2772,6 +3059,114 @@
         "includeConfig": 0
       },
       "target": "ProgressionEvents"
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Terrain — Horizontal Bounds",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "Itri.X()",
+                "<",
+                "LevelLeft + Itri.Width() * 70 / 1024"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Itri",
+                "=",
+                "LevelLeft + Itri.Width() * 70 / 1024"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
+              },
+              "parameters": [
+                "Itri",
+                "PlatformerObject",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "Itri.X()",
+                ">",
+                "LevelRight - Itri.Width() * 70 / 1024"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Itri",
+                "=",
+                "LevelRight - Itri.Width() * 70 / 1024"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
+              },
+              "parameters": [
+                "Itri",
+                "PlatformerObject",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
     },
     {
       "type": "BuiltinCommonInstructions::Link",
@@ -3178,6 +3573,479 @@
                 "Text",
                 "=",
                 "\"VICTOIRE\""
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Terrain — Temporary Jump Measurement",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "KeyFromTextJustPressed"
+              },
+              "parameters": [
+                "",
+                "\"t\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "TerrainProbeEnabled",
+                "=",
+                "1 - TerrainProbeEnabled"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "TerrainProbeActive",
+                "False",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "TerrainProbeReady",
+                "False",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "TerrainProbeMessage",
+                "=",
+                "\"Mesure prête : sautez depuis le sol.\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "TerrainProbeEnabled",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeActive",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Health",
+                    "<",
+                    "TerrainProbeHealth"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeActive",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeReady",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeMessage",
+                    "=",
+                    "\"Mesure annulée : chute ou dégât.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeActive",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeReady",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlatformBehavior::IsOnFloor",
+                    "inverted": true
+                  },
+                  "parameters": [
+                    "Itri",
+                    "PlatformerObject"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeActive",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeReady",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeStartX",
+                    "=",
+                    "TerrainProbeGroundX"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeStartY",
+                    "=",
+                    "TerrainProbeGroundY"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeMinY",
+                    "=",
+                    "min(TerrainProbeGroundY, Itri.Y())"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeHealth",
+                    "=",
+                    "Health"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeMessage",
+                    "=",
+                    "\"Mesure en cours...\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeActive",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeMinY",
+                    "=",
+                    "min(TerrainProbeMinY, Itri.Y())"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeActive",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlatformBehavior::IsOnFloor"
+                  },
+                  "parameters": [
+                    "Itri",
+                    "PlatformerObject"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeMessage",
+                    "=",
+                    "\"Hauteur : \" + ToString(floor(max(0, TerrainProbeStartY - TerrainProbeMinY) + 0.5)) + \" px | Portée : \" + ToString(floor(abs(Itri.X() - TerrainProbeStartX) + 0.5)) + \" px | Delta Y : \" + ToString(floor(Itri.Y() - TerrainProbeStartY + 0.5)) + \" px\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeActive",
+                    "False",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeActive",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlatformBehavior::IsOnFloor"
+                  },
+                  "parameters": [
+                    "Itri",
+                    "PlatformerObject"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeGroundX",
+                    "=",
+                    "Itri.X()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeGroundY",
+                    "=",
+                    "Itri.Y()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "TerrainProbeReady",
+                    "True",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TerrainProbeHUD",
+                    "Text",
+                    "=",
+                    "\"MESURE TERRAIN (T pour masquer)\" + NewLine() + TerrainProbeMessage + NewLine() + \"X : \" + ToString(floor(Itri.X()+0.5)) + \" | Y : \" + ToString(floor(Itri.Y()+0.5))"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "TerrainProbeEnabled",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TerrainProbeHUD",
+                "Text",
+                "=",
+                "\"\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable",
+                "inverted": true
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TerrainProbeHUD",
+                "Text",
+                "=",
+                "\"\""
               ]
             }
           ]

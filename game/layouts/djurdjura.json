@@ -378,7 +378,7 @@
           "name": "UnlocksWind",
           "persistentUuid": "1d859f39-9415-4086-99f1-177bc8f9b33f",
           "type": "boolean",
-          "value": false
+          "value": true
         }
       ]
     },
@@ -857,6 +857,30 @@
           "persistentUuid": "ec5a95e8-8224-481e-8c68-a91800fe77b2",
           "type": "boolean",
           "value": false
+        },
+        {
+          "name": "DeckLeft",
+          "persistentUuid": "732af8a3-fda0-4cac-8a6c-b219311672ce",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "DeckY",
+          "persistentUuid": "56fdcb8e-6cbd-4696-aca4-edfefe49d9f6",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "DeckSpan",
+          "persistentUuid": "9eee76ba-6c5e-43cd-9932-62471b633559",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "GeometryAdjusted",
+          "persistentUuid": "fc50be5d-ce42-47d4-93b5-59b4b2a1e517",
+          "type": "boolean",
+          "value": false
         }
       ],
       "effects": [],
@@ -1152,11 +1176,197 @@
       "target": "CollectibleEvents"
     },
     {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Bridge — Capture Inactive Geometry",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "RestorationBridge",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "RestorationBridge",
+                    "Restored",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberObjectVariable"
+                  },
+                  "parameters": [
+                    "RestorationBridge",
+                    "DeckLeft",
+                    "=",
+                    "RestorationBridge.X() + RestorationBridge.Width() * 70 / 2172"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberObjectVariable"
+                  },
+                  "parameters": [
+                    "RestorationBridge",
+                    "DeckY",
+                    "=",
+                    "RestorationBridge.Y() + RestorationBridge.Height() * 180 / 724"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberObjectVariable"
+                  },
+                  "parameters": [
+                    "RestorationBridge",
+                    "DeckSpan",
+                    "=",
+                    "RestorationBridge.Width() * 2036 / 2172"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetObjectVariableAsBoolean"
+                  },
+                  "parameters": [
+                    "RestorationBridge",
+                    "GeometryAdjusted",
+                    "False"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
       "type": "BuiltinCommonInstructions::Link",
       "include": {
         "includeConfig": 0
       },
       "target": "PowerEvents"
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Bridge — Align Restored Geometry",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "RestorationBridge",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BooleanObjectVariable"
+              },
+              "parameters": [
+                "RestorationBridge",
+                "Restored",
+                "True",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "BooleanObjectVariable"
+              },
+              "parameters": [
+                "RestorationBridge",
+                "GeometryAdjusted",
+                "False",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "VarObjet"
+              },
+              "parameters": [
+                "RestorationBridge",
+                "DeckSpan",
+                ">",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetSize"
+              },
+              "parameters": [
+                "RestorationBridge",
+                "Resizable",
+                "RestorationBridge.Variable(DeckSpan) * 1493 / 1385",
+                "RestorationBridge.Variable(DeckSpan) * 640 / 1385"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "RestorationBridge",
+                "=",
+                "RestorationBridge.Variable(DeckLeft) - RestorationBridge.Variable(DeckSpan) * 55 / 1385",
+                "=",
+                "RestorationBridge.Variable(DeckY) - RestorationBridge.Variable(DeckSpan) * 180 / 1385"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetObjectVariableAsBoolean"
+              },
+              "parameters": [
+                "RestorationBridge",
+                "GeometryAdjusted",
+                "True"
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
     },
     {
       "type": "BuiltinCommonInstructions::Link",

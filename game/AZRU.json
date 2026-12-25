@@ -794,8 +794,8 @@
           "canGrabWithoutMoving": true,
           "deceleration": 2200,
           "gravity": 1500,
-          "jumpSpeed": 650,
-          "jumpSustainTime": 0.1,
+          "jumpSpeed": 835,
+          "jumpSustainTime": 0.13,
           "ladderClimbingSpeed": 150,
           "maxFallingSpeed": 900,
           "maxSpeed": 300,
@@ -3436,7 +3436,7 @@
           "name": "UnlocksWind",
           "persistentUuid": "1d859f39-9415-4086-99f1-177bc8f9b33f",
           "type": "boolean",
-          "value": true
+          "value": false
         }
       ],
       "effects": [],

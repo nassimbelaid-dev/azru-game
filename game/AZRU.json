@@ -4708,67 +4708,6 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "HUDPanel",
-      "persistentUuid": "832c4954-9960-5375-b3bf-1db42e1a06a5",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "animations": [
-        {
-          "name": "Panel",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.1,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/ui/panels/results_panel.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 139,
-                    "y": 133
-                  },
-                  "centerPoint": {
-                    "automatic": false,
-                    "name": "centre",
-                    "x": 780.5,
-                    "y": 503.5
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 1561,
-                        "y": 0
-                      },
-                      {
-                        "x": 1561,
-                        "y": 1007
-                      },
-                      {
-                        "x": 0,
-                        "y": 1007
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
       "name": "HUDHeart",
       "persistentUuid": "5c599776-4b01-58ba-86f9-092f24df810b",
       "type": "Sprite",
@@ -5198,13 +5137,13 @@
       "textAlignment": "left",
       "characterSize": 26,
       "color": {
-        "r": 245,
-        "g": 238,
-        "b": 219
+        "r": 255,
+        "g": 255,
+        "b": 255
       },
       "content": {
         "bold": true,
-        "isOutlineEnabled": false,
+        "isOutlineEnabled": true,
         "isShadowEnabled": false,
         "italic": false,
         "outlineColor": "0;0;0",
@@ -5222,7 +5161,7 @@
         "verticalTextAlignment": "top",
         "characterSize": 26,
         "lineHeight": 0,
-        "color": "245;238;219"
+        "color": "255;255;255"
       }
     },
     {
@@ -5242,16 +5181,16 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 245,
-        "g": 238,
-        "b": 219
+        "r": 255,
+        "g": 255,
+        "b": 255
       },
       "content": {
         "bold": true,
         "isOutlineEnabled": true,
         "isShadowEnabled": false,
         "italic": false,
-        "outlineColor": "28;35;38",
+        "outlineColor": "0;0;0",
         "outlineThickness": 2,
         "shadowAngle": 90,
         "shadowBlurRadius": 2,
@@ -5266,7 +5205,7 @@
         "verticalTextAlignment": "top",
         "characterSize": 18,
         "lineHeight": 0,
-        "color": "245;238;219"
+        "color": "255;255;255"
       }
     },
     {
@@ -5286,13 +5225,13 @@
       "textAlignment": "left",
       "characterSize": 19,
       "color": {
-        "r": 245,
-        "g": 238,
-        "b": 219
+        "r": 255,
+        "g": 255,
+        "b": 255
       },
       "content": {
         "bold": true,
-        "isOutlineEnabled": false,
+        "isOutlineEnabled": true,
         "isShadowEnabled": false,
         "italic": false,
         "outlineColor": "0;0;0",
@@ -5310,7 +5249,7 @@
         "verticalTextAlignment": "top",
         "characterSize": 19,
         "lineHeight": 0,
-        "color": "245;238;219"
+        "color": "255;255;255"
       }
     },
     {
@@ -5330,13 +5269,13 @@
       "textAlignment": "left",
       "characterSize": 15,
       "color": {
-        "r": 245,
-        "g": 238,
-        "b": 219
+        "r": 255,
+        "g": 255,
+        "b": 255
       },
       "content": {
         "bold": false,
-        "isOutlineEnabled": false,
+        "isOutlineEnabled": true,
         "isShadowEnabled": false,
         "italic": false,
         "outlineColor": "0;0;0",
@@ -5354,7 +5293,7 @@
         "verticalTextAlignment": "top",
         "characterSize": 15,
         "lineHeight": 0,
-        "color": "245;238;219"
+        "color": "255;255;255"
       }
     },
     {
@@ -5374,13 +5313,13 @@
       "textAlignment": "left",
       "characterSize": 15,
       "color": {
-        "r": 245,
-        "g": 238,
-        "b": 219
+        "r": 255,
+        "g": 255,
+        "b": 255
       },
       "content": {
         "bold": true,
-        "isOutlineEnabled": false,
+        "isOutlineEnabled": true,
         "isShadowEnabled": false,
         "italic": false,
         "outlineColor": "0;0;0",
@@ -5398,69 +5337,8 @@
         "verticalTextAlignment": "top",
         "characterSize": 15,
         "lineHeight": 0,
-        "color": "245;238;219"
+        "color": "255;255;255"
       }
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "HUDControlsPanel",
-      "persistentUuid": "1a7f95a9-5195-550d-b996-9dbbcc6b7ac0",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "animations": [
-        {
-          "name": "Panel",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.1,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/ui/panels/results_panel.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 139,
-                    "y": 133
-                  },
-                  "centerPoint": {
-                    "automatic": false,
-                    "name": "centre",
-                    "x": 780.5,
-                    "y": 503.5
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 1561,
-                        "y": 0
-                      },
-                      {
-                        "x": 1561,
-                        "y": 1007
-                      },
-                      {
-                        "x": 0,
-                        "y": 1007
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
     }
   ],
   "objectsFolderStructure": {
@@ -5548,9 +5426,6 @@
         "folderName": "GameplayHUD",
         "children": [
           {
-            "objectName": "HUDPanel"
-          },
-          {
             "objectName": "HUDHeart"
           },
           {
@@ -5579,9 +5454,6 @@
           },
           {
             "objectName": "HUDGrimoireKey"
-          },
-          {
-            "objectName": "HUDControlsPanel"
           }
         ]
       }

@@ -79,12 +79,11 @@ class TestMVP0508Tutorial(unittest.TestCase):
         self.assertTrue(has(entry("Portail scellé"),"conditions","NumberVariable",["FragmentsCollected","<","FragmentsRequired"]))
         self.assertTrue(has(entry("Tassili t'attend"),"conditions","NumberVariable",["FragmentsCollected",">=","FragmentsRequired"]))
 
-    def test_04_inactive_state_or_debug_probe_hides_the_hint(self):
+    def test_04_inactive_state_hides_the_hint(self):
         reset,compute=self.context["events"]
         self.assertEqual(reset["conditions"],[])
         self.assertTrue(has(reset,"actions","SetStringVariable",["TutorialHint","=",'""']))
         self.assertTrue(has(compute,"conditions","StringVariable",["GameState","=",'"Playing"']))
-        self.assertTrue(has(compute,"conditions","NumberVariable",["TerrainProbeEnabled","=","0"]))
         show,hide=self.display["events"]
         self.assertTrue(has(show,"conditions","StringVariable",["TutorialHint","=",'""'],True))
         self.assertTrue(has(hide,"conditions","StringVariable",["TutorialHint","=",'""']))
@@ -119,7 +118,6 @@ class TestMVP0508Tutorial(unittest.TestCase):
                     self.assertIn(a["parameters"][0],self.ui)
         names=[e.get("name",e.get("target")) for e in self.scene["events"]]
         self.assertLess(names.index("PowerEvents"),names.index("Tutorial — Contextual messages"))
-        self.assertLess(names.index("Terrain — Temporary Jump Measurement"),names.index("Tutorial — Contextual messages"))
         self.assertLess(names.index("Tutorial — Contextual messages"),names.index("Tutorial — Display"))
 
 

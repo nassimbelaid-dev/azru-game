@@ -7,13 +7,17 @@ Les trois versions évoluent dans le même dépôt et sur le même socle GDevelo
 | Étape | Livrable |
 |---|---|
 | MVP.01 — Initialisation | Projet partagé, architecture, scènes et calques, ressources portables, workflow testé, documentation et tag |
+| MVP.02 — Ressources graphiques | Charte artistique, sprites et assets locaux organisés et vérifiés |
 | MVP.03 — Socle jouable | Prototype du déplacement, sauts, plateformes, collisions et animations d'Itri |
 | MVP.04 — Mécaniques principales | Attaque, restauration des pierres, vent et dash, ennemis terrestres et volants, système de vie et dégâts |
 | MVP.04 — Progression | Fragments, souvenirs et pages du grimoire, objectifs et accès au chapitre suivant |
 | MVP.04 — Systèmes transversaux | Chronomètres par chapitre, score, meilleur score local persistant, checkpoints, caméra et parallaxe |
-| MVP.05 — Trois chapitres | Greyboxing puis habillage ; parcours progressifs Djurdjura, Tassili, Citadelle et boss final |
-| Navigation et présentation | MainMenu, Prologue, Victory, GameOver, HUD fonctionnel, transitions, musiques et SFX |
-| Validation | Tests de jeu, correction des erreurs, cohérence artistique et vérification pédagogique |
+| MVP.05 — Vertical Slice Djurdjura | Parcours de 14 000 px, mécaniques, habillage, tutoriel et HUD V3 sans encadrés ; recette du chapitre |
+| MVP.06 — Tassili | Nouveau parcours jouable, difficulté croissante, réutilisation des systèmes et HUD |
+| MVP.07 — Citadelle et boss | Dernier chapitre et affrontement final |
+| MVP.08 — Interface, navigation et narration | Interfaces définitives, menus, grimoire, transitions et récit |
+| MVP.09 — Audio, ambiance et feedback | Musiques originales ou autorisées, SFX et ambiance |
+| MVP.10 — Validation globale | Tests des trois chapitres, équilibrage final, GDD et livraison |
 
 Les systèmes sont d'abord développés dans une portion jouable, puis réutilisés dans les trois chapitres. Les niveaux et paramètres sont ajustés après les tests.
 
@@ -22,8 +26,15 @@ Les systèmes sont d'abord développés dans une portion jouable, puis réutilis
 - Socle des mécaniques et systèmes communs implémenté dans Djurdjura (04.01 à 04.12).
 - Ajustements finaux : saut rehaussé, pont aligné après restauration, déblocage explicite du vent, dash plus long avec protection de contact, collecte plus réactive.
 - Aucun système de charges ancestrales : règles de restauration actuelles conservées.
-- Documentation et dix contrôles statiques fournis. Fusion et tag `mvp.04` à réaliser par le binôme ; la recette d'exécution peut être complétée lors de l'intégration en cas d'anomalie.
-- MVP.05 : construire les parcours de Djurdjura, Tassili et Citadelle ; étendre les décors par modules/duplication horizontale sans étirement, conserver la parallaxe, fixer les limites de caméra et réutiliser les systèmes communs. Le jeu doit rester complet et démontrable avant les enrichissements V1/V2.
+- Documentation et dix contrôles statiques fournis ; MVP.04 fusionné et tag `mvp.04` publié d'après le bilan du binôme.
+- MVP.05 : construction du Djurdjura exclusivement, en tant que vertical slice. Étendre les décors par modules/duplication horizontale sans étirement, conserver la parallaxe, fixer les limites de caméra et réutiliser les systèmes communs.
+
+### Clôture du MVP.05 et passage au MVP.06
+
+- Djurdjura construit et documenté : six zones, 14 000 px, deux checkpoints, deux rotors et un gardien, trois fragments, un souvenir optionnel, restauration et vent, pont facultatif, tutoriel Tafsut et HUD graphique V2.
+- 69 contrôles statiques réussis ; recette GDevelop et équilibrage réel à confirmer sur les deux ordinateurs.
+- Fusion de `feat/mvp05-level-gameplay` sur main puis tag `mvp.05` après validation du binôme. Voir [MVP05.md](MVP05.md) et [RECETTE_MVP05.md](../tests/RECETTE_MVP05.md).
+- MVP.06 : construire le Tassili sans reconstruire le socle, diversifier les dangers et introduire progressivement les éléments réservés aux niveaux suivants. Le squelette Tassili n'est pas encore un deuxième niveau jouable.
 
 ### Critères pédagogiques à atteindre au MVP
 

@@ -232,66 +232,6 @@
       "value": 300
     },
     {
-      "name": "TerrainProbeEnabled",
-      "persistentUuid": "56219a68-6c85-5387-a5de-a3c919560af7",
-      "type": "number",
-      "value": 0
-    },
-    {
-      "name": "TerrainProbeReady",
-      "persistentUuid": "7267051d-39f7-5ffb-a864-7a852c8aa2f3",
-      "type": "boolean",
-      "value": false
-    },
-    {
-      "name": "TerrainProbeActive",
-      "persistentUuid": "f151ba3b-245d-57d0-890c-a854913109f5",
-      "type": "boolean",
-      "value": false
-    },
-    {
-      "name": "TerrainProbeGroundX",
-      "persistentUuid": "f96d637c-2f5b-58ba-9fe6-225c5e2db9ca",
-      "type": "number",
-      "value": 0
-    },
-    {
-      "name": "TerrainProbeGroundY",
-      "persistentUuid": "9dc2a83b-cff7-5c6f-a46a-e411ee6eb5d8",
-      "type": "number",
-      "value": 0
-    },
-    {
-      "name": "TerrainProbeStartX",
-      "persistentUuid": "f4517a4a-83ab-577b-83fb-4684066e6bdf",
-      "type": "number",
-      "value": 0
-    },
-    {
-      "name": "TerrainProbeStartY",
-      "persistentUuid": "47499ced-edc0-545f-a319-c2945e0b5963",
-      "type": "number",
-      "value": 0
-    },
-    {
-      "name": "TerrainProbeMinY",
-      "persistentUuid": "ea8e9955-973c-547c-abaf-6fa798703df3",
-      "type": "number",
-      "value": 0
-    },
-    {
-      "name": "TerrainProbeHealth",
-      "persistentUuid": "3e91163d-7086-52ac-aed2-f29ec4d7d7fe",
-      "type": "number",
-      "value": 0
-    },
-    {
-      "name": "TerrainProbeMessage",
-      "persistentUuid": "5c666695-993d-54be-96cd-a90349fcc0f4",
-      "type": "string",
-      "value": "Mesure prête : sautez depuis le sol."
-    },
-    {
       "name": "TutorialHint",
       "persistentUuid": "3243c249-91d1-47ea-9a6e-2e388637ae20",
       "type": "string",
@@ -1647,21 +1587,6 @@
     },
     {
       "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "layer": "UI",
-      "name": "TerrainProbeHUD",
-      "persistentUuid": "99ca7130-5ec2-54bc-9d39-2080f7d039d2",
-      "width": 0,
-      "x": 24,
-      "y": 129,
-      "zOrder": 102,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
       "customSize": true,
       "height": 430,
       "layer": "",
@@ -2339,21 +2264,6 @@
     {
       "angle": 0,
       "customSize": true,
-      "height": 139,
-      "layer": "UI",
-      "name": "HUDPanel",
-      "persistentUuid": "3defc57c-b6bc-5662-85ae-ddf0e26c952a",
-      "width": 218,
-      "x": 154,
-      "y": 12,
-      "zOrder": 90,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
       "height": 40,
       "layer": "UI",
       "name": "HUDHeart",
@@ -2643,21 +2553,6 @@
       "x": 58,
       "y": 67,
       "zOrder": 92,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 139,
-      "layer": "UI",
-      "name": "HUDControlsPanel",
-      "persistentUuid": "9fdda93e-dffd-51ae-8aa0-35bcde8ff1d8",
-      "width": 156,
-      "x": 14,
-      "y": 12,
-      "zOrder": 90,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -3282,50 +3177,6 @@
       ]
     },
     {
-      "assetStoreId": "",
-      "bold": true,
-      "italic": false,
-      "name": "TerrainProbeHUD",
-      "persistentUuid": "9511813d-45cc-561d-bb7e-02081f3b2e17",
-      "smoothed": false,
-      "type": "TextObject::Text",
-      "underlined": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "string": "",
-      "font": "",
-      "textAlignment": "left",
-      "characterSize": 20,
-      "color": {
-        "b": 255,
-        "g": 255,
-        "r": 255
-      },
-      "content": {
-        "bold": true,
-        "isOutlineEnabled": true,
-        "isShadowEnabled": false,
-        "italic": false,
-        "outlineColor": "0;0;0",
-        "outlineThickness": 2,
-        "shadowAngle": 90,
-        "shadowBlurRadius": 2,
-        "shadowColor": "0;0;0",
-        "shadowDistance": 4,
-        "shadowOpacity": 127,
-        "smoothed": false,
-        "underlined": false,
-        "text": "",
-        "font": "",
-        "textAlignment": "left",
-        "verticalTextAlignment": "top",
-        "characterSize": 20,
-        "lineHeight": 0,
-        "color": "255;255;255"
-      }
-    },
-    {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
       "name": "TafsutGuide",
@@ -3841,9 +3692,6 @@
         "objectName": "DjurdjuraSanctuary"
       },
       {
-        "objectName": "TerrainProbeHUD"
-      },
-      {
         "objectName": "TafsutGuide"
       },
       {
@@ -4300,35 +4148,11 @@
                 "value": "SetXY"
               },
               "parameters": [
-                "HUDControlsPanel",
-                "=",
-                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 14",
-                "=",
-                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 12"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetXY"
-              },
-              "parameters": [
-                "HUDPanel",
-                "=",
-                "HUDControlsPanel.X() + 140",
-                "=",
-                "HUDControlsPanel.Y()"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetXY"
-              },
-              "parameters": [
                 "HUDPauseIcon",
                 "=",
-                "HUDControlsPanel.X() + 9",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 23",
                 "=",
-                "HUDControlsPanel.Y() + 8"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 20"
               ]
             },
             {
@@ -4338,9 +4162,9 @@
               "parameters": [
                 "HUDPauseKey",
                 "=",
-                "HUDControlsPanel.X() + 44",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 58",
                 "=",
-                "HUDControlsPanel.Y() + 14"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 26"
               ]
             },
             {
@@ -4350,9 +4174,9 @@
               "parameters": [
                 "HUDGrimoireIcon",
                 "=",
-                "HUDControlsPanel.X() + 9",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 23",
                 "=",
-                "HUDControlsPanel.Y() + 49"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 61"
               ]
             },
             {
@@ -4362,9 +4186,9 @@
               "parameters": [
                 "HUDGrimoireKey",
                 "=",
-                "HUDControlsPanel.X() + 44",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 58",
                 "=",
-                "HUDControlsPanel.Y() + 55"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 67"
               ]
             },
             {
@@ -4374,9 +4198,9 @@
               "parameters": [
                 "HUDTimerIcon",
                 "=",
-                "HUDPanel.X() + 10",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 164",
                 "=",
-                "HUDPanel.Y() + 8"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 20"
               ]
             },
             {
@@ -4386,9 +4210,9 @@
               "parameters": [
                 "HUDTimerText",
                 "=",
-                "HUDPanel.X() + 51",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 205",
                 "=",
-                "HUDPanel.Y() + 12"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 24"
               ]
             },
             {
@@ -4398,9 +4222,9 @@
               "parameters": [
                 "HUDScoreText",
                 "=",
-                "HUDPanel.X() + 15",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 169",
                 "=",
-                "HUDPanel.Y() + 55"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 67"
               ]
             },
             {
@@ -4410,9 +4234,9 @@
               "parameters": [
                 "HUDFragmentCount",
                 "=",
-                "HUDControlsPanel.X() + 453",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 467",
                 "=",
-                "HUDControlsPanel.Y() + 54"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 66"
               ]
             },
             {
@@ -4422,21 +4246,9 @@
               "parameters": [
                 "SessionOverlay",
                 "=",
-                "HUDControlsPanel.X() + 10",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 24",
                 "=",
-                "HUDControlsPanel.Y() + 117"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetXY"
-              },
-              "parameters": [
-                "TerrainProbeHUD",
-                "=",
-                "HUDControlsPanel.X() + 10",
-                "=",
-                "HUDControlsPanel.Y() + 117"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 129"
               ]
             },
             {
@@ -4486,9 +4298,9 @@
               "parameters": [
                 "HUDHeart",
                 "=",
-                "HUDControlsPanel.X() + 333 + (HUDHeart.Variable(SlotIndex) - 1) * 36",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 347 + (HUDHeart.Variable(SlotIndex) - 1) * 36",
                 "=",
-                "HUDControlsPanel.Y() + 6"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 18"
               ]
             }
           ],
@@ -4618,9 +4430,9 @@
               "parameters": [
                 "HUDFragment",
                 "=",
-                "HUDControlsPanel.X() + 333 + (HUDFragment.Variable(SlotIndex) - 1) * 36",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 347 + (HUDFragment.Variable(SlotIndex) - 1) * 36",
                 "=",
-                "HUDControlsPanel.Y() + 46"
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 58"
               ]
             }
           ],
@@ -5122,479 +4934,6 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "name": "Terrain — Temporary Jump Measurement",
-      "source": "",
-      "type": "BuiltinCommonInstructions::Group",
-      "events": [
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "GameState",
-                "=",
-                "\"Playing\""
-              ]
-            },
-            {
-              "type": {
-                "value": "KeyFromTextJustPressed"
-              },
-              "parameters": [
-                "",
-                "\"t\""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetNumberVariable"
-              },
-              "parameters": [
-                "TerrainProbeEnabled",
-                "=",
-                "1 - TerrainProbeEnabled"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetBooleanVariable"
-              },
-              "parameters": [
-                "TerrainProbeActive",
-                "False",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetBooleanVariable"
-              },
-              "parameters": [
-                "TerrainProbeReady",
-                "False",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "TerrainProbeMessage",
-                "=",
-                "\"Mesure prête : sautez depuis le sol.\""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "GameState",
-                "=",
-                "\"Playing\""
-              ]
-            },
-            {
-              "type": {
-                "value": "NumberVariable"
-              },
-              "parameters": [
-                "TerrainProbeEnabled",
-                "=",
-                "1"
-              ]
-            }
-          ],
-          "actions": [],
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeActive",
-                    "True",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                  },
-                  "parameters": [
-                    "Health",
-                    "<",
-                    "TerrainProbeHealth"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeActive",
-                    "False",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeReady",
-                    "False",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetStringVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeMessage",
-                    "=",
-                    "\"Mesure annulée : chute ou dégât.\""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeActive",
-                    "False",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeReady",
-                    "True",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "PlatformBehavior::IsOnFloor",
-                    "inverted": true
-                  },
-                  "parameters": [
-                    "Itri",
-                    "PlatformerObject"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeActive",
-                    "True",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeReady",
-                    "False",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeStartX",
-                    "=",
-                    "TerrainProbeGroundX"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeStartY",
-                    "=",
-                    "TerrainProbeGroundY"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeMinY",
-                    "=",
-                    "min(TerrainProbeGroundY, Itri.Y())"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeHealth",
-                    "=",
-                    "Health"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetStringVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeMessage",
-                    "=",
-                    "\"Mesure en cours...\""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeActive",
-                    "True",
-                    ""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeMinY",
-                    "=",
-                    "min(TerrainProbeMinY, Itri.Y())"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeActive",
-                    "True",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "PlatformBehavior::IsOnFloor"
-                  },
-                  "parameters": [
-                    "Itri",
-                    "PlatformerObject"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetStringVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeMessage",
-                    "=",
-                    "\"Hauteur : \" + ToString(floor(max(0, TerrainProbeStartY - TerrainProbeMinY) + 0.5)) + \" px | Portée : \" + ToString(floor(abs(Itri.X() - TerrainProbeStartX) + 0.5)) + \" px | Delta Y : \" + ToString(floor(Itri.Y() - TerrainProbeStartY + 0.5)) + \" px\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeActive",
-                    "False",
-                    ""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeActive",
-                    "False",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "PlatformBehavior::IsOnFloor"
-                  },
-                  "parameters": [
-                    "Itri",
-                    "PlatformerObject"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeGroundX",
-                    "=",
-                    "Itri.X()"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeGroundY",
-                    "=",
-                    "Itri.Y()"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "TerrainProbeReady",
-                    "True",
-                    ""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [],
-              "actions": [
-                {
-                  "type": {
-                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                  },
-                  "parameters": [
-                    "TerrainProbeHUD",
-                    "Text",
-                    "=",
-                    "\"MESURE TERRAIN (T pour masquer)\" + NewLine() + TerrainProbeMessage + NewLine() + \"X : \" + ToString(floor(Itri.X()+0.5)) + \" | Y : \" + ToString(floor(Itri.Y()+0.5))"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "NumberVariable"
-              },
-              "parameters": [
-                "TerrainProbeEnabled",
-                "=",
-                "0"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-              },
-              "parameters": [
-                "TerrainProbeHUD",
-                "Text",
-                "=",
-                "\"\""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "StringVariable",
-                "inverted": true
-              },
-              "parameters": [
-                "GameState",
-                "=",
-                "\"Playing\""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-              },
-              "parameters": [
-                "TerrainProbeHUD",
-                "Text",
-                "=",
-                "\"\""
-              ]
-            }
-          ]
-        }
-      ],
-      "parameters": []
-    },
-    {
-      "colorB": 228,
-      "colorG": 176,
-      "colorR": 74,
-      "creationTime": 0,
       "name": "Tutorial — Contextual messages",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -5626,16 +4965,6 @@
                 "GameState",
                 "=",
                 "\"Playing\""
-              ]
-            },
-            {
-              "type": {
-                "value": "NumberVariable"
-              },
-              "parameters": [
-                "TerrainProbeEnabled",
-                "=",
-                "0"
               ]
             }
           ],
@@ -6434,16 +5763,6 @@
                 "GameState",
                 "=",
                 "\"Playing\""
-              ]
-            },
-            {
-              "type": {
-                "value": "NumberVariable"
-              },
-              "parameters": [
-                "TerrainProbeEnabled",
-                "=",
-                "0"
               ]
             },
             {

@@ -21,8 +21,6 @@ class TestMVP0509HUD(unittest.TestCase):
         expected = {
             "HUDHeart": {"Full": "assets/ui/hud/heart_full.png", "Empty": "assets/ui/hud/heart_empty.png"},
             "HUDFragment": {"Full": "assets/ui/hud/fragment_full.png", "Empty": "assets/ui/hud/fragment_empty.png"},
-            "HUDPanel": {"Panel": "assets/ui/panels/results_panel.png"},
-            "HUDControlsPanel": {"Panel": "assets/ui/panels/results_panel.png"},
             "HUDTimerIcon": {"Icon": "assets/ui/icons/timer.png"},
             "HUDPauseIcon": {"Icon": "assets/ui/icons/pause.png"},
             "HUDGrimoireIcon": {"Icon": "assets/ui/icons/grimoire.png"},
@@ -48,10 +46,9 @@ class TestMVP0509HUD(unittest.TestCase):
             self.assertEqual(len({i["persistentUuid"] for i in instances}), count)
             self.assertEqual(self.objects[name]["variables"][0]["name"], "SlotIndex")
         self.assertTrue(all(i["layer"] == "UI" for i in self.instances))
-        panels = [i for i in self.instances if i["name"] in ("HUDPanel", "HUDControlsPanel")]
-        self.assertEqual(len(panels), 2)
-        self.assertTrue(all(i["zOrder"] > max(p["zOrder"] for p in panels)
-                            for i in self.instances if i not in panels))
+        for name in ("HUDPanel", "HUDControlsPanel"):
+            self.assertNotIn(name, self.objects)
+            self.assertNotIn(name, [i["name"] for i in self.scene["instances"]])
         self.assertNotIn("SessionHUD", [o["name"] for o in self.scene["objects"]])
         self.assertNotIn("SessionHUD", [i["name"] for i in self.scene["instances"]])
 
@@ -71,9 +68,18 @@ class TestMVP0509HUD(unittest.TestCase):
                 self.assertTrue(has(ev, "actions", action, params))
 
     def test_04_dynamic_labels_and_camera_anchoring(self):
-        self.assertTrue(has(self.anchor, "actions", "SetXY", [
-            "HUDControlsPanel", "=", 'CameraCenterX("UI",0) - CameraWidth("UI",0)/2 + 14',
-            "=", 'CameraCenterY("UI",0) - CameraHeight("UI",0)/2 + 12']))
+        x = 'CameraCenterX("UI",0) - CameraWidth("UI",0)/2'
+        y = 'CameraCenterY("UI",0) - CameraHeight("UI",0)/2'
+        for i in self.instances:
+            if i["name"] in ("HUDHeart", "HUDFragment"):
+                continue
+            self.assertTrue(has(self.anchor, "actions", "SetXY", [
+                i["name"], "=", f'{x} + {i["x"]}', "=", f'{y} + {i["y"]}']))
+        for name, offset in (("HUDHeart", 18), ("HUDFragment", 58)):
+            loop = next(e for e in self.group["events"] if e.get("object") == name)
+            self.assertTrue(has(loop, "actions", "SetXY", [
+                name, "=", x + f" + 347 + ({name}.Variable(SlotIndex) - 1) * 36",
+                "=", y + f" + {offset}"]))
         updates = {a["parameters"][0]: a["parameters"][-1] for a in self.anchor["actions"]
                    if a["type"]["value"] == "TextContainerCapability::TextContainerBehavior::SetValue"}
         self.assertIn("TimeRemaining", updates["HUDTimerText"])
@@ -83,8 +89,6 @@ class TestMVP0509HUD(unittest.TestCase):
         self.assertNotIn("HUDRecordText", self.objects)
         self.assertNotIn("HUDRecordText", updates)
         self.assertIn("BestScore", [v["name"] for v in self.project["variables"]])
-        self.assertTrue(has(self.anchor, "actions", "SetXY",
-                            ["HUDPanel", "=", "HUDControlsPanel.X() + 140", "=", "HUDControlsPanel.Y()"]))
         self.assertEqual(self.objects["HUDPauseKey"]["string"], "Échap")
         self.assertEqual(self.objects["HUDGrimoireKey"]["string"], "G")
 
@@ -100,38 +104,31 @@ class TestMVP0509HUD(unittest.TestCase):
         for state in ("Playing", "Paused", "Dialogue", "Grimoire", "Defeat", "Transition", "Victory"):
             self.assertTrue(any(has(e, "conditions", "StringVariable",
                                     ["GameState", "=", '"' + state + '"']) for e in self.group["events"]))
-        for name in ("SessionOverlay", "TerrainProbeHUD"):
+        for name in ("SessionOverlay",):
             self.assertTrue(has(self.anchor, "actions", "SetXY",
-                                [name, "=", "HUDControlsPanel.X() + 10", "=", "HUDControlsPanel.Y() + 117"]))
+                                [name, "=", 'CameraCenterX("UI",0) - CameraWidth("UI",0)/2 + 24', "=", 'CameraCenterY("UI",0) - CameraHeight("UI",0)/2 + 129']))
 
-    def test_07_horizontal_layout_and_panel_clearance(self):
+    def test_07_panel_free_horizontal_layout_and_text_contrast(self):
         by = {i["name"]: i for i in self.instances if i["name"] not in ("HUDHeart", "HUDFragment")}
-        controls, score = by["HUDControlsPanel"], by["HUDPanel"]
-        # Visible results-panel region (alpha >= 20): 139..1422 and 133..849.
-        def border_right(panel):
-            return panel["x"] + panel["width"] * (1422 - 139) / 1561
-        def border_bottom(panel):
-            return panel["y"] + panel["height"] * (849 - 133) / 1007
-        self.assertEqual(controls["y"], score["y"])
-        self.assertLess(border_right(controls), score["x"])
-        self.assertEqual(controls["height"], score["height"])
-        for name in ("HUDPauseIcon", "HUDPauseKey", "HUDGrimoireIcon", "HUDGrimoireKey"):
-            self.assertGreater(by[name]["x"], controls["x"])
-            self.assertLess(by[name]["x"] + by[name]["width"], border_right(controls))
-            self.assertLess(by[name]["y"] + by[name]["height"], border_bottom(controls))
-        for name in ("HUDTimerIcon", "HUDTimerText", "HUDScoreText"):
-            self.assertGreater(by[name]["x"], score["x"])
-            self.assertLess(by[name]["x"] + by[name]["width"], border_right(score))
-            self.assertLess(by[name]["y"] + by[name]["height"], border_bottom(score))
+        self.assertLess(by["HUDPauseIcon"]["x"], by["HUDTimerIcon"]["x"])
+        self.assertLess(by["HUDPauseIcon"]["y"], by["HUDGrimoireIcon"]["y"])
+        self.assertEqual(by["HUDPauseIcon"]["y"], by["HUDTimerIcon"]["y"])
+        self.assertLess(by["HUDTimerText"]["y"], by["HUDScoreText"]["y"])
         hearts = sorted((i for i in self.instances if i["name"] == "HUDHeart"), key=lambda i: i["x"])
         fragments = sorted((i for i in self.instances if i["name"] == "HUDFragment"), key=lambda i: i["x"])
-        self.assertLess(border_right(score), hearts[0]["x"])
+        self.assertLess(by["HUDScoreText"]["x"], hearts[0]["x"])
         self.assertEqual([i["x"] for i in hearts[:3]], [i["x"] for i in fragments])
         self.assertEqual(len({i["y"] for i in hearts}), 1)
         self.assertEqual(len({i["y"] for i in fragments}), 1)
         self.assertEqual(fragments[0]["y"], hearts[0]["y"] + hearts[0]["height"])
         self.assertLess(hearts[-1]["x"] + hearts[-1]["width"], 656)
-        self.assertTrue(self.objects["HUDFragmentCount"]["content"]["isOutlineEnabled"])
+        for name in ("HUDTimerText", "HUDScoreText", "HUDPauseKey", "HUDGrimoireKey", "HUDFragmentCount"):
+            o = self.objects[name]
+            self.assertEqual(o["color"], {"r": 255, "g": 255, "b": 255})
+            self.assertEqual(o["content"]["color"], "255;255;255")
+            self.assertTrue(o["content"]["isOutlineEnabled"])
+            self.assertEqual(o["content"]["outlineColor"], "0;0;0")
+            self.assertEqual(o["content"]["outlineThickness"], 2)
 
 
 if __name__ == "__main__":

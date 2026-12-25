@@ -7,7 +7,7 @@
 | Moteur | GDevelop Desktop 5.7.290 (création initiale 5.6.289) |
 | Plateforme cible | Ordinateur, jeu 2D à défilement horizontal |
 | Résolution | 1280 × 720, ratio 16:9 |
-| Redimensionnement | Résolution logique fixe |
+| Redimensionnement | Résolution de référence 1280 × 720 ; adaptation de largeur (adaptWidth) |
 | FPS | Minimum 20, maximum 60 |
 | Échantillonnage | Linear |
 | Sauvegarde | Projet local multifichier |
@@ -67,7 +67,7 @@ Les dossiers vides peuvent contenir un fichier `.gitkeep`. Les retirer au besoin
 | Victory | Écran de victoire |
 | GameOver | Écran de défaite |
 
-Flux cible : MainMenu → Prologue → Djurdjura → Tassili → Citadelle → Victory. Les défaites des chapitres conduisent à GameOver. Les transitions et écrans de résultat sont implémentés ; les chapitres Tassili et Citadelle restent des squelettes, à construire au MVP.05.
+Flux cible : MainMenu → Prologue → Djurdjura → Tassili → Citadelle → Victory. Les défaites des chapitres conduisent à GameOver. Les transitions et écrans de résultat sont présents ; Djurdjura est construit au MVP.05, Tassili et Citadelle restent préparatoires jusqu'aux MVP.06 et MVP.07.
 
 ## 4. Calques des chapitres
 
@@ -82,12 +82,12 @@ Ordre de rendu, du fond vers le premier plan :
 | FG | Décor de premier plan | 1,1 |
 | UI | HUD indépendant de la caméra du monde | Fixe à l'écran |
 
-Le calque de base natif est référencé par une chaîne vide (`""`) dans les événements qui demandent un nom de calque ; ne pas créer de deuxième calque Base. Ces coefficients sont appliqués par CameraEvents sur Djurdjura. Le HUD reste fixe. L’extension des décors et les limites de caméra définitives sont reportées au MVP.05.
+Le calque de base natif est référencé par une chaîne vide (`""`) dans les événements qui demandent un nom de calque ; ne pas créer de deuxième calque Base. Ces coefficients sont appliqués par CameraEvents sur Djurdjura. Le HUD reste fixe. Les décors étendus et les limites de caméra du Djurdjura sont intégrés au MVP.05.
 
 ## 5. Objets, événements et données
 
-- Objets globaux : Itri, plateformes communes, ennemis, dangers, collectibles, pierre ancestrale, portail, checkpoint et VFX.
-- Objets locaux : décors et mécanismes spécifiques au chapitre (dont RestorationBridge à Djurdjura), HUD textuel et éléments de menu.
+- Objets globaux : Itri, plateformes communes, ennemis, dangers, collectibles, pierre ancestrale, portail, checkpoint, VFX et objets graphiques du dossier GameplayHUD.
+- Objets locaux : décors et mécanismes spécifiques au chapitre (dont RestorationBridge à Djurdjura), Tafsut, dialogue contextuel et SessionOverlay ; éléments des menus.
 - Groupes de Djurdjura : Platforms, SolidPlatforms, Enemies, RestorableObjects, Hazards. Les groupes devront être définis dans chaque futur chapitre en fonction de ses objets.
 - Dix feuilles d’événements externes : GameSessionEvents, ScoreEvents, CombatEvents, EnemyEvents, HazardEvents, PlayerEvents, CollectibleEvents, PowerEvents, ProgressionEvents, CameraEvents.
 - Les feuilles communes sont actuellement toutes liées à Djurdjura. ScoreEvents est également lié aux écrans nécessaires au démarrage et au résultat.
@@ -204,6 +204,20 @@ Les règles de score, de mémoire et de soins sont inchangées.
 
 ### Couverture et limites
 
-Le socle est conçu pour être réutilisé pour les trois chapitres. Seul Djurdjura est actuellement le terrain de prototypage complet. Tassili et Citadelle devront recevoir leurs variables, groupes, objets, liens et HUD pendant le MVP.05. L’extension des décors et les limites définitives de la caméra sont également réservées à cette étape. Les musiques, SFX et interfaces finales restent à intégrer.
+Le socle est conçu pour être réutilisé pour les trois chapitres. Djurdjura est le premier parcours complet (MVP.05). Tassili et Citadelle devront recevoir leurs variables, groupes, objets, liens et HUD pendant les MVP.06 et MVP.07. Les musiques, SFX et interfaces définitives restent à intégrer.
 
 Voir [MVP04.md](MVP04.md) pour la clôture, les décisions et le protocole de recette.
+
+
+## MVP.05 — Vertical Slice du Djurdjura
+
+- LevelLeft=0, LevelRight=14 000, CameraRiseLimit=300, FallLimitY=1 000. 17 instances GroundSprite et 7 JumpThroughPlatform ; pont spécifique à la scène.
+- Le groupe Environment — Initialize Decorations est exécuté avant les systèmes communs ; il initialise le miroir des décors. Bridge — Capture Inactive Geometry puis PowerEvents puis Bridge — Align Restored Geometry préservent le tablier.
+- Après ProgressionEvents, Terrain — Horizontal Bounds borne Itri et CameraEvents fixe les limites et la parallaxe. UI — Session Status actualise le HUD ; Tutorial — Contextual messages puis Tutorial — Display calculent et affichent le conseil pertinent.
+- GameplayHUD contient les objets visuels globaux (icônes, textes blancs contour noir de 2 px, cœurs et fragments, sans fond) ; les cinq cœurs et trois fragments sont des instances individuelles avec SlotIndex. Leur animation Full/Empty dépend directement de Health/FragmentsCollected et leur visibilité du maximum/requis. Le HUD n'écrit pas dans les variables de gameplay.
+- Le HUD V3 est directement ancré aux bords de la caméra UI ; les deux panneaux du HUD V2 sont supprimés. Dialogue Tafsut local à droite, décalé sous la barre si la largeur logique est inférieure à 1 170 px. Le record n'est plus affiché en cours de partie, mais reste global et présent sur les écrans de résultat.
+- PurificationEffect : Sprite global (Tween) créé quand l'animation de purification est terminée ; fondu et suppression après 0,5 s ; récompense unique et suppression du gardien.
+- 10 feuilles externes communes conservées, sans nouveau code JavaScript ; les objets spécifiques aux chapitres sont locaux et les groupes doivent être adaptés aux scènes suivantes.
+- L'outil de mesure temporaire TerrainProbe a été supprimé de Djurdjura lors de la clôture. Les tests et tutoriels ne dépendent plus de cette instrumentation.
+
+Les positions et paramètres du chapitre sont détaillés dans [MVP05.md](MVP05.md). Protocole manuel : [RECETTE_MVP05.md](../tests/RECETTE_MVP05.md). Les 69 tests statiques réussis ne constituent pas une recette moteur. Au MVP.06, réutiliser les événements communs et instancier le HUD dans Tassili ; ne pas faire une copie complète du level design Djurdjura.

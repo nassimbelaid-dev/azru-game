@@ -94,6 +94,26 @@
           "name": "CorruptionWave"
         }
       ]
+    },
+    {
+      "name": "MirroredDecorations",
+      "objects": [
+        {
+          "name": "DjurdjuraMountains"
+        },
+        {
+          "name": "DjurdjuraForest"
+        },
+        {
+          "name": "DjurdjuraFerns"
+        },
+        {
+          "name": "DjurdjuraKabyleHouse"
+        },
+        {
+          "name": "DjurdjuraSanctuary"
+        }
+      ]
     }
   ],
   "variables": [
@@ -137,13 +157,13 @@
       "name": "CheckpointX",
       "persistentUuid": "13b45c2c-1127-4b9b-8388-d47974b47df4",
       "type": "number",
-      "value": 252
+      "value": 320
     },
     {
       "name": "CheckpointY",
       "persistentUuid": "cc8a1254-6df8-498e-9f83-569d0a2761d3",
       "type": "number",
-      "value": 602
+      "value": 620
     },
     {
       "name": "DamageRequest",
@@ -192,6 +212,30 @@
       "persistentUuid": "1e3b85b9-4908-43f6-bb65-5cef43861bfb",
       "type": "string",
       "value": ""
+    },
+    {
+      "name": "LevelLeft",
+      "persistentUuid": "e90f5d13-0030-5413-b289-0071fb9623c9",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "LevelRight",
+      "persistentUuid": "31701ecb-0b53-520d-a319-0fc03c2104bc",
+      "type": "number",
+      "value": 14000
+    },
+    {
+      "name": "CameraRiseLimit",
+      "persistentUuid": "3c2dce37-1ff4-57b9-98b2-7fe6751565d8",
+      "type": "number",
+      "value": 300
+    },
+    {
+      "name": "TutorialHint",
+      "persistentUuid": "3243c249-91d1-47ea-9a6e-2e388637ae20",
+      "type": "string",
+      "value": ""
     }
   ],
   "instances": [
@@ -203,159 +247,9 @@
       "name": "Itri",
       "persistentUuid": "d599c257-24f4-4ff1-9488-15a7c669254a",
       "width": 350,
-      "x": 420,
-      "y": 602,
+      "x": 320,
+      "y": 620,
       "zOrder": 1,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 126,
-      "layer": "",
-      "name": "JumpThroughPlatform",
-      "persistentUuid": "317c929f-2b96-4fee-95ce-36116f6d6d87",
-      "width": 529,
-      "x": 1326,
-      "y": 95,
-      "zOrder": 3,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 132,
-      "layer": "",
-      "name": "JumpThroughPlatform",
-      "persistentUuid": "b1096802-1c36-4b94-a6e3-a1cca6bfc7a7",
-      "width": 395,
-      "x": 1716,
-      "y": 206,
-      "zOrder": 5,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 232,
-      "layer": "",
-      "name": "GroundSprite",
-      "persistentUuid": "b37a21eb-7518-4e9d-9b58-0492ec922cf1",
-      "width": 695,
-      "x": 0,
-      "y": 543,
-      "zOrder": 6,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 724,
-      "layer": "BG",
-      "name": "DjurdjuraMountains",
-      "persistentUuid": "09e2d08c-77d3-4b8e-bf7f-98f1df6398b8",
-      "width": 2172,
-      "x": 0,
-      "y": 0,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 724,
-      "layer": "BG_Near",
-      "name": "DjurdjuraForest",
-      "persistentUuid": "804d6c73-24eb-456a-8dba-3a083945c653",
-      "width": 2358,
-      "x": 0,
-      "y": 0,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 724,
-      "layer": "BG_Near",
-      "name": "DjurdjuraVillage",
-      "persistentUuid": "0991e511-b68a-4b4e-9b70-a8d06b0ebc02",
-      "width": 2172,
-      "x": 33,
-      "y": 13,
-      "zOrder": 1,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 245,
-      "layer": "FG",
-      "name": "DjurdjuraFerns",
-      "persistentUuid": "5df37aa5-f6f2-4d0f-a9d1-7b41d45a89f0",
-      "width": 490,
-      "x": -166,
-      "y": 498,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 245,
-      "layer": "FG",
-      "name": "DjurdjuraFerns",
-      "persistentUuid": "31a1e2f4-d45c-4994-af01-d5f3dc718f3c",
-      "width": 490,
-      "x": 820,
-      "y": 548,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 232,
-      "layer": "",
-      "name": "GroundSprite",
-      "persistentUuid": "73124656-252d-4d4a-95b7-fff61737a79e",
-      "width": 695,
-      "x": 695,
-      "y": 543,
-      "zOrder": 6,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 320,
-      "layer": "FG",
-      "name": "DjurdjuraFerns",
-      "persistentUuid": "c04a0207-0049-4509-8514-12787ba337ee",
-      "width": 640,
-      "x": 2318,
-      "y": 565,
-      "zOrder": 0,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -368,8 +262,8 @@
       "name": "RestorationStone",
       "persistentUuid": "cd02b49a-6865-41ba-84e1-b67723118650",
       "width": 444,
-      "x": 1030,
-      "y": 189,
+      "x": 4688.0,
+      "y": 119.3253589,
       "zOrder": 8,
       "numberProperties": [],
       "stringProperties": [],
@@ -385,149 +279,14 @@
     {
       "angle": 0,
       "customSize": true,
-      "height": 409,
+      "height": 853.4381139,
       "layer": "",
       "name": "RestorationBridge",
       "persistentUuid": "132c773c-1a3a-4513-b26e-1754977e83eb",
-      "width": 1225.9999999999998,
-      "x": 1288,
-      "y": 511,
+      "width": 2560.3143418,
+      "x": 6817.4852652,
+      "y": 362.8192534,
       "zOrder": 9,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 412,
-      "layer": "",
-      "name": "GroundSprite",
-      "persistentUuid": "f8699edb-2c8a-43bd-875d-1e403d95ab60",
-      "width": 1422,
-      "x": 2366,
-      "y": -24,
-      "zOrder": 10,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 86.00000000000001,
-      "layer": "",
-      "name": "CorruptedRotor",
-      "persistentUuid": "732cf97e-a03d-4d26-8823-fc01557a662e",
-      "width": 86.00000000000001,
-      "x": 1006,
-      "y": 410,
-      "zOrder": 11,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 171,
-      "layer": "",
-      "name": "CorruptedOrb",
-      "persistentUuid": "348c7903-01c2-4b77-b7be-0a8759060596",
-      "width": 171,
-      "x": 1015,
-      "y": 187,
-      "zOrder": 12,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 148,
-      "layer": "",
-      "name": "CorruptionWave",
-      "persistentUuid": "527e1454-458e-461e-85be-0eb71f7f92ec",
-      "width": 144,
-      "x": 657,
-      "y": 407,
-      "zOrder": 13,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 82,
-      "layer": "",
-      "name": "MemoryFragment",
-      "persistentUuid": "c6974136-105f-4803-9659-46c2bc52a83f",
-      "width": 82,
-      "x": 100,
-      "y": 510,
-      "zOrder": 14,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 82,
-      "layer": "",
-      "name": "MemoryFragment",
-      "persistentUuid": "e5c6a435-7955-471f-a169-7381588391d2",
-      "width": 82,
-      "x": 240,
-      "y": 510,
-      "zOrder": 15,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 82,
-      "layer": "",
-      "name": "MemoryFragment",
-      "persistentUuid": "6b1c7c1b-1dde-4c40-9dcb-473e20ae00a7",
-      "width": 82,
-      "x": 500,
-      "y": 510,
-      "zOrder": 16,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 76,
-      "layer": "",
-      "name": "GrimoirePage",
-      "persistentUuid": "c6d16af1-ffe9-4796-aaea-99c25f4b9a79",
-      "width": 76,
-      "x": 340,
-      "y": 510,
-      "zOrder": 17,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 84,
-      "layer": "",
-      "name": "HealthTalisman",
-      "persistentUuid": "3856e458-dab6-4105-b419-934ef8d43222",
-      "width": 84,
-      "x": 570,
-      "y": 530,
-      "zOrder": 18,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -540,39 +299,9 @@
       "name": "Checkpoint",
       "persistentUuid": "3aceb983-9e87-4187-98dc-5b911a236278",
       "width": 172,
-      "x": 810,
-      "y": 602,
+      "x": 5740,
+      "y": 575,
       "zOrder": 19,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "height": 250,
-      "layer": "",
-      "name": "Portal",
-      "persistentUuid": "40a5a8da-a65d-4e1f-a946-cd763d9d286e",
-      "width": 250,
-      "x": 1661,
-      "y": 616,
-      "zOrder": 20,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "layer": "UI",
-      "name": "SessionHUD",
-      "persistentUuid": "7c936727-58c2-40c2-8f60-761507bba4ea",
-      "width": 0,
-      "x": 24,
-      "y": 20,
-      "zOrder": 100,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -586,8 +315,2244 @@
       "persistentUuid": "a4ef1b21-0442-4a24-9e0f-21e9ce35dd17",
       "width": 0,
       "x": 24,
-      "y": 98,
+      "y": 129,
       "zOrder": 101,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG",
+      "name": "DjurdjuraMountains",
+      "persistentUuid": "09e2d08c-77d3-4b8e-bf7f-98f1df6398b8",
+      "width": 2172,
+      "x": 1086.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG",
+      "name": "DjurdjuraMountains",
+      "persistentUuid": "e6ef39fa-7eb7-557d-a9df-1e982460ee44",
+      "width": 2172,
+      "x": 3258.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "f9ace722-8b3f-5906-abc9-f981976a1067",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG",
+      "name": "DjurdjuraMountains",
+      "persistentUuid": "b6777494-625d-5828-9dc5-aff0a7f8dca8",
+      "width": 2172,
+      "x": 5430.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "804d6c73-24eb-456a-8dba-3a083945c653",
+      "width": 2172,
+      "x": 1086.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "41081f80-4be8-5e0f-9348-5a799f288d25",
+      "width": 2172,
+      "x": 3258.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "9f909a9e-ecbe-5783-b8f2-8a8444690278",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "cd600df5-3944-5b04-9bd8-49971d6d23ec",
+      "width": 2172,
+      "x": 5430.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraForest",
+      "persistentUuid": "c1324e36-8285-5caf-98e8-f68a431c1b06",
+      "width": 2172,
+      "x": 7602.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "10a88068-d03d-5282-a52f-eff88da1b5ee",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "DjurdjuraVillage",
+      "persistentUuid": "0991e511-b68a-4b4e-9b70-a8d06b0ebc02",
+      "width": 2172,
+      "x": 806.0,
+      "y": 362.0,
+      "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 280.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "f87baa3c-5bee-54fc-bcb7-efa7e0e30947",
+      "width": 560,
+      "x": 290.0,
+      "y": 515.51409,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 227.5,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "5e76afdb-ecc9-5eb6-84cb-ff15e5cd0b0b",
+      "width": 455,
+      "x": 790.0,
+      "y": 535.6677,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "4b2ac9fd-4e35-59ca-9da6-74d3c6a19b14",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 190.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "61841688-d355-5c0e-944b-a4076f68c4d8",
+      "width": 380,
+      "x": 1190.0,
+      "y": 550.06313,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "5df37aa5-f6f2-4d0f-a9d1-7b41d45a89f0",
+      "width": 180,
+      "x": 125.0,
+      "y": 582.46449,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 95.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "31a1e2f4-d45c-4994-af01-d5f3dc718f3c",
+      "width": 190,
+      "x": 570.0,
+      "y": 580.21251,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6eedc24b-6789-58d5-96a4-763e93db1f6a",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "c04a0207-0049-4509-8514-12787ba337ee",
+      "width": 200,
+      "x": 1310.0,
+      "y": 577.96054,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 95.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "6cdde16e-3524-5b6d-8b90-998547bc4b98",
+      "width": 190,
+      "x": 1660.0,
+      "y": 500.21251,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 112.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "c3971136-bf06-5f0e-b5ea-e7d92835397e",
+      "width": 225,
+      "x": 1895,
+      "y": 552.33061,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "7580b482-aee0-5520-a6fd-92f58c73f979",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "71e169b3-7b04-5adf-b902-3d092ddba51e",
+      "width": 180,
+      "x": 2310.0,
+      "y": 562.46449,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "6fb80949-90c3-5c82-86a7-cecd297499fe",
+      "width": 220,
+      "x": 2760.0,
+      "y": 503.4566,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "a35acad2-f2dd-5ec9-b0c0-25bc3b927abd",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 85.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "233a407d-6572-59bd-960b-951b0df19ea4",
+      "width": 170,
+      "x": 3050.0,
+      "y": 514.71646,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 115.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "cc63788c-df75-5b98-861a-b1f142e36142",
+      "width": 230,
+      "x": 3450.0,
+      "y": 576.20462,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6c97081f-baac-5b8d-aa87-3aff253cfaa1",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 125.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "807c9872-61d6-5370-8d8d-a958b74a3306",
+      "width": 250,
+      "x": 3840.0,
+      "y": 521.70068,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 105.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "fa9b9ebc-fdaf-5bb0-a444-33bc390e4f0b",
+      "width": 210,
+      "x": 4330.0,
+      "y": 530.70857,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "5290a512-4d94-518a-a873-f3b27a09b8fe",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 87.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "d73ef3d1-4ecb-5ea7-b7cd-d3a2a32ca083",
+      "width": 175,
+      "x": 4560.0,
+      "y": 538.59047,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 107.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "993fa3ab-e5ba-5f83-8095-cd2630124817",
+      "width": 215,
+      "x": 5400.0,
+      "y": 529.58258,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "9e57e7f8-1c00-59fc-aa40-cdcd303b6c1f",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "8552658a-a35c-5509-8b33-da65aad0cf7a",
+      "width": 200,
+      "x": 5890.0,
+      "y": 532.96054,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 95.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "835ec5f1-3cc0-5a86-828e-669d2ff15c30",
+      "width": 190,
+      "x": 6710.0,
+      "y": 535.21251,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "34c48abf-273e-50fd-a77e-213b65fe57ef",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "5db0a6fd-7844-55a3-8321-574590e7cfea",
+      "width": 180,
+      "x": 9390.0,
+      "y": 537.46449,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "50059489-40e0-5ffe-bf96-eb8424041edf",
+      "width": 220,
+      "x": 9740.0,
+      "y": 528.4566,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "2cb764a0-4657-5cac-9e53-7880bb0ec513",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 67.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "aa5a5e07-88a4-5115-b8bc-b1a677e9a106",
+      "width": 135,
+      "x": 10240.0,
+      "y": 547.59837,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "d2daf0ab-309c-5e27-828f-df345d55f403",
+      "width": 180,
+      "x": 11230.0,
+      "y": 497.46449,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "f8c5158f-28fc-5d48-918b-aa28d9931965",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 67.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "88ec0a70-d188-5b6c-a492-b1a29681edd8",
+      "width": 135,
+      "x": 11920.0,
+      "y": 577.59837,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 85.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "c76b96a8-f156-5f08-9299-4898efc39c3c",
+      "width": 170,
+      "x": 12600.0,
+      "y": 539.71646,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "7deac4de-602f-50a0-a496-22aefbf6c1a2",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 80.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "d788070a-6b2b-59c6-aa85-3e79d01f291a",
+      "width": 160,
+      "x": 13420.0,
+      "y": 541.96843,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "deaa16de-107b-52d5-aba7-8a71f9165a95",
+      "width": 200,
+      "x": 13900.0,
+      "y": 532.96054,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "613d6133-177d-5b73-b37c-fcf62e822eb1",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 155.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "e7df3f98-9506-5d22-aecc-8c33248ed3e6",
+      "width": 310,
+      "x": 46.0,
+      "y": 697.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 130.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "50551ab4-5934-5e38-a0a5-c1189941d238",
+      "width": 260,
+      "x": 1069.0,
+      "y": 700.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "8f9cc9ea-3fce-5718-ab25-bc61b3d57108",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 140.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "c31fb247-3c71-57a5-9f26-0cb9cc059cc9",
+      "width": 280,
+      "x": 1839.0,
+      "y": 700.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 160.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "8eef4508-a6d4-5d35-a179-b3de6c8d752f",
+      "width": 320,
+      "x": 2477.0,
+      "y": 710.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "0ca4adcf-2370-50b5-a641-fa9ca0a0ca42",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 122.5,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "ca971343-7c3f-5f89-8383-d4f92866e9fc",
+      "width": 245,
+      "x": 3027.0,
+      "y": 693.75,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 165.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "f9b96c4f-882d-5a79-a092-514f01fd28f6",
+      "width": 330,
+      "x": 3819.0,
+      "y": 702.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "a7a55576-d84f-5ecc-9660-e8591a8411e1",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 142.5,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "4907b46c-e4bd-50ec-beae-2b11be5b195f",
+      "width": 285,
+      "x": 4611.0,
+      "y": 698.75,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 135.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "36eac8c4-3503-5b34-abb0-da99a6ada398",
+      "width": 270,
+      "x": 5975.0,
+      "y": 697.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "4bf0d8da-2daa-57c5-bd1f-dbb4da0c73ef",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 150.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "55bf7596-b01f-5109-813c-83846d82d82a",
+      "width": 300,
+      "x": 7350.0,
+      "y": 700.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 140.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "1135fa7a-447f-53fc-b4e6-726b8b135f6d",
+      "width": 280,
+      "x": 10331.0,
+      "y": 700.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "089b0a65-c3bb-5f63-9de7-d26ec8ea3491",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 125.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "dbba78e1-7747-5d5c-a109-feef5ec7ae42",
+      "width": 250,
+      "x": 11156.0,
+      "y": 702.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 120.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "1a0bc962-8d7f-5148-a473-cdea893ba689",
+      "width": 240,
+      "x": 12421.0,
+      "y": 705.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "0c1c4a2c-2999-5285-921c-05cf47705e79",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 122.5,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "2be4a73a-4974-58a3-b04b-09f9979c467d",
+      "width": 245,
+      "x": 13818.0,
+      "y": 698.75,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 132.5,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "fabda5ee-147e-5574-8cba-deb6a67ff3f6",
+      "width": 265,
+      "x": 14588.0,
+      "y": 703.75,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "60d355f9-68b1-522b-a62a-107969a4c208",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 155.0,
+      "layer": "FG",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "1aab204c-f651-5f64-b189-4c62df787705",
+      "width": 310,
+      "x": 15292.0,
+      "y": 702.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 233.3333333,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "b37a21eb-7518-4e9d-9b58-0492ec922cf1",
+      "width": 700.0,
+      "x": 0.0,
+      "y": 560.6998158,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 233.3333333,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "a235fe94-23c7-56a0-a389-2421fe554cda",
+      "width": 700.0,
+      "x": 700.0,
+      "y": 560.6998158,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 268.1481481,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "a18f5ac6-a81a-5d34-ba55-6e3421973d62",
+      "width": 400.0,
+      "x": 1400.0,
+      "y": 471.8518519,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 213.3333333,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "297cede7-2b27-5805-8c3c-661280a1ee6f",
+      "width": 640.0,
+      "x": 1800.0,
+      "y": 545.7826888,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 254.7407407,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "0cc0dd86-636e-51d2-a317-859b4c3bd555",
+      "width": 510.0,
+      "x": 2620.0,
+      "y": 485.2592593,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 173.3333333,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "090483b0-f375-524f-a7d0-170bd071313d",
+      "width": 520.0,
+      "x": 3130.0,
+      "y": 580.9484346,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 221.2222222,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "d58d943f-0cec-57e1-b99d-036416826c4a",
+      "width": 500.0,
+      "x": 3650.0,
+      "y": 518.7777778,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 221.2222222,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "962ad506-1a21-5249-b901-c3b0df7764a0",
+      "width": 500.0,
+      "x": 4150.0,
+      "y": 518.7777778,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 274.8518519,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "e7f7b1cf-24bf-52a6-9486-d7f21bd3fd38",
+      "width": 650.0,
+      "x": 4650.0,
+      "y": 465.1481481,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 246.6666667,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "84d684da-c693-5861-a4e2-7981ffc28063",
+      "width": 740.0,
+      "x": 5300.0,
+      "y": 512.3112339,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 221.2222222,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "5f7b3b76-ef3c-5e66-a740-b5a86250b7a0",
+      "width": 510,
+      "x": 6440,
+      "y": 518.7777778,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 225.0,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "4a4c638d-bb26-502d-89e0-146ffd90edf0",
+      "width": 675.0,
+      "x": 9250.0,
+      "y": 517.8176796,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 225.0,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "932cb722-9778-5f3c-9b66-ad2070e18389",
+      "width": 675.0,
+      "x": 9925.0,
+      "y": 517.8176796,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 290.0,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "302a9286-c2ad-55f6-933e-889a193265e5",
+      "width": 870.0,
+      "x": 10780.0,
+      "y": 461.2983425,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 250.0,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "a3820ff4-66f7-5fa5-8803-635dfea3cb5f",
+      "width": 750.0,
+      "x": 11650.0,
+      "y": 541.4640884,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 266.6666667,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "7c8d6afc-a6f6-5ce6-94f1-a5e176d5904a",
+      "width": 800.0,
+      "x": 12400.0,
+      "y": 507.2283609,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 266.6666667,
+      "layer": "",
+      "name": "GroundSprite",
+      "persistentUuid": "256425b6-a681-5e3a-ae8f-62c060b577e7",
+      "width": 800.0,
+      "x": 13200.0,
+      "y": 507.2283609,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 123.690205,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "317c929f-2b96-4fee-95ce-36116f6d6d87",
+      "width": 371.070615,
+      "x": 2714.4646925,
+      "y": 366.9476082,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 86.5831435,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "b1096802-1c36-4b94-a6e3-a1cca6bfc7a7",
+      "width": 259.7494305,
+      "x": 9225.1252847,
+      "y": 414.8633257,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 109.2596811,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "ccb7e783-a81d-5572-913d-26823295c520",
+      "width": 327.7790433,
+      "x": 9403.6104784,
+      "y": 286.9703872,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 115.4441913,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "0e04fbc9-93c2-5f17-8262-f7bf175c7d76",
+      "width": 346.332574,
+      "x": 11356.833713,
+      "y": 359.8177677,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 144.3052392,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "1341bcc7-9d24-5504-9a7b-3a4d95db0aaf",
+      "width": 432.9157175,
+      "x": 11748.5421412,
+      "y": 264.7722096,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 53.5990888,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "3d3600d8-0902-510b-9d2e-430b2d873b77",
+      "width": 160.7972665,
+      "x": 12464.6013667,
+      "y": 421.3439636,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 57.7220957,
+      "layer": "",
+      "name": "JumpThroughPlatform",
+      "persistentUuid": "82c0c47e-35a2-55bb-a023-a00bb2ea6c8c",
+      "width": 173.166287,
+      "x": 12643.4168565,
+      "y": 294.9088838,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 172,
+      "layer": "",
+      "name": "Checkpoint",
+      "persistentUuid": "86de7077-1c3b-5d58-9414-ab11d6418c34",
+      "width": 172,
+      "x": 9650,
+      "y": 575,
+      "zOrder": 19,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 430,
+      "layer": "",
+      "name": "Portal",
+      "persistentUuid": "40a5a8da-a65d-4e1f-a946-cd763d9d286e",
+      "width": 430,
+      "x": 13650,
+      "y": 575,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 95,
+      "layer": "",
+      "name": "CorruptedRotor",
+      "persistentUuid": "356a5dcb-36c4-4d8b-99c0-88a3d369cd1d",
+      "width": 95,
+      "x": 2100,
+      "y": 535,
+      "zOrder": 11,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "RotationSpeed",
+          "persistentUuid": "a6d3b108-6855-4a64-930a-7832635d7601",
+          "type": "number",
+          "value": 90
+        },
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "1a6b002b-d265-4227-9472-a5e2ae445f04",
+          "type": "number",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 115,
+      "layer": "",
+      "name": "CorruptedRotor",
+      "persistentUuid": "a6c545a4-f780-4266-83cb-e91036db1fec",
+      "width": 115,
+      "x": 11050,
+      "y": 470,
+      "zOrder": 11,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "RotationSpeed",
+          "persistentUuid": "a6d3b108-6855-4a64-930a-7832635d7601",
+          "type": "number",
+          "value": 145
+        },
+        {
+          "name": "HazardDamage",
+          "persistentUuid": "1a6b002b-d265-4227-9472-a5e2ae445f04",
+          "type": "number",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 300,
+      "layer": "",
+      "name": "StoneGuardian",
+      "persistentUuid": "b98048d2-729b-4f49-a9b5-8c730b8e3056",
+      "width": 214.3646408839779,
+      "x": 12200,
+      "y": 605,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "EnemyHealth",
+          "persistentUuid": "da6afa73-d181-41d0-8595-c98f2ca7c08e",
+          "type": "number",
+          "value": 4
+        },
+        {
+          "name": "ContactDamage",
+          "persistentUuid": "dee86380-93af-4ceb-8174-33b1e58bf298",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "PatrolSpeed",
+          "persistentUuid": "2aef3c9f-e6a1-4891-9ec6-0869838054ba",
+          "type": "number",
+          "value": 110
+        },
+        {
+          "name": "PatrolRange",
+          "persistentUuid": "762b11a1-7a58-4e9d-9201-36155f6e9612",
+          "type": "number",
+          "value": 120
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "c6974136-105f-4803-9659-46c2bc52a83f",
+      "width": 110,
+      "x": 2900,
+      "y": 280,
+      "zOrder": 14,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "e5c6a435-7955-471f-a169-7381588391d2",
+      "width": 110,
+      "x": 9580,
+      "y": 205,
+      "zOrder": 15,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "6b1c7c1b-1dde-4c40-9dcb-473e20ae00a7",
+      "width": 110,
+      "x": 12740,
+      "y": 195,
+      "zOrder": 16,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 112,
+      "layer": "",
+      "name": "GrimoirePage",
+      "persistentUuid": "c6d16af1-ffe9-4796-aaea-99c25f4b9a79",
+      "width": 112,
+      "x": 12020,
+      "y": 225,
+      "zOrder": 17,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100,
+      "layer": "",
+      "name": "HealthTalisman",
+      "persistentUuid": "3856e458-dab6-4105-b419-934ef8d43222",
+      "width": 100,
+      "x": 3400,
+      "y": 530,
+      "zOrder": 18,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100,
+      "layer": "",
+      "name": "HealthTalisman",
+      "persistentUuid": "99e0f5d5-2826-4561-a0db-18e1fa2c7fb4",
+      "width": 100,
+      "x": 11690,
+      "y": 515,
+      "zOrder": 18,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 74.13180515759312,
+      "layer": "",
+      "name": "TafsutGuide",
+      "persistentUuid": "b0b90047-c6f2-4700-99a1-25683f1d05f9",
+      "width": 84,
+      "x": 650,
+      "y": 455,
+      "zOrder": 7,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 206.66666666666666,
+      "layer": "UI",
+      "name": "TutorialPanel",
+      "persistentUuid": "4be34214-7fc8-431d-9cdb-27f6576eb6d9",
+      "width": 620,
+      "x": 656,
+      "y": -35,
+      "zOrder": 110,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 67.07163323782235,
+      "layer": "UI",
+      "name": "TutorialPortrait",
+      "persistentUuid": "98de187a-18c4-4850-981d-91b790ca32cb",
+      "width": 76,
+      "x": 736,
+      "y": 68,
+      "zOrder": 111,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "TutorialSpeaker",
+      "persistentUuid": "052f1751-05a8-40c7-bdca-81541367b765",
+      "width": 0,
+      "x": 793,
+      "y": 27,
+      "zOrder": 112,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "TutorialText",
+      "persistentUuid": "c5938791-4835-45ae-81c6-6c667a434701",
+      "width": 0,
+      "x": 793,
+      "y": 50,
+      "zOrder": 113,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 120.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "ff121220-a646-4b70-a0af-0f7bc8ea311c",
+      "width": 240,
+      "x": 3255,
+      "y": 578.66403608,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "742b57f7-dfb2-53f3-a149-22f5027396aa",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 190.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "bf0dc272-05e7-49fb-95e0-3850b75711c6",
+      "width": 380,
+      "x": 3910,
+      "y": 501.6347238,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 180.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "e0095828-df05-4600-9a26-03e3d1682aea",
+      "width": 360,
+      "x": 10150,
+      "y": 505.4960541,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "742b57f7-dfb2-53f3-a149-22f5027396aa",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 165.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "608dd16a-f873-471c-b3de-234f030b8572",
+      "width": 330,
+      "x": 11300,
+      "y": 471.2880496,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 160.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "5baeec0a-8270-4955-b4ae-569b2e52c770",
+      "width": 320,
+      "x": 12700,
+      "y": 513.2187148,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "742b57f7-dfb2-53f3-a149-22f5027396aa",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 165.0,
+      "layer": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "84fb13e9-b2cf-484a-b515-467e3e795748",
+      "width": 330,
+      "x": 13120,
+      "y": 511.2880496,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 270.0,
+      "layer": "",
+      "name": "DjurdjuraSanctuary",
+      "persistentUuid": "d3dddfd5-c732-4604-8737-75be84fa72b8",
+      "width": 405,
+      "x": 4390,
+      "y": 456.875,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 213.3333333,
+      "layer": "",
+      "name": "DjurdjuraSanctuary",
+      "persistentUuid": "cc5b5983-ecb9-4367-b603-4d28ca04f539",
+      "width": 320,
+      "x": 5515,
+      "y": 481.6666667,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 200.0,
+      "layer": "",
+      "name": "DjurdjuraSanctuary",
+      "persistentUuid": "55c80269-8149-4e87-ad35-9060916ea3f0",
+      "width": 300,
+      "x": 11830,
+      "y": 517.5,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 72.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "5282ff00-6079-4a51-883c-2f64fbc481d6",
+      "width": 145,
+      "x": 4240,
+      "y": 541.4472943,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "ee7d147b-b499-5d90-9361-cf9b3de811b8",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "53d1ceef-4447-4392-8849-ea584bd2062b",
+      "width": 180,
+      "x": 4495,
+      "y": 533.3483653,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 65.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "479e8f2b-4f1c-4ef7-b356-7c90afe2c1c0",
+      "width": 130,
+      "x": 4725,
+      "y": 504.9182638,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "ee7d147b-b499-5d90-9361-cf9b3de811b8",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 72.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "09f5c672-00e4-48f8-951f-92bde8ca3e6b",
+      "width": 145,
+      "x": 5050,
+      "y": 501.4472943,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "50a87d64-3e80-4311-ae08-de907b4987a1",
+      "width": 220,
+      "x": 5175,
+      "y": 484.0924464,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "ee7d147b-b499-5d90-9361-cf9b3de811b8",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 65.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "1ecc7944-69ae-4c9c-9d22-6fdf057b2fc5",
+      "width": 130,
+      "x": 5320,
+      "y": 544.9182638,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 90.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "b2e53e98-a293-4515-b186-c839a3e6e9a1",
+      "width": 180,
+      "x": 5495,
+      "y": 533.3483653,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "ee7d147b-b499-5d90-9361-cf9b3de811b8",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 65.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "2f8ea60a-1182-47b7-b8de-6bb9509d9dd5",
+      "width": 130,
+      "x": 5620,
+      "y": 544.9182638,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 65.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "5d1fc1ae-7502-4de1-8953-c643db460726",
+      "width": 130,
+      "x": 10000,
+      "y": 544.9182638,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 72.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "966fe442-4e9c-4ff9-a3b7-210c64500393",
+      "width": 145,
+      "x": 10855,
+      "y": 501.4472943,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "ee7d147b-b499-5d90-9361-cf9b3de811b8",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 70.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "734e87cd-06ce-4b6e-aac1-945c1113e545",
+      "width": 140,
+      "x": 11615,
+      "y": 502.6042841,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 72.5,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "b0ce403c-8a05-467a-a1be-58543b46e84b",
+      "width": 145,
+      "x": 12320,
+      "y": 571.4472943,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "ee7d147b-b499-5d90-9361-cf9b3de811b8",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 75.0,
+      "layer": "",
+      "name": "DjurdjuraFerns",
+      "persistentUuid": "84aca5b8-e448-411a-bdce-1cdf07f85e1f",
+      "width": 150,
+      "x": 13825,
+      "y": 540.2903044,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "ee7d147b-b499-5d90-9361-cf9b3de811b8",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "5b03a4c6-dfcd-5c51-9b0a-66d98e699273",
+      "width": 40,
+      "x": 347,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "9e4125cf-9423-5e54-93ef-0c5cca6b7c55",
+      "width": 40,
+      "x": 383,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "e829bf62-e8dc-52e4-b649-328c9d61829b",
+      "width": 40,
+      "x": 419,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "892471e6-49ea-5c4d-bc91-832727997259",
+      "width": 40,
+      "x": 455,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "33c471f7-6e14-5119-9ab4-9e44479f6cf9",
+      "width": 40,
+      "x": 491,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDFragment",
+      "persistentUuid": "76da9a13-5d17-569b-94ab-6bbc7fc59a14",
+      "width": 40,
+      "x": 347,
+      "y": 58,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "f1fb80a0-9226-58f4-ae23-a4b1007a55a8",
+          "type": "number",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDFragment",
+      "persistentUuid": "a5a5efd4-dca0-5ead-b8b0-95f96de7c90c",
+      "width": 40,
+      "x": 383,
+      "y": 58,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "f1fb80a0-9226-58f4-ae23-a4b1007a55a8",
+          "type": "number",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDFragment",
+      "persistentUuid": "be193086-1f61-5e69-96f9-2e0245c952ee",
+      "width": 40,
+      "x": 419,
+      "y": 58,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "f1fb80a0-9226-58f4-ae23-a4b1007a55a8",
+          "type": "number",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 37.458432304038006,
+      "layer": "UI",
+      "name": "HUDTimerIcon",
+      "persistentUuid": "21d0e2ae-7cc1-51ca-9c1a-5b9bb6b761e7",
+      "width": 38,
+      "x": 164,
+      "y": 20,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDTimerText",
+      "persistentUuid": "0b8cd9a3-408e-563c-95d5-03b2ca889428",
+      "width": 0,
+      "x": 205,
+      "y": 24,
+      "zOrder": 92,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDFragmentCount",
+      "persistentUuid": "d8b6f508-eb02-512b-8c99-340033ecac02",
+      "width": 0,
+      "x": 467,
+      "y": 66,
+      "zOrder": 92,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDScoreText",
+      "persistentUuid": "ef4cbf32-8fc3-5acb-94bb-a70142c9e572",
+      "width": 0,
+      "x": 169,
+      "y": 67,
+      "zOrder": 92,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 32,
+      "layer": "UI",
+      "name": "HUDPauseIcon",
+      "persistentUuid": "3e07dc19-9383-5fbc-b915-e4dc65ede74e",
+      "width": 32,
+      "x": 23,
+      "y": 20,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDPauseKey",
+      "persistentUuid": "ca73bbd7-3fcf-5760-a0ff-35c60f7fa0bd",
+      "width": 0,
+      "x": 58,
+      "y": 26,
+      "zOrder": 92,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 32,
+      "layer": "UI",
+      "name": "HUDGrimoireIcon",
+      "persistentUuid": "783a77b0-4473-5b03-bd40-4612919e28a1",
+      "width": 32,
+      "x": 23,
+      "y": 61,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDGrimoireKey",
+      "persistentUuid": "551b247e-0f0f-512a-945f-7cd82b2eb865",
+      "width": 0,
+      "x": 58,
+      "y": 67,
+      "zOrder": 92,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -601,7 +2566,14 @@
       "persistentUuid": "ed6ec972-02cb-451a-b447-c07c84258c95",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "b2551721-7273-512e-a33a-6fd433c0e5cb",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -619,8 +2591,8 @@
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
-                    "y": 0
+                    "x": 1086.0,
+                    "y": 362.0
                   },
                   "centerPoint": {
                     "automatic": true,
@@ -662,7 +2634,14 @@
       "persistentUuid": "28df908e-314b-47cd-a56e-b68be1d8ae9e",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "8e6b04fd-8e5d-52fe-8836-c347ee4ea2b3",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -680,8 +2659,8 @@
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
-                    "y": 0
+                    "x": 1086.0,
+                    "y": 362.0
                   },
                   "centerPoint": {
                     "automatic": true,
@@ -741,8 +2720,8 @@
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
-                    "y": 0
+                    "x": 1086.0,
+                    "y": 362.0
                   },
                   "centerPoint": {
                     "automatic": true,
@@ -784,7 +2763,14 @@
       "persistentUuid": "02e168c2-0ac7-4a13-8ea9-97a09a7735ed",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "ee7d147b-b499-5d90-9361-cf9b3de811b8",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -802,8 +2788,8 @@
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
-                    "y": 0
+                    "x": 887.0,
+                    "y": 443.5
                   },
                   "centerPoint": {
                     "automatic": true,
@@ -1014,50 +3000,6 @@
       "assetStoreId": "",
       "bold": true,
       "italic": false,
-      "name": "SessionHUD",
-      "persistentUuid": "f40f78b6-b52c-4296-bf1d-f05026f377da",
-      "smoothed": false,
-      "type": "TextObject::Text",
-      "underlined": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "string": "Temps : 05:00 | Score : 0 | Record : 0",
-      "font": "",
-      "textAlignment": "left",
-      "characterSize": 24,
-      "color": {
-        "b": 255,
-        "g": 255,
-        "r": 255
-      },
-      "content": {
-        "bold": true,
-        "isOutlineEnabled": true,
-        "isShadowEnabled": false,
-        "italic": false,
-        "outlineColor": "0;0;0",
-        "outlineThickness": 2,
-        "shadowAngle": 90,
-        "shadowBlurRadius": 2,
-        "shadowColor": "0;0;0",
-        "shadowDistance": 4,
-        "shadowOpacity": 127,
-        "smoothed": false,
-        "underlined": false,
-        "text": "Temps : 05:00 | Score : 0 | Record : 0",
-        "font": "",
-        "textAlignment": "left",
-        "verticalTextAlignment": "top",
-        "characterSize": 24,
-        "lineHeight": 0,
-        "color": "255;255;255"
-      }
-    },
-    {
-      "assetStoreId": "",
-      "bold": true,
-      "italic": false,
       "name": "SessionOverlay",
       "persistentUuid": "560e17e0-3482-4499-98c6-f4f8e0ef78f9",
       "smoothed": false,
@@ -1097,6 +3039,629 @@
         "lineHeight": 0,
         "color": "255;255;255"
       }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraKabyleHouse",
+      "persistentUuid": "80e34c87-07d4-5efa-b27a-32923d47684a",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "742b57f7-dfb2-53f3-a149-22f5027396aa",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/djurdjura/decorations/kabyle_house.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 887.0,
+                    "y": 443.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1774,
+                        "y": 0
+                      },
+                      {
+                        "x": 1774,
+                        "y": 887
+                      },
+                      {
+                        "x": 0,
+                        "y": 887
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "DjurdjuraSanctuary",
+      "persistentUuid": "30036e15-c25c-5380-a996-0d5041f1af95",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "372d83ba-e78a-5ad4-b1f1-7bfd5ad6e0a3",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/djurdjura/decorations/sanctuary.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 768.0,
+                    "y": 512.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1536,
+                        "y": 0
+                      },
+                      {
+                        "x": 1536,
+                        "y": 1024
+                      },
+                      {
+                        "x": 0,
+                        "y": 1024
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TafsutGuide",
+      "persistentUuid": "e20363f7-5378-489e-8f1b-5bef8c236609",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.18,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TutorialPanel",
+      "persistentUuid": "7e9801ae-a334-4e7f-8dec-15218c208aa7",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.18,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/dialogue/dialogue_panel.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 1086.0,
+                    "y": 362.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 724
+                      },
+                      {
+                        "x": 0,
+                        "y": 724
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TutorialPortrait",
+      "persistentUuid": "158008e9-d6ed-4136-a4e1-df412261513c",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.18,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": true,
+      "italic": false,
+      "name": "TutorialSpeaker",
+      "persistentUuid": "b7e79050-04d8-41cc-8a89-14f931ccb9a0",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Tafsut",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 16,
+      "color": {
+        "r": 218,
+        "g": 196,
+        "b": 145
+      },
+      "content": {
+        "bold": true,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Tafsut",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 16,
+        "lineHeight": 0,
+        "color": "218;196;145"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TutorialText",
+      "persistentUuid": "61c44080-d305-4362-9cb7-15d5a70b2c3b",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 245,
+        "g": 245,
+        "b": 238
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "245;245;238"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -1118,14 +3683,89 @@
         "objectName": "RestorationBridge"
       },
       {
-        "objectName": "SessionHUD"
+        "objectName": "SessionOverlay"
       },
       {
-        "objectName": "SessionOverlay"
+        "objectName": "DjurdjuraKabyleHouse"
+      },
+      {
+        "objectName": "DjurdjuraSanctuary"
+      },
+      {
+        "objectName": "TafsutGuide"
+      },
+      {
+        "objectName": "TutorialPanel"
+      },
+      {
+        "objectName": "TutorialPortrait"
+      },
+      {
+        "objectName": "TutorialSpeaker"
+      },
+      {
+        "objectName": "TutorialText"
       }
     ]
   },
   "events": [
+    {
+      "colorB": 133,
+      "colorG": 177,
+      "colorR": 80,
+      "creationTime": 0,
+      "name": "Environment — Initialize Decorations",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "MirroredDecorations",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "MirroredDecorations",
+                    "MirrorX",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "FlippableCapability::FlippableBehavior::FlipX"
+                  },
+                  "parameters": [
+                    "MirroredDecorations",
+                    "Flippable",
+                    "yes"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
     {
       "type": "BuiltinCommonInstructions::Link",
       "include": {
@@ -1376,6 +4016,114 @@
       "target": "ProgressionEvents"
     },
     {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Terrain — Horizontal Bounds",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "Itri.X()",
+                "<",
+                "LevelLeft + Itri.Width() * 70 / 1024"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Itri",
+                "=",
+                "LevelLeft + Itri.Width() * 70 / 1024"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
+              },
+              "parameters": [
+                "Itri",
+                "PlatformerObject",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "Itri.X()",
+                ">",
+                "LevelRight - Itri.Width() * 70 / 1024"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Itri",
+                "=",
+                "LevelRight - Itri.Width() * 70 / 1024"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
+              },
+              "parameters": [
+                "Itri",
+                "PlatformerObject",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
       "type": "BuiltinCommonInstructions::Link",
       "include": {
         "includeConfig": 0
@@ -1397,13 +4145,407 @@
           "actions": [
             {
               "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDPauseIcon",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 23",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 20"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDPauseKey",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 58",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 26"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDGrimoireIcon",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 23",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 61"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDGrimoireKey",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 58",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 67"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDTimerIcon",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 164",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 20"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDTimerText",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 205",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 24"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDScoreText",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 169",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 67"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDFragmentCount",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 467",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 66"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 24",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 129"
+              ]
+            },
+            {
+              "type": {
                 "value": "TextContainerCapability::TextContainerBehavior::SetValue"
               },
               "parameters": [
-                "SessionHUD",
+                "HUDTimerText",
                 "Text",
                 "=",
-                "\"Temps : \" + SubStr(ToString(100 + floor(ceil(TimeRemaining) / 60)), 1, 2) + \":\" + SubStr(ToString(100 + ceil(TimeRemaining) - 60 * floor(ceil(TimeRemaining) / 60)), 1, 2) + \" | Vie : \" + ToString(Health) + \"/\" + ToString(MaxHealth) + \" | Fragments : \" + ToString(FragmentsCollected) + \"/\" + ToString(FragmentsRequired) + \" | Score : \" + ToString(Score) + \" | Record : \" + ToString(BestScore) + NewLine() + \"Échap : pause  |  G : grimoire\""
+                "SubStr(ToString(100 + floor(ceil(TimeRemaining) / 60)), 1, 2) + \":\" + SubStr(ToString(100 + ceil(TimeRemaining) - 60 * floor(ceil(TimeRemaining) / 60)), 1, 2)"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "HUDFragmentCount",
+                "Text",
+                "=",
+                "ToString(FragmentsCollected) + \"/\" + ToString(FragmentsRequired)"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "HUDScoreText",
+                "Text",
+                "=",
+                "\"Score  \" + ToString(Score)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "HUDHeart",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDHeart",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 347 + (HUDHeart.Variable(SlotIndex) - 1) * 36",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 18"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "SlotIndex",
+                    "<=",
+                    "Health"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "Animation",
+                    "=",
+                    "\"Full\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "SlotIndex",
+                    ">",
+                    "Health"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "Animation",
+                    "=",
+                    "\"Empty\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "SlotIndex",
+                    "<=",
+                    "MaxHealth"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "SlotIndex",
+                    ">",
+                    "MaxHealth"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "HUDHeart"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "HUDFragment",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDFragment",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 347 + (HUDFragment.Variable(SlotIndex) - 1) * 36",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 58"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "SlotIndex",
+                    "<=",
+                    "FragmentsCollected"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "Animation",
+                    "=",
+                    "\"Full\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "SlotIndex",
+                    ">",
+                    "FragmentsCollected"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "Animation",
+                    "=",
+                    "\"Empty\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "SlotIndex",
+                    "<=",
+                    "FragmentsRequired"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "SlotIndex",
+                    ">",
+                    "FragmentsRequired"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "HUDFragment"
+                  ]
+                }
               ]
             }
           ]
@@ -1780,6 +4922,1004 @@
                 "Text",
                 "=",
                 "\"VICTOIRE\""
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Tutorial — Contextual messages",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "TutorialHint",
+                "=",
+                "\"\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "820"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Bienvenue, Itri. Suis-moi !\" + NewLine() + \"← / → : se déplacer   Échap : pause\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "820"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "1670"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Espace : sauter.\" + NewLine() + \"Franchis les reliefs.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "1670"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "2420"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Évite le rotor corrompu.\" + NewLine() + \"Saute au-dessus du danger.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "2420"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "3150"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PickNearest"
+                  },
+                  "parameters": [
+                    "MemoryFragment",
+                    "2900",
+                    "280",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "MemoryFragment.X()",
+                    "=",
+                    "2900"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Grimpe sur la plateforme.\" + NewLine() + \"Récupère le premier fragment.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "3150"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "3650"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PickNearest"
+                  },
+                  "parameters": [
+                    "HealthTalisman",
+                    "3400",
+                    "530",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "HealthTalisman.X()",
+                    "=",
+                    "3400"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Un talisman restaure 1 PV.\" + NewLine() + \"Vie pleine : il reste disponible.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "4350"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "5450"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "WindUnlocked",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"E près de la pierre : restaurer.\" + NewLine() + \"Elle libère le pouvoir du vent.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "4650"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "6550"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "WindUnlocked",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Maj (Shift) : Dash.\" + NewLine() + \"Saute puis utilise le Dash.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "6550"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "9100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "RestorationBridge",
+                    "Restored",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"E près du pont : le restaurer.\" + NewLine() + \"Ou tente un saut + Dash.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "9100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "9850"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PickNearest"
+                  },
+                  "parameters": [
+                    "MemoryFragment",
+                    "9580",
+                    "205",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "MemoryFragment.X()",
+                    "=",
+                    "9580"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Monte vers le fragment suivant.\" + NewLine() + \"Le checkpoint sécurise ton avancée.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "10300"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "11250"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Le Dash permet d'esquiver.\" + NewLine() + \"Attention au second rotor.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "11250"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "11720"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryDjurdjura",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"La voie haute cache un souvenir.\" + NewLine() + \"G : consulter le grimoire.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "11720"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "12410"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "StoneGuardian",
+                    "EnemyHealth",
+                    ">",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"F : attaquer le gardien.\" + NewLine() + \"Maj : esquiver ses contacts.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "11720"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "12410"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryDjurdjura",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.Y()",
+                    "<=",
+                    "390"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Souvenir retrouvé !\" + NewLine() + \"G : consulter le grimoire.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "12410"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "12950"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PickNearest"
+                  },
+                  "parameters": [
+                    "MemoryFragment",
+                    "12740",
+                    "195",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "MemoryFragment.X()",
+                    "=",
+                    "12740"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Le dernier fragment est en hauteur.\" + NewLine() + \"Utilise les deux plateformes.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "13200"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "14001"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "FragmentsCollected",
+                    "<",
+                    "FragmentsRequired"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"Portail scellé — fragments : \" + ToString(FragmentsCollected) + \"/\" + ToString(FragmentsRequired) + NewLine() + \"Reviens chercher ceux qui manquent.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    ">=",
+                    "13200"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Itri.X()",
+                    "<",
+                    "14001"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "FragmentsCollected",
+                    ">=",
+                    "FragmentsRequired"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TutorialHint",
+                    "=",
+                    "\"E près du portail : franchir.\" + NewLine() + \"Le Tassili t'attend, Itri.\""
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Tutorial — Display",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "StringVariable",
+                "inverted": true
+              },
+              "parameters": [
+                "TutorialHint",
+                "=",
+                "\"\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "TutorialPanel",
+                "=",
+                "CameraCenterX(\"UI\",0) + CameraWidth(\"UI\",0)/2 - 624",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 - 35 + 110 * min(1, max(0, ceil((1170 - CameraWidth(\"UI\",0))/1170)))"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "TutorialPortrait",
+                "=",
+                "TutorialPanel.X() + 80",
+                "=",
+                "TutorialPanel.Y() + 103"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "TutorialSpeaker",
+                "=",
+                "TutorialPanel.X() + 137",
+                "=",
+                "TutorialPanel.Y() + 62"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "TutorialText",
+                "=",
+                "TutorialPanel.X() + 137",
+                "=",
+                "TutorialPanel.Y() + 85"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TutorialText",
+                "Text",
+                "=",
+                "TutorialHint"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TutorialPanel",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TutorialPortrait",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TutorialSpeaker",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TutorialText",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "TutorialHint",
+                "=",
+                "\"\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "TutorialPanel"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "TutorialPortrait"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "TutorialSpeaker"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "TutorialText"
               ]
             }
           ]

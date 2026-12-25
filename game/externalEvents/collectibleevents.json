@@ -123,6 +123,36 @@
             },
             {
               "type": {
+                "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+              },
+              "parameters": [
+                "CollectionEffect",
+                "Tween",
+                "\"collection_expand\"",
+                "0.17578125",
+                "\"easeOutQuad\"",
+                "0.16",
+                "no",
+                "yes"
+              ]
+            },
+            {
+              "type": {
+                "value": "Tween::TweenBehavior::AddObjectOpacityTween3"
+              },
+              "parameters": [
+                "CollectionEffect",
+                "Tween",
+                "Opacity",
+                "\"collection_fade\"",
+                "0",
+                "\"linear\"",
+                "0.16",
+                "no"
+              ]
+            },
+            {
+              "type": {
                 "value": "Delete"
               },
               "parameters": [
@@ -411,6 +441,36 @@
                 },
                 {
                   "type": {
+                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+                  },
+                  "parameters": [
+                    "CollectionEffect",
+                    "Tween",
+                    "\"collection_expand\"",
+                    "0.17578125",
+                    "\"easeOutQuad\"",
+                    "0.16",
+                    "no",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectOpacityTween3"
+                  },
+                  "parameters": [
+                    "CollectionEffect",
+                    "Tween",
+                    "Opacity",
+                    "\"collection_fade\"",
+                    "0",
+                    "\"linear\"",
+                    "0.16",
+                    "no"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "Delete"
                   },
                   "parameters": [
@@ -520,6 +580,36 @@
                 },
                 {
                   "type": {
+                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+                  },
+                  "parameters": [
+                    "CollectionEffect",
+                    "Tween",
+                    "\"collection_expand\"",
+                    "0.17578125",
+                    "\"easeOutQuad\"",
+                    "0.16",
+                    "no",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectOpacityTween3"
+                  },
+                  "parameters": [
+                    "CollectionEffect",
+                    "Tween",
+                    "Opacity",
+                    "\"collection_fade\"",
+                    "0",
+                    "\"linear\"",
+                    "0.16",
+                    "no"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "Delete"
                   },
                   "parameters": [
@@ -625,6 +715,36 @@
                   "parameters": [
                     "CollectionEffect",
                     "\"collection_fx\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+                  },
+                  "parameters": [
+                    "CollectionEffect",
+                    "Tween",
+                    "\"collection_expand\"",
+                    "0.17578125",
+                    "\"easeOutQuad\"",
+                    "0.16",
+                    "no",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectOpacityTween3"
+                  },
+                  "parameters": [
+                    "CollectionEffect",
+                    "Tween",
+                    "Opacity",
+                    "\"collection_fade\"",
+                    "0",
+                    "\"linear\"",
+                    "0.16",
+                    "no"
                   ]
                 },
                 {
@@ -775,6 +895,36 @@
             },
             {
               "type": {
+                "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+              },
+              "parameters": [
+                "CollectionEffect",
+                "Tween",
+                "\"collection_expand\"",
+                "0.17578125",
+                "\"easeOutQuad\"",
+                "0.16",
+                "no",
+                "yes"
+              ]
+            },
+            {
+              "type": {
+                "value": "Tween::TweenBehavior::AddObjectOpacityTween3"
+              },
+              "parameters": [
+                "CollectionEffect",
+                "Tween",
+                "Opacity",
+                "\"collection_fade\"",
+                "0",
+                "\"linear\"",
+                "0.16",
+                "no"
+              ]
+            },
+            {
+              "type": {
                 "value": "Delete"
               },
               "parameters": [
@@ -817,7 +967,7 @@
                 "CollectionEffect",
                 "\"collection_fx\"",
                 ">=",
-                "0.30"
+                "0.16"
               ]
             }
           ],

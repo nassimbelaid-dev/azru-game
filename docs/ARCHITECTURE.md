@@ -4,7 +4,7 @@
 
 | Élément | Configuration |
 |---|---|
-| Moteur | GDevelop Desktop 5.7.290 |
+| Moteur | GDevelop Desktop 5.7.290 (création initiale 5.6.289) |
 | Plateforme cible | Ordinateur, jeu 2D à défilement horizontal |
 | Résolution | 1280 × 720, ratio 16:9 |
 | Redimensionnement | Résolution logique fixe |
@@ -27,6 +27,8 @@ azru-game/
 │   │   ├── citadelle.json
 │   │   ├── victory.json
 │   │   └── gameover.json
+│   ├── externalEvents/       # feuilles des systèmes communs
+│   ├── eventsFunctionsExtensions/
 │   └── assets/
 │       ├── characters/
 │       ├── enemies/
@@ -65,7 +67,7 @@ Les dossiers vides peuvent contenir un fichier `.gitkeep`. Les retirer au besoin
 | Victory | Écran de victoire |
 | GameOver | Écran de défaite |
 
-Flux cible : MainMenu → Prologue → Djurdjura → Tassili → Citadelle → Victory. Les défaites des chapitres conduisent à GameOver. Les transitions interactives sont à implémenter.
+Flux cible : MainMenu → Prologue → Djurdjura → Tassili → Citadelle → Victory. Les défaites des chapitres conduisent à GameOver. Les transitions et écrans de résultat sont implémentés ; les chapitres Tassili et Citadelle restent des squelettes, à construire au MVP.05.
 
 ## 4. Calques des chapitres
 
@@ -80,24 +82,23 @@ Ordre de rendu, du fond vers le premier plan :
 | FG | Décor de premier plan | 1,1 |
 | UI | HUD indépendant de la caméra du monde | Fixe à l'écran |
 
-Le calque de base natif est référencé par une chaîne vide (`""`) dans les événements qui demandent un nom de calque ; ne pas créer de deuxième calque Base. Les coefficients sont des objectifs, pas des réglages déjà implémentés. Les futures actions de caméra déplaceront les calques du monde sans déplacer la caméra du HUD.
+Le calque de base natif est référencé par une chaîne vide (`""`) dans les événements qui demandent un nom de calque ; ne pas créer de deuxième calque Base. Ces coefficients sont appliqués par CameraEvents sur Djurdjura. Le HUD reste fixe. L’extension des décors et les limites de caméra définitives sont reportées au MVP.05.
 
 ## 5. Objets, événements et données
 
-- Objets globaux : définitions réellement partagées entre les chapitres (Itri, objets communs du HUD, collectibles ou ennemis communs).
-- Objets locaux : décor, plateformes et mécanismes propres au niveau, boss, éléments de menu et de narration. MenuLogo existe déjà dans MainMenu.
-- Groupes d'objets à créer au besoin : Platforms, Enemies, Hazards, Collectibles, RestorableObjects.
-- Groupes d'événements locaux à introduire avec les mécaniques : Initialization, Player, Enemies, Interactions, Progression, Camera, UI, Audio.
-- External Events à introduire lorsque la logique devient commune : PlayerMovement, PlayerCombat, PlayerPowers, PlayerHealth, CameraFollow, HUD. Lier les feuilles aux scènes concernées ; conserver un contrat cohérent de noms, comportements et variables des objets référencés.
-- External Layouts : seulement pour les agencements réellement réutilisables, notamment le HUD si pertinent. Les trois chapitres demeurent des scènes distinctes.
+- Objets globaux : Itri, plateformes communes, ennemis, dangers, collectibles, pierre ancestrale, portail, checkpoint et VFX.
+- Objets locaux : décors et mécanismes spécifiques au chapitre (dont RestorationBridge à Djurdjura), HUD textuel et éléments de menu.
+- Groupes de Djurdjura : Platforms, SolidPlatforms, Enemies, RestorableObjects, Hazards. Les groupes devront être définis dans chaque futur chapitre en fonction de ses objets.
+- Dix feuilles d’événements externes : GameSessionEvents, ScoreEvents, CombatEvents, EnemyEvents, HazardEvents, PlayerEvents, CollectibleEvents, PowerEvents, ProgressionEvents, CameraEvents.
+- Les feuilles communes sont actuellement toutes liées à Djurdjura. ScoreEvents est également lié aux écrans nécessaires au démarrage et au résultat.
 
-| Portée | Données |
+| Portée | Données principales |
 |---|---|
-| Globale | Score = 0 et BestScore = 0, créées lors de MVP.01 ; santé et souvenirs à venir |
-| Scène | Temps du chapitre, fragments collectés, état et coordonnées du checkpoint (à créer au besoin) |
-| Objet | Santé, état, direction, invulnérabilité (à créer au besoin) |
+| Globale | Score, BestScore, Health, MaxHealth, WindUnlocked, MemoryDjurdjura, MemoryTassili, MemoryCitadelle, RunResult, ScoreStorage |
+| Scène | TimeLimit, TimeRemaining, GameState, FragmentsRequired, FragmentsCollected, NextScene, FallLimitY, CheckpointX/Y, DamageRequest, HealRequest, FallRequested, RespawnRequested, InteractionConsumed, StateBeforeInput, GrimoireSummary |
+| Objet Itri | State, Facing, Invulnerable, AttackId, DashActive, DashSpeed, DashDuration, DashCooldown, NormalMaxSpeed |
 
-Les variables globales vivent pendant la session de jeu. BestScore nécessitera un mécanisme de stockage local explicite pour survivre à la fermeture. Les checkpoints feront l'objet de leur propre logique. Aucun composant vide n'est créé uniquement par anticipation.
+Le meilleur score est chargé depuis le stockage local AZRU et mis à jour à l’écran Victory uniquement si le score est supérieur au record. Les données de la nouvelle partie sont réinitialisées dans Prologue, pas à chaque chapitre.
 
 ## 6. Nommage et ressources
 
@@ -113,7 +114,7 @@ Ont été vérifiés en binôme : ouverture et prévisualisation, sept scènes, 
 
 Ce test valide l'isolation des modifications de scènes ; il ne garantit pas la fusion automatique des modifications globales ou d'importations simultanées. Le gameplay et les critères d'exécution pédagogique restent à valider durant le MVP.
 
-## MVP.03 — Fondations techniques et personnage
+## MVP.03 — Fondations techniques et personnage (historique)
 
 ### Personnage principal
 
@@ -152,106 +153,57 @@ Ce test valide l'isolation des modifications de scènes ; il ne garantit pas la 
 - Réorganisation éventuelle des objets de terrain spécifiques aux scènes.
 - Implémentation du combat, des pouvoirs et des autres mécaniques de gameplay.
 
-## MVP.04.01 — Préparation des mécaniques communes
+## MVP.04 — Mécaniques et systèmes communs
 
-### Variables globales
+### Ordre des événements dans Djurdjura
 
-| Variable | Type | Valeur initiale |
-|---|---|---|
-| Score | Number | 0 |
-| BestScore | Number | 0 |
-| Health | Number | 5 |
-| MaxHealth | Number | 5 |
-| WindUnlocked | Boolean | False |
-| MemoryDjurdjura | Boolean | False |
-| MemoryTassili | Boolean | False |
-| MemoryCitadelle | Boolean | False |
+1. GameSessionEvents : initialisation, états, temps et verrou d'interaction.
+2. ScoreEvents : données de partie et record.
+3. CombatEvents : attaque et impacts.
+4. EnemyEvents : patrouille, dégâts, purification.
+5. HazardEvents : dangers, chutes et demandes de dégâts.
+6. PlayerEvents : traitement centralisé des dégâts/soins, réapparition, contrôles et états.
+7. CollectibleEvents : fragments, pages, talismans et VFX.
+8. Groupe local Bridge — Capture Inactive Geometry.
+9. PowerEvents : restauration, déblocage du vent, dash.
+10. Groupe local Bridge — Align Restored Geometry.
+11. ProgressionEvents : checkpoints et portails.
+12. CameraEvents : suivi et parallaxe.
+13. Groupe local UI — Session Status.
 
-### Variables de scène
+Les actions de déplacement et les interactions sont conditionnées par GameState et State. Facing = -1 (gauche) ou 1 (droite).
+Les dégâts et soins sont centralisés par DamageRequest/HealRequest. Une chute utilise FallRequested et reste prioritaire sur les protections.
+InteractionConsumed empêche qu’une pression sur E restaure un objet et déclenche simultanément un portail.
 
-| Variable | Type | Valeur initiale (Djurdjura) |
-|---|---|---|
-| GameState | String | Playing |
-| TimeLimit | Number | 300 |
-| FragmentsRequired | Number | 3 |
-| FragmentsCollected | Number | 0 |
-| NextScene | String | Tassili |
-| CheckpointX | Number | 252 |
-| CheckpointY | Number | 602 |
-| FallLimitY | Number | 1000 |
-| DamageRequest | Number | 0 |
-| HealRequest | Number | 0 |
-| FallRequested | Boolean | False |
-| RespawnRequested | Boolean | False |
-| InteractionConsumed | Boolean | False |
+### Paramètres de locomotion finaux
 
-### Variables de l'objet Itri
+| Paramètre | Valeur |
+|---|---:|
+| MaxSpeed | 300 px/s |
+| Gravity | 1500 px/s² |
+| JumpSpeed | 835 px/s |
+| JumpSustainTime | 0,13 s |
+| DashSpeed | 950 px/s |
+| DashDuration | 0,32 s |
+| DashCooldown | 1,20 s (depuis le début du dash) |
 
-| Variable | Type | Valeur initiale |
-|---|---|---|
-| State | String | Idle |
-| Facing | Number | 1 |
-| Invulnerable | Boolean | False |
-| AttackId | Number | 0 |
+Le dash horizontal est disponible uniquement après déblocage du vent, depuis Idle, Run, Jump ou Fall. La protection de contact vaut tant que DashActive est vrai, State vaut Dash et le chronomètre dash_duration n'a pas atteint DashDuration. Elle ne modifie pas Invulnerable (immunité de 1,2 s après dégâts) ; les chutes restent traitées. Le comportement PlatformerObject est conservé, avec gravité et collisions. À la sortie, la vitesse normale est restaurée et le VFX est supprimé ; à la défaite, le flag et le VFX sont également nettoyés sans réactiver le personnage.
 
-### Groupes d'objets
+### Restauration et progression
 
-- Platforms : Ground, GroundSprite, JumpThroughPlatform.
-- SolidPlatforms : Ground, GroundSprite.
-- Les groupes de terrain sont propres à chaque chapitre.
+- E restaure un objet compatible, non restauré, à portée (350 px), depuis Idle/Run. +50 points ; aucun coût en fragments ni en charges.
+- La pierre globale a UnlocksWind = False par défaut ; l’instance spéciale de Djurdjura est explicitement True.
+- Le pont conserve ses dimensions de surface et ses extrémités après restauration grâce aux groupes locaux de capture/alignement. Il ne débloque pas le vent. Aucun système de charges n’est introduit.
+- Le portail s’ouvre après trois fragments ; E en collision avec le portail permet de passer au chapitre suivant. Les pages du grimoire ne sont pas requises.
+- TimeLimit : 300 s / 420 s / 540 s (Djurdjura / Tassili / Citadelle).
 
-### External Events
+### Effet de collecte
 
-- GameSessionEvents : initialisation du chapitre et contrôle
-  commun des interactions.
-- PlayerEvents : états, animations et orientation d'Itri.
-- CameraEvents : suivi du joueur et parallaxe.
+CollectionEffect est un Sprite d’une seule image (1536 × 1024). À chaque création dans VFX, son affichage initial reste 216 × 144, centré sur le collectible. Le comportement natif Tween réalise simultanément un agrandissement centré de 25 % (270 × 180) et une diminution progressive de l’opacité jusqu’à zéro. Durée : 0,16 s ; le chronomètre collection_fx supprime l’effet à cette échéance. Les cinq chemins de collecte (fragment, trois pages par chapitre, talisman) partagent cette logique.
+Les règles de score, de mémoire et de soins sont inchangées.
 
-Ordre actuel des liens dans Djurdjura :
+### Couverture et limites
 
-1. GameSessionEvents
-2. PlayerEvents
-3. CameraEvents
+Le socle est conçu pour être réutilisé pour les trois chapitres. Seul Djurdjura est actuellement le terrain de prototypage complet. Tassili et Citadelle devront recevoir leurs variables, groupes, objets, liens et HUD pendant le MVP.05. L’extension des décors et les limites définitives de la caméra sont également réservées à cette étape. Les musiques, SFX et interfaces finales restent à intégrer.
 
-Les autres feuilles d'événements seront créées progressivement
-lors de l'implémentation des mécaniques correspondantes.
-
-### Gestion des états d'Itri
-
-États de locomotion : Idle, Run, Jump, Fall.
-
-États prioritaires réservés : Attack, Dash, Hurt, Talk, Defeat.
-
-Les événements de locomotion et d'orientation sont exécutés
-uniquement lorsque GameState vaut Playing et qu'Itri se trouve
-dans un état de locomotion.
-
-Convention d'orientation :
-- Facing = -1 : gauche.
-- Facing = 1 : droite.
-
-### Communication entre les systèmes
-
-- DamageRequest : demande de dégâts.
-- HealRequest : demande de soins.
-- FallRequested : détection d'une chute.
-- RespawnRequested : demande de réapparition.
-- InteractionConsumed : verrou commun des interactions avec E.
-
-La gestion de la santé sera centralisée dans PlayerEvents.
-Les autres systèmes transmettront leurs demandes sans modifier
-directement Health.
-
-Le verrou d'interaction est libéré lorsque E n'est plus maintenue.
-
-### Initialisation du chapitre
-
-GameSessionEvents initialise les données de scène et capture
-automatiquement la position initiale d'Itri comme checkpoint.
-
-Les données globales ne sont pas réinitialisées au début
-d'un chapitre.
-
-Le combat, les pouvoirs, les ennemis, les collectibles,
-les chronomètres et les transitions seront implémentés
-dans les prochaines étapes de MVP.04.
+Voir [MVP04.md](MVP04.md) pour la clôture, les décisions et le protocole de recette.

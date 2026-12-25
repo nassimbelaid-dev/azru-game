@@ -121,6 +121,58 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Itri",
+                    "DashActive",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "VarObjetTxt",
+                    "inverted": true
+                  },
+                  "parameters": [
+                    "Itri",
+                    "State",
+                    "=",
+                    "\"Dash\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareObjectTimer"
+                  },
+                  "parameters": [
+                    "Itri",
+                    "\"dash_duration\"",
+                    ">=",
+                    "Itri.Variable(DashDuration)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "FallRequested",
+                    "True",
+                    ""
+                  ]
+                }
+              ]
             }
           ],
           "actions": [

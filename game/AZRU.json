@@ -761,19 +761,19 @@
           "name": "DashSpeed",
           "persistentUuid": "57771232-649f-48b3-beb6-64c84ba167c7",
           "type": "number",
-          "value": 850
+          "value": 950
         },
         {
           "name": "DashDuration",
           "persistentUuid": "a30de149-9e50-44dc-a2c5-9928a1da7598",
           "type": "number",
-          "value": 0.2
+          "value": 0.32
         },
         {
           "name": "DashCooldown",
           "persistentUuid": "abaecb53-b072-46d1-9763-a75ba716423a",
           "type": "number",
-          "value": 0.9
+          "value": 1.2
         },
         {
           "name": "NormalMaxSpeed",
@@ -1629,7 +1629,7 @@
           "directions": [
             {
               "looping": false,
-              "timeBetweenFrames": 0.1,
+              "timeBetweenFrames": 0.16,
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
@@ -4204,7 +4204,12 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "Tween",
+          "type": "Tween::TweenBehavior"
+        }
+      ],
       "animations": [
         {
           "name": "Burst",

@@ -26,16 +26,32 @@ La résolution logique est de 1280 × 720 (16:9), le moteur utilise le mode de s
 - MVP.01 — Initialisation et architecture technique : terminé.
 - MVP.02 — Préparation des ressources graphiques : terminé.
 - MVP.03 — Fondations techniques et personnage : terminé.
-- MVP.04.01 — Préparation technique commune : terminée après
-  validation et intégration.
-- MVP.04 — Mécaniques et systèmes communs : en cours.
+- MVP.04 — Mécaniques et systèmes communs : implémentation et ajustements finaux réalisés sur Djurdjura ; contrôles statiques réussis. Fusion sur main et tag `mvp.04` à effectuer par le binôme.
+- MVP.05 — Construction des chapitres : prochaine étape (parcours, extension des décors et limites de caméra, réutilisation des systèmes).
 
-Version de référence : GDevelop Desktop 5.7.290.
+Version enregistrée dans le projet : GDevelop Desktop 5.7.290 (version initiale : 5.6.289). Utiliser la même version sur les deux postes.
+
+## Commandes de jeu
+
+- Flèches gauche/droite : déplacement ; Espace : saut ; F : attaque.
+- E : restauration et interaction ; Shift : dash après déblocage du vent.
+- Échap : pause/reprise ; G : grimoire ; Entrée : navigation depuis les menus et écrans de résultat.
+
+## Contrôles statiques
+
+En option, à la racine du dépôt, avec Python 3 (sans dépendance externe) :
+
+```powershell
+python -B -m unittest discover -s tests -p "test_mvp04_static.py" -v
+```
+
+Ces contrôles vérifient les fichiers et les contrats JSON, pas la physique ni le rendu à l’exécution.
 
 ## Documentation
 
 - [Architecture technique](docs/ARCHITECTURE.md)
 - [Guide de contribution](docs/CONTRIBUTING.md)
 - [Feuille de route](docs/ROADMAP.md)
+- [MVP.04 — Mécaniques, ajustements et validation](docs/MVP04.md)
 
 Projet universitaire en binôme — module Conception de jeux vidéo, Génie Logiciel. Les ressources intégrées doivent être originales, générées par IA ou accompagnées d'une licence compatible.

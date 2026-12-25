@@ -7,15 +7,23 @@ Les trois versions évoluent dans le même dépôt et sur le même socle GDevelo
 | Étape | Livrable |
 |---|---|
 | MVP.01 — Initialisation | Projet partagé, architecture, scènes et calques, ressources portables, workflow testé, documentation et tag |
-| Socle jouable | Prototype du déplacement, sauts, plateformes, collisions et animations d'Itri |
-| Mécaniques principales | Attaque, restauration des pierres, vent et dash, ennemis terrestres et volants, système de vie et dégâts |
-| Progression | Fragments, souvenirs et pages du grimoire, objectifs et accès au chapitre suivant |
-| Systèmes transversaux | Chronomètres par chapitre, score, meilleur score local persistant, checkpoints, caméra et parallaxe |
-| Trois chapitres | Greyboxing puis habillage ; parcours progressifs Djurdjura, Tassili, Citadelle et boss final |
+| MVP.03 — Socle jouable | Prototype du déplacement, sauts, plateformes, collisions et animations d'Itri |
+| MVP.04 — Mécaniques principales | Attaque, restauration des pierres, vent et dash, ennemis terrestres et volants, système de vie et dégâts |
+| MVP.04 — Progression | Fragments, souvenirs et pages du grimoire, objectifs et accès au chapitre suivant |
+| MVP.04 — Systèmes transversaux | Chronomètres par chapitre, score, meilleur score local persistant, checkpoints, caméra et parallaxe |
+| MVP.05 — Trois chapitres | Greyboxing puis habillage ; parcours progressifs Djurdjura, Tassili, Citadelle et boss final |
 | Navigation et présentation | MainMenu, Prologue, Victory, GameOver, HUD fonctionnel, transitions, musiques et SFX |
 | Validation | Tests de jeu, correction des erreurs, cohérence artistique et vérification pédagogique |
 
-Les systèmes sont d'abord validés dans une portion jouable, puis réutilisés dans les trois chapitres. Les niveaux et paramètres sont ajustés après les tests.
+Les systèmes sont d'abord développés dans une portion jouable, puis réutilisés dans les trois chapitres. Les niveaux et paramètres sont ajustés après les tests.
+
+### Clôture du MVP.04 et passage au MVP.05
+
+- Socle des mécaniques et systèmes communs implémenté dans Djurdjura (04.01 à 04.12).
+- Ajustements finaux : saut rehaussé, pont aligné après restauration, déblocage explicite du vent, dash plus long avec protection de contact, collecte plus réactive.
+- Aucun système de charges ancestrales : règles de restauration actuelles conservées.
+- Documentation et dix contrôles statiques fournis. Fusion et tag `mvp.04` à réaliser par le binôme ; la recette d'exécution peut être complétée lors de l'intégration en cas d'anomalie.
+- MVP.05 : construire les parcours de Djurdjura, Tassili et Citadelle ; étendre les décors par modules/duplication horizontale sans étirement, conserver la parallaxe, fixer les limites de caméra et réutiliser les systèmes communs. Le jeu doit rester complet et démontrable avant les enrichissements V1/V2.
 
 ### Critères pédagogiques à atteindre au MVP
 

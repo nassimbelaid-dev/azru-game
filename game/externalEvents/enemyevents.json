@@ -142,6 +142,16 @@
           "conditions": [
             {
               "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
                 "value": "VarObjetTxt"
               },
               "parameters": [

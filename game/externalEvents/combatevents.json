@@ -492,6 +492,16 @@
           "conditions": [
             {
               "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
                 "value": "CompareObjectTimer"
               },
               "parameters": [

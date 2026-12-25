@@ -28,14 +28,21 @@
     "editorMode": "2d-editor"
   },
   "objectsGroups": [],
-  "variables": [],
+  "variables": [
+    {
+      "name": "GameState",
+      "persistentUuid": "f95b2b20-92d3-4265-aa94-1c48c8695ded",
+      "type": "string",
+      "value": "Victory"
+    }
+  ],
   "instances": [
     {
       "angle": 0,
       "customSize": false,
       "height": 0,
       "layer": "",
-      "name": "ResultTestLabel",
+      "name": "ResultLabel",
       "persistentUuid": "dbfc7f3e-72b5-47f4-8ca7-37a5ae133f71",
       "width": 0,
       "x": 24,
@@ -51,7 +58,7 @@
       "assetStoreId": "",
       "bold": true,
       "italic": false,
-      "name": "ResultTestLabel",
+      "name": "ResultLabel",
       "persistentUuid": "a5bbc4da-9505-49e4-86dd-3515f99367dd",
       "smoothed": false,
       "type": "TextObject::Text",
@@ -96,7 +103,7 @@
     "folderName": "__ROOT",
     "children": [
       {
-        "objectName": "ResultTestLabel"
+        "objectName": "ResultLabel"
       }
     ]
   },
@@ -113,7 +120,7 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "name": "Test — Result Display (temporary)",
+      "name": "UI — Run Result",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
       "events": [
@@ -135,70 +142,46 @@
                 "value": "TextContainerCapability::TextContainerBehavior::SetValue"
               },
               "parameters": [
-                "ResultTestLabel",
+                "ResultLabel",
                 "Text",
                 "=",
-                "\"VICTOIRE | Score : \" + ToString(Score) + \" | Record : \" + ToString(BestScore) + \" | \" + ScoreStorage"
+                "\"VICTOIRE\" + NewLine() + \"Score : \" + ToString(Score) + \" | Record : \" + ToString(BestScore) + NewLine() + \"Entrée : rejouer | Échap : menu\""
               ]
             }
           ]
-        },
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Navigation — End of Run",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
-            {
-              "type": {
-                "value": "SceneJustBegins"
-              },
-              "parameters": [
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "ScoreStorage",
-                "=",
-                "\"AZRU_TEST\""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-              },
-              "parameters": [
-                "ResultTestLabel",
-                "Text",
-                "=",
-                "\"VICTOIRE | Score : \" + ToString(Score) + \" | Record : \" + ToString(BestScore) + \" | \" + ScoreStorage + \" | N : relancer\""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "ScoreStorage",
-                "=",
-                "\"AZRU_TEST\""
-              ]
-            },
             {
               "type": {
                 "value": "KeyFromTextJustPressed"
               },
               "parameters": [
                 "",
-                "\"n\""
+                "\"Return\""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "KeyFromTextJustPressed"
+              },
+              "parameters": [
+                "",
+                "\"Escape\""
               ]
             }
           ],
@@ -210,6 +193,32 @@
               "parameters": [
                 "",
                 "\"Prologue\"",
+                "no"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextJustPressed"
+              },
+              "parameters": [
+                "",
+                "\"Escape\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"MainMenu\"",
                 "no"
               ]
             }

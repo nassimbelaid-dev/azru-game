@@ -180,6 +180,18 @@
       "persistentUuid": "ea656f5a-b844-4679-97eb-5749a30958a7",
       "type": "number",
       "value": 300
+    },
+    {
+      "name": "StateBeforeInput",
+      "persistentUuid": "67e1bdbc-b771-446b-9690-adc0cf2485ae",
+      "type": "string",
+      "value": "Playing"
+    },
+    {
+      "name": "GrimoireSummary",
+      "persistentUuid": "1e3b85b9-4908-43f6-bb65-5cef43861bfb",
+      "type": "string",
+      "value": ""
     }
   ],
   "instances": [
@@ -555,12 +567,27 @@
       "customSize": false,
       "height": 0,
       "layer": "UI",
-      "name": "TimerTestLabel",
+      "name": "SessionHUD",
       "persistentUuid": "7c936727-58c2-40c2-8f60-761507bba4ea",
       "width": 0,
       "x": 24,
       "y": 20,
       "zOrder": 100,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "SessionOverlay",
+      "persistentUuid": "a4ef1b21-0442-4a24-9e0f-21e9ce35dd17",
+      "width": 0,
+      "x": 24,
+      "y": 98,
+      "zOrder": 101,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -963,7 +990,7 @@
       "assetStoreId": "",
       "bold": true,
       "italic": false,
-      "name": "TimerTestLabel",
+      "name": "SessionHUD",
       "persistentUuid": "f40f78b6-b52c-4296-bf1d-f05026f377da",
       "smoothed": false,
       "type": "TextObject::Text",
@@ -971,7 +998,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Temps : 05:00 | Score : 0 | Record : 0 | AZRU | Playing | P/O pause | V test",
+      "string": "Temps : 05:00 | Score : 0 | Record : 0",
       "font": "",
       "textAlignment": "left",
       "characterSize": 24,
@@ -994,11 +1021,55 @@
         "shadowOpacity": 127,
         "smoothed": false,
         "underlined": false,
-        "text": "Temps : 05:00 | Score : 0 | Record : 0 | AZRU | Playing | P/O pause | V test",
+        "text": "Temps : 05:00 | Score : 0 | Record : 0",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
         "characterSize": 24,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": true,
+      "italic": false,
+      "name": "SessionOverlay",
+      "persistentUuid": "560e17e0-3482-4499-98c6-f4f8e0ef78f9",
+      "smoothed": false,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 28,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": true,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": false,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 28,
         "lineHeight": 0,
         "color": "255;255;255"
       }
@@ -1023,105 +1094,14 @@
         "objectName": "RestorationBridge"
       },
       {
-        "objectName": "TimerTestLabel"
+        "objectName": "SessionHUD"
+      },
+      {
+        "objectName": "SessionOverlay"
       }
     ]
   },
   "events": [
-    {
-      "colorB": 228,
-      "colorG": 176,
-      "colorR": 74,
-      "creationTime": 0,
-      "name": "Test — Chapter Timer Controls (temporary)",
-      "source": "",
-      "type": "BuiltinCommonInstructions::Group",
-      "events": [
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "GameState",
-                "=",
-                "\"Playing\""
-              ]
-            },
-            {
-              "type": {
-                "value": "KeyFromTextJustPressed"
-              },
-              "parameters": [
-                "",
-                "\"p\""
-              ]
-            },
-            {
-              "type": {
-                "value": "NumberVariable"
-              },
-              "parameters": [
-                "TimeRemaining",
-                ">",
-                "0"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "GameState",
-                "=",
-                "\"Paused\""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "GameState",
-                "=",
-                "\"Paused\""
-              ]
-            },
-            {
-              "type": {
-                "value": "KeyFromTextJustPressed"
-              },
-              "parameters": [
-                "",
-                "\"o\""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "GameState",
-                "=",
-                "\"Playing\""
-              ]
-            }
-          ]
-        }
-      ],
-      "parameters": []
-    },
     {
       "type": "BuiltinCommonInstructions::Link",
       "include": {
@@ -1135,231 +1115,6 @@
         "includeConfig": 0
       },
       "target": "ScoreEvents"
-    },
-    {
-      "colorB": 228,
-      "colorG": 176,
-      "colorR": 74,
-      "creationTime": 0,
-      "name": "Test — Score and Record (temporary)",
-      "source": "",
-      "type": "BuiltinCommonInstructions::Group",
-      "events": [
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "GameState",
-                "=",
-                "\"Playing\""
-              ]
-            },
-            {
-              "type": {
-                "value": "KeyFromTextJustPressed"
-              },
-              "parameters": [
-                "",
-                "\"v\""
-              ]
-            },
-            {
-              "type": {
-                "inverted": true,
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "ScoreStorage",
-                "=",
-                "\"AZRU_TEST\""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "ScoreStorage",
-                "=",
-                "\"AZRU_TEST\""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetNumberVariable"
-              },
-              "parameters": [
-                "BestScore",
-                "=",
-                "0"
-              ]
-            }
-          ],
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "GroupExists"
-                  },
-                  "parameters": [
-                    "ScoreStorage",
-                    "\"BestScore\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "ReadNumberFromStorage"
-                  },
-                  "parameters": [
-                    "ScoreStorage",
-                    "\"BestScore\"",
-                    "",
-                    "BestScore"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "GameState",
-                "=",
-                "\"Playing\""
-              ]
-            },
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "ScoreStorage",
-                "=",
-                "\"AZRU_TEST\""
-              ]
-            },
-            {
-              "type": {
-                "inverted": true,
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "NextScene",
-                "=",
-                "\"Victory\""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "NextScene",
-                "=",
-                "\"Victory\""
-              ]
-            },
-            {
-              "type": {
-                "value": "Create"
-              },
-              "parameters": [
-                "",
-                "StoneGuardian",
-                "930",
-                "602",
-                "\"\""
-              ]
-            },
-            {
-              "type": {
-                "value": "ResizableCapability::ResizableBehavior::SetSize"
-              },
-              "parameters": [
-                "StoneGuardian",
-                "Resizable",
-                "145",
-                "203"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetXY"
-              },
-              "parameters": [
-                "StoneGuardian",
-                "=",
-                "930",
-                "=",
-                "602"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetNumberObjectVariable"
-              },
-              "parameters": [
-                "StoneGuardian",
-                "PatrolOriginX",
-                "=",
-                "StoneGuardian.X()"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetNumberObjectVariable"
-              },
-              "parameters": [
-                "StoneGuardian",
-                "PatrolRange",
-                "=",
-                "45"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetNumberObjectVariable"
-              },
-              "parameters": [
-                "StoneGuardian",
-                "PatrolSpeed",
-                "=",
-                "60"
-              ]
-            },
-            {
-              "type": {
-                "value": "PlatformBehavior::MaxSpeed"
-              },
-              "parameters": [
-                "StoneGuardian",
-                "PlatformerObject",
-                "=",
-                "StoneGuardian.Variable(PatrolSpeed)"
-              ]
-            }
-          ]
-        }
-      ],
-      "parameters": []
     },
     {
       "type": "BuiltinCommonInstructions::Link",
@@ -1422,72 +1177,10 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "name": "Test — Chapter Timer Display (temporary)",
+      "name": "UI — Session Status",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
       "events": [
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "SceneJustBegins"
-              },
-              "parameters": [
-                ""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "TextObject::ChangeColor"
-              },
-              "parameters": [
-                "TimerTestLabel",
-                "\"255;255;255\""
-              ]
-            },
-            {
-              "type": {
-                "value": "TextObject::Text::SetFontSize"
-              },
-              "parameters": [
-                "TimerTestLabel",
-                "=",
-                "24"
-              ]
-            },
-            {
-              "type": {
-                "value": "TextObject::Text::SetOutlineEnabled"
-              },
-              "parameters": [
-                "TimerTestLabel",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "TextObject::Text::SetOutlineColor"
-              },
-              "parameters": [
-                "TimerTestLabel",
-                "\"0;0;0\""
-              ]
-            },
-            {
-              "type": {
-                "value": "TextObject::Text::SetOutlineThickness"
-              },
-              "parameters": [
-                "TimerTestLabel",
-                "=",
-                "2"
-              ]
-            }
-          ]
-        },
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [],
@@ -1497,10 +1190,386 @@
                 "value": "TextContainerCapability::TextContainerBehavior::SetValue"
               },
               "parameters": [
-                "TimerTestLabel",
+                "SessionHUD",
                 "Text",
                 "=",
-                "\"Temps : \" + SubStr(ToString(100 + floor(ceil(TimeRemaining) / 60)), 1, 2) + \":\" + SubStr(ToString(100 + ceil(TimeRemaining) - 60 * floor(ceil(TimeRemaining) / 60)), 1, 2) + \" | Score : \" + ToString(Score) + \" | Record : \" + ToString(BestScore) + \" | \" + ScoreStorage + \" | \" + GameState + \" | P/O pause | V test\""
+                "\"Temps : \" + SubStr(ToString(100 + floor(ceil(TimeRemaining) / 60)), 1, 2) + \":\" + SubStr(ToString(100 + ceil(TimeRemaining) - 60 * floor(ceil(TimeRemaining) / 60)), 1, 2) + \" | Vie : \" + ToString(Health) + \"/\" + ToString(MaxHealth) + \" | Fragments : \" + ToString(FragmentsCollected) + \"/\" + ToString(FragmentsRequired) + \" | Score : \" + ToString(Score) + \" | Record : \" + ToString(BestScore) + NewLine() + \"Échap : pause  |  G : grimoire\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Paused\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"PAUSE\" + NewLine() + \"Échap : reprendre\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Dialogue\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"DIALOGUE\" + NewLine() + \"Échap : reprendre\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Grimoire\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "GrimoireSummary",
+                "=",
+                "\"GRIMOIRE\" + NewLine()"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryDjurdjura",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Djurdjura : souvenir retrouvé\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryDjurdjura",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Djurdjura : souvenir à découvrir\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryTassili",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Tassili : souvenir retrouvé\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryTassili",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Tassili : souvenir à découvrir\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryCitadelle",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Citadelle : souvenir retrouvé\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryCitadelle",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Citadelle : souvenir à découvrir\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "SessionOverlay",
+                    "Text",
+                    "=",
+                    "GrimoireSummary + \"G / Échap : fermer\""
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Defeat\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"DÉFAITE\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Transition\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"CHAPITRE TERMINÉ\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Victory\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"VICTOIRE\""
               ]
             }
           ]

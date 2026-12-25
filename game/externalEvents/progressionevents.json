@@ -488,6 +488,16 @@
                     "=",
                     "\"Victory\""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GameState",
+                    "=",
+                    "\"Victory\""
+                  ]
                 }
               ]
             },

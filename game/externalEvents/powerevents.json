@@ -389,6 +389,16 @@
           "conditions": [
             {
               "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
                 "value": "CompareObjectTimer"
               },
               "parameters": [
@@ -720,6 +730,16 @@
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
             {
               "type": {
                 "value": "BooleanObjectVariable"

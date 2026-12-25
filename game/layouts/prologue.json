@@ -29,10 +29,76 @@
   },
   "objectsGroups": [],
   "variables": [],
-  "instances": [],
-  "objects": [],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "",
+      "name": "NavigationLabel",
+      "persistentUuid": "6f5474b8-cc04-446d-94c3-40f8cd2d43a7",
+      "width": 0,
+      "x": 24,
+      "y": 48,
+      "zOrder": 100,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
+  "objects": [
+    {
+      "assetStoreId": "",
+      "bold": true,
+      "italic": false,
+      "name": "NavigationLabel",
+      "persistentUuid": "a4390c9f-7365-4631-be43-5dd2eb106c64",
+      "smoothed": false,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "PROLOGUE\nEntrée : commencer le chapitre Djurdjura",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 28,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": true,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": false,
+        "underlined": false,
+        "text": "PROLOGUE\nEntrée : commencer le chapitre Djurdjura",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 28,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    }
+  ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "NavigationLabel"
+      }
+    ]
   },
   "events": [
     {
@@ -47,7 +113,7 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "name": "Test — Restart Routing (temporary)",
+      "name": "Navigation — Start",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
       "events": [
@@ -56,20 +122,11 @@
           "conditions": [
             {
               "type": {
-                "value": "SceneJustBegins"
+                "value": "KeyFromTextJustPressed"
               },
               "parameters": [
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "ScoreStorage",
-                "=",
-                "\"AZRU_TEST\""
+                "",
+                "\"Return\""
               ]
             }
           ],

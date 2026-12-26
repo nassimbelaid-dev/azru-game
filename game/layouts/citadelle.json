@@ -33,6 +33,9 @@
       "objects": [
         {
           "name": "CitadelleGroundSprite"
+        },
+        {
+          "name": "CitadellePlatform"
         }
       ]
     },
@@ -196,6 +199,18 @@
     {
       "name": "PortalAccessGranted",
       "persistentUuid": "59c1fd0a-04dc-48fd-9f39-9e9865a0258a",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "BossPurified",
+      "persistentUuid": "21f325de-e905-4176-93a0-9f758bcb6717",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "TafsutFinalShown",
+      "persistentUuid": "ccbb5844-83b2-46a7-8427-71f2e6252b9f",
       "type": "boolean",
       "value": false
     }
@@ -783,6 +798,1889 @@
         "lineHeight": 0,
         "color": "255;255;255"
       }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CitadellePlatform",
+      "persistentUuid": "d5d8dbb9-f0e8-45db-a131-d90bfd3317e1",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior",
+          "canBeGrabbed": true,
+          "platformType": "Jumpthru",
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/puzzles/restored_slab.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 181,
+                        "y": 226
+                      },
+                      {
+                        "x": 1991,
+                        "y": 226
+                      },
+                      {
+                        "x": 1991,
+                        "y": 501
+                      },
+                      {
+                        "x": 181,
+                        "y": 501
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CitadelleDistantCitadel",
+      "persistentUuid": "5b18ed2f-3a36-4fdb-82c6-1df2088f1b3d",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/citadelle/backgrounds/distant_citadel.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 1086.0,
+                    "y": 362.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 724
+                      },
+                      {
+                        "x": 0,
+                        "y": 724
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CitadelleTempleGallery",
+      "persistentUuid": "6b477909-6c63-4940-8259-827ab84cc2d6",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/citadelle/backgrounds/temple_gallery.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 1086.0,
+                    "y": 362.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 4,
+                        "y": 7
+                      },
+                      {
+                        "x": 2168,
+                        "y": 7
+                      },
+                      {
+                        "x": 2168,
+                        "y": 582
+                      },
+                      {
+                        "x": 4,
+                        "y": 582
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CitadelleAncientColumn",
+      "persistentUuid": "b11f108c-fb8d-4a66-8faa-0bc743c54b73",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/citadelle/decorations/ancient_column.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 443.5,
+                    "y": 887.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 227,
+                        "y": 13
+                      },
+                      {
+                        "x": 659,
+                        "y": 13
+                      },
+                      {
+                        "x": 659,
+                        "y": 1762
+                      },
+                      {
+                        "x": 227,
+                        "y": 1762
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "CitadelleBrokenColumn",
+      "persistentUuid": "2f6922c1-80c7-41af-b541-44e4025f7b5e",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/citadelle/decorations/broken_column.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 887.0,
+                    "y": 443.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 165,
+                        "y": 227
+                      },
+                      {
+                        "x": 1550,
+                        "y": 227
+                      },
+                      {
+                        "x": 1550,
+                        "y": 744
+                      },
+                      {
+                        "x": 165,
+                        "y": 744
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "FallenGuardian",
+      "persistentUuid": "399b7e6d-787d-4f88-9225-47f584997e18",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "LastHitAttackId",
+          "persistentUuid": "5996b1f1-d316-47fc-9210-a4c56def99b5",
+          "type": "number",
+          "value": -1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_01.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 277.5,
+                      "y": 659
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 277.5,
+                    "y": 659
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 277.5,
+                    "y": 484
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167.5,
+                        "y": 309
+                      },
+                      {
+                        "x": 387.5,
+                        "y": 309
+                      },
+                      {
+                        "x": 387.5,
+                        "y": 659
+                      },
+                      {
+                        "x": 167.5,
+                        "y": 659
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_02.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 277.5,
+                      "y": 659
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 277.5,
+                    "y": 659
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 277.5,
+                    "y": 484
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167.5,
+                        "y": 309
+                      },
+                      {
+                        "x": 387.5,
+                        "y": 309
+                      },
+                      {
+                        "x": 387.5,
+                        "y": 659
+                      },
+                      {
+                        "x": 167.5,
+                        "y": 659
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_03.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 277.5,
+                      "y": 659
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 277.5,
+                    "y": 659
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 277.5,
+                    "y": 484
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167.5,
+                        "y": 309
+                      },
+                      {
+                        "x": 387.5,
+                        "y": 309
+                      },
+                      {
+                        "x": 387.5,
+                        "y": 659
+                      },
+                      {
+                        "x": 167.5,
+                        "y": 659
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_04.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 277.5,
+                      "y": 659
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 277.5,
+                    "y": 659
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 277.5,
+                    "y": 484
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167.5,
+                        "y": 309
+                      },
+                      {
+                        "x": 387.5,
+                        "y": 309
+                      },
+                      {
+                        "x": 387.5,
+                        "y": 659
+                      },
+                      {
+                        "x": 167.5,
+                        "y": 659
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Attack",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_01.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 239.0,
+                      "y": 675
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 239.0,
+                    "y": 675
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 239.0,
+                    "y": 500
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 129.0,
+                        "y": 325
+                      },
+                      {
+                        "x": 349.0,
+                        "y": 325
+                      },
+                      {
+                        "x": 349.0,
+                        "y": 675
+                      },
+                      {
+                        "x": 129.0,
+                        "y": 675
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_02.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 239.0,
+                      "y": 675
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 239.0,
+                    "y": 675
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 239.0,
+                    "y": 500
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 129.0,
+                        "y": 325
+                      },
+                      {
+                        "x": 349.0,
+                        "y": 325
+                      },
+                      {
+                        "x": 349.0,
+                        "y": 675
+                      },
+                      {
+                        "x": 129.0,
+                        "y": 675
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_03.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 239.0,
+                      "y": 674
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 239.0,
+                    "y": 674
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 239.0,
+                    "y": 499
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 129.0,
+                        "y": 324
+                      },
+                      {
+                        "x": 349.0,
+                        "y": 324
+                      },
+                      {
+                        "x": 349.0,
+                        "y": 674
+                      },
+                      {
+                        "x": 129.0,
+                        "y": 674
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_04.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 239.0,
+                      "y": 675
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 239.0,
+                    "y": 675
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 239.0,
+                    "y": 500
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 129.0,
+                        "y": 325
+                      },
+                      {
+                        "x": 349.0,
+                        "y": 325
+                      },
+                      {
+                        "x": 349.0,
+                        "y": 675
+                      },
+                      {
+                        "x": 129.0,
+                        "y": 675
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CombatPose1",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/combat_poses/fallen_guardian_combat_poses_01.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 317.0,
+                      "y": 698
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 317.0,
+                    "y": 698
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 317.0,
+                    "y": 523
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 207.0,
+                        "y": 348
+                      },
+                      {
+                        "x": 427.0,
+                        "y": 348
+                      },
+                      {
+                        "x": 427.0,
+                        "y": 698
+                      },
+                      {
+                        "x": 207.0,
+                        "y": 698
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CombatPose2",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/combat_poses/fallen_guardian_combat_poses_02.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 317.0,
+                      "y": 698
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 317.0,
+                    "y": 698
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 317.0,
+                    "y": 523
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 207.0,
+                        "y": 348
+                      },
+                      {
+                        "x": 427.0,
+                        "y": 348
+                      },
+                      {
+                        "x": 427.0,
+                        "y": 698
+                      },
+                      {
+                        "x": 207.0,
+                        "y": 698
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CombatPose3",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/combat_poses/fallen_guardian_combat_poses_03.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 317.0,
+                      "y": 698
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 317.0,
+                    "y": 698
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 317.0,
+                    "y": 523
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 207.0,
+                        "y": 348
+                      },
+                      {
+                        "x": 427.0,
+                        "y": 348
+                      },
+                      {
+                        "x": 427.0,
+                        "y": 698
+                      },
+                      {
+                        "x": 207.0,
+                        "y": 698
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Recover",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/recover/fallen_guardian_recover_01.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 374.5,
+                      "y": 727
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 374.5,
+                    "y": 727
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 374.5,
+                    "y": 552
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 264.5,
+                        "y": 377
+                      },
+                      {
+                        "x": 484.5,
+                        "y": 377
+                      },
+                      {
+                        "x": 484.5,
+                        "y": 727
+                      },
+                      {
+                        "x": 264.5,
+                        "y": 727
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/recover/fallen_guardian_recover_02.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 374.5,
+                      "y": 727
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 374.5,
+                    "y": 727
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 374.5,
+                    "y": 552
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 264.5,
+                        "y": 377
+                      },
+                      {
+                        "x": 484.5,
+                        "y": 377
+                      },
+                      {
+                        "x": 484.5,
+                        "y": 727
+                      },
+                      {
+                        "x": 264.5,
+                        "y": 727
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Purify",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_01.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 268.0,
+                      "y": 646
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 268.0,
+                    "y": 646
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 268.0,
+                    "y": 471
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 158.0,
+                        "y": 296
+                      },
+                      {
+                        "x": 378.0,
+                        "y": 296
+                      },
+                      {
+                        "x": 378.0,
+                        "y": 646
+                      },
+                      {
+                        "x": 158.0,
+                        "y": 646
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_02.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 268.0,
+                      "y": 646
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 268.0,
+                    "y": 646
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 268.0,
+                    "y": 471
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 158.0,
+                        "y": 296
+                      },
+                      {
+                        "x": 378.0,
+                        "y": 296
+                      },
+                      {
+                        "x": 378.0,
+                        "y": 646
+                      },
+                      {
+                        "x": 158.0,
+                        "y": 646
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_03.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 268.0,
+                      "y": 646
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 268.0,
+                    "y": 646
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 268.0,
+                    "y": 471
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 158.0,
+                        "y": 296
+                      },
+                      {
+                        "x": 378.0,
+                        "y": 296
+                      },
+                      {
+                        "x": 378.0,
+                        "y": 646
+                      },
+                      {
+                        "x": 158.0,
+                        "y": 646
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_04.png",
+                  "points": [
+                    {
+                      "name": "Feet",
+                      "x": 268.0,
+                      "y": 646
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 268.0,
+                    "y": 646
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 268.0,
+                    "y": 471
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 158.0,
+                        "y": 296
+                      },
+                      {
+                        "x": 378.0,
+                        "y": 296
+                      },
+                      {
+                        "x": 378.0,
+                        "y": 646
+                      },
+                      {
+                        "x": 158.0,
+                        "y": 646
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "AncestralSeal",
+      "persistentUuid": "a318602e-15aa-410f-80c9-c3112a1d3f36",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "Activated",
+          "persistentUuid": "304fe048-a97f-475e-a5a8-7745075b3c22",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Inactive",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/puzzles/ancestral_seal_inactive.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 768.0,
+                    "y": 512.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 197,
+                        "y": 243
+                      },
+                      {
+                        "x": 1340,
+                        "y": 243
+                      },
+                      {
+                        "x": 1340,
+                        "y": 831
+                      },
+                      {
+                        "x": 197,
+                        "y": 831
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "AncestralCore",
+      "persistentUuid": "939e9505-f467-4a36-90d7-cfff443c06bd",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "Activated",
+          "persistentUuid": "c9a06ece-d57e-427f-ab96-b30d84fc380a",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/puzzles/ancestral_core.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 512.0,
+                    "y": 768.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 239,
+                        "y": 43
+                      },
+                      {
+                        "x": 773,
+                        "y": 43
+                      },
+                      {
+                        "x": 773,
+                        "y": 1475
+                      },
+                      {
+                        "x": 239,
+                        "y": 1475
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "AncestralDoor",
+      "persistentUuid": "e987b89a-eed0-4364-8fd2-f9e37873215b",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "Opened",
+          "persistentUuid": "ca72b63e-9cd0-49aa-a6ae-51b3cd8a5814",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Closed",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/interactables/puzzles/ancestral_door_closed.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 592.5,
+                    "y": 663.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 60,
+                        "y": 43
+                      },
+                      {
+                        "x": 1126,
+                        "y": 43
+                      },
+                      {
+                        "x": 1126,
+                        "y": 1281
+                      },
+                      {
+                        "x": 60,
+                        "y": 1281
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "BossCorruptionEffect",
+      "persistentUuid": "3ddbbdc2-5c2f-47b1-9915-3dd485b7cd7f",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/vfx/corruption.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 768.0,
+                    "y": 512.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 505,
+                        "y": 153
+                      },
+                      {
+                        "x": 1044,
+                        "y": 153
+                      },
+                      {
+                        "x": 1044,
+                        "y": 850
+                      },
+                      {
+                        "x": 505,
+                        "y": 850
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TafsutFinalGuide",
+      "persistentUuid": "ee10c546-2435-4c7b-b98f-f0bfd56ccc46",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.18,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TafsutFinalPanel",
+      "persistentUuid": "98fadd60-609c-4c55-af30-be56cbfdbf82",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.18,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/dialogue/dialogue_panel.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 1086.0,
+                    "y": 362.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 724
+                      },
+                      {
+                        "x": 0,
+                        "y": 724
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TafsutFinalPortrait",
+      "persistentUuid": "08df079f-91b4-4b1c-b1b1-8a417ec91420",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.18,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_01.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_02.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_03.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/characters/tafsut/idle/tafsut_idle_04.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "centerPoint": {
+                    "automatic": false,
+                    "name": "centre",
+                    "x": 174.5,
+                    "y": 154.0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 0
+                      },
+                      {
+                        "x": 349,
+                        "y": 308
+                      },
+                      {
+                        "x": 0,
+                        "y": 308
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": true,
+      "italic": false,
+      "name": "TafsutFinalSpeaker",
+      "persistentUuid": "1d36a7d4-fc89-4ece-b8a3-2ee76b4319bb",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Tafsut",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 16,
+      "color": {
+        "r": 218,
+        "g": 196,
+        "b": 145
+      },
+      "content": {
+        "bold": true,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Tafsut",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 16,
+        "lineHeight": 0,
+        "color": "218;196;145"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TafsutFinalText",
+      "persistentUuid": "3c801785-2d54-4591-a2c6-d8203c5410a2",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 245,
+        "g": 245,
+        "b": 238
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "245;245;238"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -793,6 +2691,51 @@
       },
       {
         "objectName": "SessionOverlay"
+      },
+      {
+        "objectName": "CitadellePlatform"
+      },
+      {
+        "objectName": "CitadelleDistantCitadel"
+      },
+      {
+        "objectName": "CitadelleTempleGallery"
+      },
+      {
+        "objectName": "CitadelleAncientColumn"
+      },
+      {
+        "objectName": "CitadelleBrokenColumn"
+      },
+      {
+        "objectName": "FallenGuardian"
+      },
+      {
+        "objectName": "AncestralSeal"
+      },
+      {
+        "objectName": "AncestralCore"
+      },
+      {
+        "objectName": "AncestralDoor"
+      },
+      {
+        "objectName": "BossCorruptionEffect"
+      },
+      {
+        "objectName": "TafsutFinalGuide"
+      },
+      {
+        "objectName": "TafsutFinalPanel"
+      },
+      {
+        "objectName": "TafsutFinalPortrait"
+      },
+      {
+        "objectName": "TafsutFinalSpeaker"
+      },
+      {
+        "objectName": "TafsutFinalText"
       }
     ]
   },
@@ -831,6 +2774,13 @@
         "includeConfig": 0
       },
       "target": "HazardEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "BossEvents"
     },
     {
       "type": "BuiltinCommonInstructions::Link",

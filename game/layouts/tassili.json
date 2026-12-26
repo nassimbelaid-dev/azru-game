@@ -33,6 +33,9 @@
       "objects": [
         {
           "name": "TassiliGroundSprite"
+        },
+        {
+          "name": "TassiliPlatform"
         }
       ]
     },
@@ -781,6 +784,441 @@
         "lineHeight": 0,
         "color": "255;255;255"
       }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TassiliPlatform",
+      "persistentUuid": "161f0a79-8506-4575-a2b1-c54083ef70fb",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior",
+          "canBeGrabbed": true,
+          "platformType": "Jumpthru",
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/tassili/terrain/sandstone_rock.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 520,
+                        "y": 244
+                      },
+                      {
+                        "x": 734,
+                        "y": 244
+                      },
+                      {
+                        "x": 734,
+                        "y": 400
+                      },
+                      {
+                        "x": 520,
+                        "y": 400
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TassiliSky",
+      "persistentUuid": "6698d395-50ad-49e7-b9fa-092af9a45d69",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/tassili/backgrounds/sky.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 1086.0,
+                    "y": 362.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 0
+                      },
+                      {
+                        "x": 2172,
+                        "y": 724
+                      },
+                      {
+                        "x": 0,
+                        "y": 724
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TassiliDistantRocks",
+      "persistentUuid": "cf8745c4-ff17-4efc-89ea-1a94aca14596",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/tassili/backgrounds/distant_rocks.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 1086.0,
+                    "y": 362.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 161
+                      },
+                      {
+                        "x": 2172,
+                        "y": 161
+                      },
+                      {
+                        "x": 2172,
+                        "y": 624
+                      },
+                      {
+                        "x": 0,
+                        "y": 624
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TassiliCliffs",
+      "persistentUuid": "ce0b1e4e-93da-4554-920d-c330c8159875",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/tassili/backgrounds/cliffs.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 1086.0,
+                    "y": 362.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 11
+                      },
+                      {
+                        "x": 2172,
+                        "y": 11
+                      },
+                      {
+                        "x": 2172,
+                        "y": 724
+                      },
+                      {
+                        "x": 0,
+                        "y": 724
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TassiliRockShelter",
+      "persistentUuid": "2a251a12-9e02-4404-add3-ad701f335bc2",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/tassili/backgrounds/rock_shelter.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 887.0,
+                    "y": 443.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 19,
+                        "y": 22
+                      },
+                      {
+                        "x": 1761,
+                        "y": 22
+                      },
+                      {
+                        "x": 1761,
+                        "y": 817
+                      },
+                      {
+                        "x": 19,
+                        "y": 817
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "39ffdb20-c0d8-49db-8c8b-1dbe0c17722c",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/tassili/decorations/desert_shrub.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 768.0,
+                    "y": 512.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 189,
+                        "y": 165
+                      },
+                      {
+                        "x": 1345,
+                        "y": 165
+                      },
+                      {
+                        "x": 1345,
+                        "y": 839
+                      },
+                      {
+                        "x": 189,
+                        "y": 839
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TassiliSanctuary",
+      "persistentUuid": "3a0d5270-1f90-423d-87da-094faf2e3d0c",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/tassili/decorations/sanctuary.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 768.0,
+                    "y": 512.0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 122,
+                        "y": 100
+                      },
+                      {
+                        "x": 1414,
+                        "y": 100
+                      },
+                      {
+                        "x": 1414,
+                        "y": 903
+                      },
+                      {
+                        "x": 122,
+                        "y": 903
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -791,6 +1229,27 @@
       },
       {
         "objectName": "SessionOverlay"
+      },
+      {
+        "objectName": "TassiliPlatform"
+      },
+      {
+        "objectName": "TassiliSky"
+      },
+      {
+        "objectName": "TassiliDistantRocks"
+      },
+      {
+        "objectName": "TassiliCliffs"
+      },
+      {
+        "objectName": "TassiliRockShelter"
+      },
+      {
+        "objectName": "TassiliDesertShrub"
+      },
+      {
+        "objectName": "TassiliSanctuary"
       }
     ]
   },

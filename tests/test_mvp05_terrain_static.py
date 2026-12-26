@@ -161,9 +161,12 @@ class TestMVP0504Terrain(unittest.TestCase):
 
     def test_08_bridge_interaction_is_deck_based_and_prioritized(self):
         power = read("externalEvents/powerevents.json")
-        names = [g.get("name") for g in power["events"]]
-        self.assertLess(names.index("Power — Bridge Restoration"), names.index("Power — Restoration"))
-        group = next(g for g in power["events"] if g.get("name") == "Power — Bridge Restoration")
+        self.assertNotIn("Power — Bridge Restoration", [g.get("name") for g in power["events"]])
+        self.assertIn("Power — Restoration", [g.get("name") for g in power["events"]])
+        names = [e.get("name", e.get("target")) for e in self.scene["events"]]
+        self.assertLess(names.index("Bridge — Capture Inactive Geometry"), names.index("Power — Bridge Restoration"))
+        self.assertLess(names.index("Power — Bridge Restoration"), names.index("PowerEvents"))
+        group = next(g for g in self.scene["events"] if g.get("name") == "Power — Bridge Restoration")
         self.assertEqual(len(group["events"]), 1)
         event = group["events"][0]
         self.assertEqual(event["type"], "BuiltinCommonInstructions::ForEach")
@@ -201,8 +204,7 @@ class TestMVP0504Terrain(unittest.TestCase):
         self.assertLess(names.index("PowerEvents"), names.index("Bridge — Align Restored Geometry"))
 
     def test_10_bridge_activation_keeps_score_animation_and_visible_effect(self):
-        power = read("externalEvents/powerevents.json")
-        group = next(g for g in power["events"] if g.get("name") == "Power — Bridge Restoration")
+        group = next(g for g in self.scene["events"] if g.get("name") == "Power — Bridge Restoration")
         event = group["events"][0]
         actions = [(a["type"]["value"], a["parameters"]) for a in event["actions"]]
         for expected in (

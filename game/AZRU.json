@@ -859,6 +859,374 @@
         "name": "assets/ui/icons/grimoire.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/environments/tassili/terrain/sandstone_ground.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/tassili/terrain/sandstone_ground.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/citadelle/terrain/stone_ground.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/citadelle/terrain/stone_ground.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/attack/fallen_guardian_attack_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/combat_poses/fallen_guardian_combat_poses_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/combat_poses/fallen_guardian_combat_poses_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/combat_poses/fallen_guardian_combat_poses_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/combat_poses/fallen_guardian_combat_poses_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/combat_poses/fallen_guardian_combat_poses_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/combat_poses/fallen_guardian_combat_poses_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/idle/fallen_guardian_idle_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/purify/fallen_guardian_purify_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/recover/fallen_guardian_recover_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/recover/fallen_guardian_recover_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enemies/fallen_guardian/recover/fallen_guardian_recover_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/enemies/fallen_guardian/recover/fallen_guardian_recover_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/citadelle/backgrounds/distant_citadel.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/citadelle/backgrounds/distant_citadel.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/citadelle/backgrounds/temple_gallery.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/citadelle/backgrounds/temple_gallery.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/tassili/backgrounds/cliffs.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/tassili/backgrounds/cliffs.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/tassili/backgrounds/distant_rocks.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/tassili/backgrounds/distant_rocks.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/tassili/backgrounds/rock_shelter.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/tassili/backgrounds/rock_shelter.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/tassili/backgrounds/sky.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/tassili/backgrounds/sky.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/tassili/decorations/desert_shrub.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/tassili/decorations/desert_shrub.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/tassili/decorations/sanctuary.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/tassili/decorations/sanctuary.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/tassili/terrain/sandstone_rock.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/tassili/terrain/sandstone_rock.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/puzzles/ancestral_core.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/puzzles/ancestral_core.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/puzzles/ancestral_door_closed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/puzzles/ancestral_door_closed.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/puzzles/ancestral_seal_inactive.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/puzzles/ancestral_seal_inactive.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/interactables/puzzles/restored_slab.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/interactables/puzzles/restored_slab.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/narrative/grimoire/grimoire_blank_pages.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/narrative/grimoire/grimoire_blank_pages.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/narrative/grimoire/grimoire_cover.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/narrative/grimoire/grimoire_cover.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/narrative/memories/memory_citadelle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/narrative/memories/memory_citadelle.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/narrative/memories/memory_djurdjura.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/narrative/memories/memory_djurdjura.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/narrative/memories/memory_tassili.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/narrative/memories/memory_tassili.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/narrative/prologue/prologue_before_fragmentation.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/narrative/prologue/prologue_before_fragmentation.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/narrative/prologue/prologue_fragmentation.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/narrative/prologue/prologue_fragmentation.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/buttons/button_hover.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/buttons/button_hover.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/buttons/button_normal.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/buttons/button_normal.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/buttons/button_pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/buttons/button_pressed.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/hud/wind_gauge_frame.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/hud/wind_gauge_frame.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/icons/lock.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/icons/lock.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/panels/menu_panel.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/panels/menu_panel.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/corruption.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/vfx/corruption.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -5618,6 +5986,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/scoreevents"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/bossevents"
     }
   ],
   "externalEventsFolderStructure": {
@@ -5652,6 +6024,9 @@
       },
       {
         "itemName": "ScoreEvents"
+      },
+      {
+        "itemName": "BossEvents"
       }
     ]
   },

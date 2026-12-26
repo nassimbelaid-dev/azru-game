@@ -297,6 +297,64 @@
                 ">=",
                 "FragmentsRequired"
               ]
+            },
+            {
+              "type": {
+                "value": "BooleanVariable"
+              },
+              "parameters": [
+                "PortalAccessGranted",
+                "False",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "Portal",
+                "Animation",
+                "=",
+                "\"Closed\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "FragmentsCollected",
+                ">=",
+                "FragmentsRequired"
+              ]
+            },
+            {
+              "type": {
+                "value": "BooleanVariable"
+              },
+              "parameters": [
+                "PortalAccessGranted",
+                "True",
+                ""
+              ]
             }
           ],
           "actions": [
@@ -356,6 +414,16 @@
                 "FragmentsCollected",
                 ">=",
                 "FragmentsRequired"
+              ]
+            },
+            {
+              "type": {
+                "value": "BooleanVariable"
+              },
+              "parameters": [
+                "PortalAccessGranted",
+                "True",
+                ""
               ]
             },
             {

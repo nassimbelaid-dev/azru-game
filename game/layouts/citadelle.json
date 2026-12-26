@@ -40,6 +40,12 @@
       "persistentUuid": "8c5727ca-d6d3-40df-9928-fe3d268571d0",
       "type": "number",
       "value": 540
+    },
+    {
+      "name": "PortalAccessGranted",
+      "persistentUuid": "59c1fd0a-04dc-48fd-9f39-9e9865a0258a",
+      "type": "boolean",
+      "value": false
     }
   ],
   "instances": [

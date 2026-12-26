@@ -28,7 +28,8 @@ class TestMVP0510Final(unittest.TestCase):
         expected = [
             "Environment — Initialize Decorations", "GameSessionEvents", "ScoreEvents",
             "CombatEvents", "EnemyEvents", "HazardEvents", "PlayerEvents",
-            "CollectibleEvents", "Bridge — Capture Inactive Geometry", "PowerEvents",
+            "CollectibleEvents", "Bridge — Capture Inactive Geometry",
+            "Power — Bridge Restoration", "PowerEvents",
             "Bridge — Align Restored Geometry", "ProgressionEvents",
             "Terrain — Horizontal Bounds", "CameraEvents", "UI — Session Status",
             "Tutorial — Contextual messages", "Tutorial — Display",
@@ -61,7 +62,13 @@ class TestMVP0510Final(unittest.TestCase):
                     and a["parameters"][:2] == ["Score", "+"]]
         objs = {o["name"]: o for o in self.project["objects"]}
         self.assertEqual(next(v["value"] for v in objs["MemoryFragment"]["variables"] if v["name"] == "ScoreValue"), 100)
-        self.assertEqual(score_actions("powerevents.json"), [["Score", "+", "50"]] * 2)
+        self.assertEqual(score_actions("powerevents.json"), [["Score", "+", "50"]])
+        bridge = group(self.scene, "Power — Bridge Restoration")
+        bridge_score = [a["parameters"] for e in walk([bridge])
+                        for a in e.get("actions", [])
+                        if a["type"]["value"] == "SetNumberVariable"
+                        and a["parameters"][:2] == ["Score", "+"]]
+        self.assertEqual(bridge_score, [["Score", "+", "50"]])
         self.assertEqual(score_actions("enemyevents.json"), [["Score", "+", "100"]])
         self.assertEqual(score_actions("collectibleevents.json").count(["Score", "+", "150"]), 3)
         transition = group(self.progression, "Progression — Chapter Transition")

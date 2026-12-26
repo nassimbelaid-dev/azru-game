@@ -1,0 +1,236 @@
+{
+  "tassili": {
+    "level_right": 2200,
+    "instances": [
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 110,
+        "layer": "",
+        "name": "MemoryFragment",
+        "persistentUuid": "cc8e1fb9-41e7-4544-82e0-71812d812be5",
+        "width": 110,
+        "x": 450,
+        "y": 500,
+        "zOrder": 14,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 112,
+        "layer": "",
+        "name": "GrimoirePage",
+        "persistentUuid": "c913a0f9-b1cc-4c6e-a012-7b0483c9de66",
+        "width": 112,
+        "x": 650,
+        "y": 500,
+        "zOrder": 17,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": [
+          {
+            "name": "MemoryChapter",
+            "persistentUuid": "1fb09029-8dcb-4150-ba22-893a771eaf1d",
+            "type": "string",
+            "value": "Tassili"
+          }
+        ]
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 110,
+        "layer": "",
+        "name": "MemoryFragment",
+        "persistentUuid": "37f4cc66-a1b4-4947-950f-e279d42fd14e",
+        "width": 110,
+        "x": 850,
+        "y": 500,
+        "zOrder": 14,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 172,
+        "layer": "",
+        "name": "Checkpoint",
+        "persistentUuid": "5b1ae1e2-b7fa-4ab3-b516-c0b5d2cfe9cb",
+        "width": 172,
+        "x": 1050,
+        "y": 575,
+        "zOrder": 19,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 110,
+        "layer": "",
+        "name": "MemoryFragment",
+        "persistentUuid": "901559e3-8fc4-48e9-af82-c1e20d875af6",
+        "width": 110,
+        "x": 1250,
+        "y": 500,
+        "zOrder": 14,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 100,
+        "layer": "",
+        "name": "HealthTalisman",
+        "persistentUuid": "fd02a0f2-60df-4c30-88fd-5b4db8bc8c47",
+        "width": 100,
+        "x": 1420,
+        "y": 510,
+        "zOrder": 18,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 430,
+        "layer": "",
+        "name": "Portal",
+        "persistentUuid": "7af8b6ef-528c-40a3-a46e-95abee819ee2",
+        "width": 430,
+        "x": 1670,
+        "y": 575,
+        "zOrder": 0,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      }
+    ]
+  },
+  "citadelle": {
+    "level_right": 2200,
+    "instances": [
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 110,
+        "layer": "",
+        "name": "MemoryFragment",
+        "persistentUuid": "7ee2b7b1-2897-468f-a2cb-f6679da041f0",
+        "width": 110,
+        "x": 450,
+        "y": 500,
+        "zOrder": 14,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 112,
+        "layer": "",
+        "name": "GrimoirePage",
+        "persistentUuid": "570f2eb1-8c4a-40e0-85c3-7cb342fc89fb",
+        "width": 112,
+        "x": 650,
+        "y": 500,
+        "zOrder": 17,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": [
+          {
+            "name": "MemoryChapter",
+            "persistentUuid": "1fb09029-8dcb-4150-ba22-893a771eaf1d",
+            "type": "string",
+            "value": "Citadelle"
+          }
+        ]
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 110,
+        "layer": "",
+        "name": "MemoryFragment",
+        "persistentUuid": "4b6d40d3-d685-4a00-a5ea-27b9685c1f67",
+        "width": 110,
+        "x": 850,
+        "y": 500,
+        "zOrder": 14,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 172,
+        "layer": "",
+        "name": "Checkpoint",
+        "persistentUuid": "38312eed-27c4-4bd1-bf09-26c6c05a8ede",
+        "width": 172,
+        "x": 1050,
+        "y": 575,
+        "zOrder": 19,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 110,
+        "layer": "",
+        "name": "MemoryFragment",
+        "persistentUuid": "70cb030f-f3f7-44ff-94bc-f75b2cb99933",
+        "width": 110,
+        "x": 1250,
+        "y": 500,
+        "zOrder": 14,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 100,
+        "layer": "",
+        "name": "HealthTalisman",
+        "persistentUuid": "da34e6ab-b01d-40d6-b799-22597224f1bb",
+        "width": 100,
+        "x": 1420,
+        "y": 510,
+        "zOrder": 18,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      },
+      {
+        "angle": 0,
+        "customSize": true,
+        "height": 430,
+        "layer": "",
+        "name": "Portal",
+        "persistentUuid": "ec368ff3-8563-459b-8689-013bb555a359",
+        "width": 430,
+        "x": 1670,
+        "y": 575,
+        "zOrder": 0,
+        "numberProperties": [],
+        "stringProperties": [],
+        "initialVariables": []
+      }
+    ]
+  }
+}

@@ -54,7 +54,7 @@ Configuration locale commune : `git config --local pull.ff only`. Pas de push fo
 |---|---|
 | Scènes distinctes | Travail parallèle autorisé (testé) |
 | Même scène et même feuille d'événements | Un responsable à la fois |
-| External Events distincts | Parallélisme à valider |
+| External Events distincts | Autorisé si préenregistrés et attribués ; BossEvents est réservé à B (Citadelle) |
 | AZRU.json, objets/variables globales, catalogue de ressources | Coordination obligatoire |
 | Même fichier binaire | Un responsable à la fois |
 | Documents distincts | Travail parallèle autorisé |
@@ -79,3 +79,31 @@ Git LFS n'est pas retenu pour l'initialisation. Avant l'import massif, inventori
 - [ ] Revue par l'autre membre.
 
 Le dossier tests/ accueillera les scénarios et résultats de vérifications manuelles, puis d'éventuels tests supplémentaires justifiés par le projet.
+
+## 6. Développement parallèle MVP.06 / MVP.07
+
+Une fois le socle SETUP.05 validé et fusionné, les deux membres partent de **mvp.06-07-setup**, tag créé sur le même commit intégré de main. Consulter [MVP06-07-SETUP.md](MVP06-07-SETUP.md) pour la procédure complète, la recette et les instructions de séparation.
+
+| Périmètre | Membre A — feat/mvp06-tassili | Membre B — feat/mvp07-citadelle |
+|---|---|---|
+| Scène | game/layouts/tassili.json | game/layouts/citadelle.json |
+| Événements externes | aucun fichier spécifique ; groupes dans tassili.json | game/externalEvents/bossevents.json |
+| Documentation | docs/MVP06.md | docs/MVP07.md |
+| Tests spécifiques | tests/test_mvp06_tassili*.py, tests/RECETTE_MVP06.md | tests/test_mvp07_citadelle*.py, tests/RECETTE_MVP07.md |
+
+Les autres fichiers sont gelés : AZRU.json, objets/variables globaux et catalogue des ressources, assets, Djurdjura et autres scènes, dix feuilles communes, documentation/tests/utilitaires communs. Les modifications concernant une plateforme ou un décor spécifiques sont faites dans la scène du membre. Ne pas importer de nouveaux médias dans AZRU.json indépendamment.
+
+GDevelop peut réécrire des fichiers partagés même lorsque l'on ne travaille que dans une scène. Avant tout commit ou PR, sauvegarder puis fermer l'éditeur et vérifier :
+```powershell
+git status --short
+git diff --name-status
+git diff --cached --name-status
+# Membre A :
+py -B tests/check_chapter_scope.py tassili
+# Membre B :
+py -B tests/check_chapter_scope.py citadelle
+```
+
+Le contrôle compare les changements locaux et committés au tag mvp.06-07-setup. Il ne change rien dans le dépôt, signale toute sortie de périmètre et exige que la base soit ancêtre de HEAD. Il ne remplace pas une revue du diff. N'ajouter que les fichiers autorisés, pas de git add . automatique. Les profils de test se créent dans des copies hors dépôt avec tests/preview_chapter.py ; ils ne doivent pas être réinjectés dans les sources.
+
+En cas de besoin de modification partagée : arrêter la tâche concernée, décider en binôme d'un correctif unique, créer une branche fix/ depuis main, relire/fusionner après recette, puis intégrer le même commit de main dans les deux branches. Le contrôle de périmètre peut ensuite être lancé avec --base <commit coordonné> après son intégration. Ne pas fusionner silencieusement des modifications communes concurrentes, ni résoudre un conflit JSON par écrasement global. Après les deux PR de chapitre, effectuer les tests d'intégration depuis main.

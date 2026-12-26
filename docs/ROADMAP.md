@@ -13,6 +13,7 @@ Les trois versions évoluent dans le même dépôt et sur le même socle GDevelo
 | MVP.04 — Progression | Fragments, souvenirs et pages du grimoire, objectifs et accès au chapitre suivant |
 | MVP.04 — Systèmes transversaux | Chronomètres par chapitre, score, meilleur score local persistant, checkpoints, caméra et parallaxe |
 | MVP.05 — Vertical Slice Djurdjura | Parcours de 14 000 px, mécaniques, habillage, tutoriel et HUD V3 sans encadrés ; recette du chapitre |
+| MVP.06-07-SETUP — Socle commun | Ressources déclarées, scènes et HUD préparés, BossEvents, tests et gel des fichiers communs |
 | MVP.06 — Tassili | Nouveau parcours jouable, difficulté croissante, réutilisation des systèmes et HUD |
 | MVP.07 — Citadelle et boss | Dernier chapitre et affrontement final |
 | MVP.08 — Interface, navigation et narration | Interfaces définitives, menus, grimoire, transitions et récit |
@@ -29,12 +30,12 @@ Les systèmes sont d'abord développés dans une portion jouable, puis réutilis
 - Documentation et dix contrôles statiques fournis ; MVP.04 fusionné et tag `mvp.04` publié d'après le bilan du binôme.
 - MVP.05 : construction du Djurdjura exclusivement, en tant que vertical slice. Étendre les décors par modules/duplication horizontale sans étirement, conserver la parallaxe, fixer les limites de caméra et réutiliser les systèmes communs.
 
-### Clôture du MVP.05 et passage au MVP.06
+### Clôture du MVP.05 et préparation du développement parallèle
 
-- Djurdjura construit et documenté : six zones, 14 000 px, deux checkpoints, deux rotors et un gardien, trois fragments, un souvenir optionnel, restauration et vent, pont facultatif, tutoriel Tafsut et HUD graphique V2.
-- 69 contrôles statiques réussis ; recette GDevelop et équilibrage réel à confirmer sur les deux ordinateurs.
-- Fusion de `feat/mvp05-level-gameplay` sur main puis tag `mvp.05` après validation du binôme. Voir [MVP05.md](MVP05.md) et [RECETTE_MVP05.md](../tests/RECETTE_MVP05.md).
-- MVP.06 : construire le Tassili sans reconstruire le socle, diversifier les dangers et introduire progressivement les éléments réservés aux niveaux suivants. Le squelette Tassili n'est pas encore un deuxième niveau jouable.
+- Djurdjura construit et documenté : six zones, 14 000 px, deux checkpoints, deux rotors et un gardien, trois fragments, un souvenir optionnel, restauration et vent, pont facultatif, tutoriel Tafsut et HUD V3 sans encadrés.
+- 69 contrôles statiques réussis et recette validée par le binôme. Voir [MVP05.md](MVP05.md) et [RECETTE_MVP05.md](../tests/RECETTE_MVP05.md).
+- MVP.06-07-SETUP : 142 PNG déclarés, HUD et systèmes liés aux deux scènes, terrains locaux et BossEvents préparés, placements de recette nettoyés ; 106 tests statiques réussis. SETUP.01–04 validés, recette finale SETUP.05 puis fusion et tag commun à effectuer. Voir [MVP06-07-SETUP.md](MVP06-07-SETUP.md).
+- Après validation et fusion, MVP.06 (A, Tassili) et MVP.07 (B, Citadelle) se développent simultanément sur des branches issues du même commit. Réutiliser le socle, ne pas modifier indépendamment les fichiers partagés. Les parcours ne sont pas encore réalisés. Aucun boss à Tassili ; le boss-puzzle final et la dernière intervention de Tafsut appartiennent à Citadelle.
 
 ### Critères pédagogiques à atteindre au MVP
 

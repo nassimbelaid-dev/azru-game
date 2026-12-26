@@ -27,7 +27,7 @@ azru-game/
 │   │   ├── citadelle.json
 │   │   ├── victory.json
 │   │   └── gameover.json
-│   ├── externalEvents/       # feuilles des systèmes communs
+│   ├── externalEvents/       # dix systèmes communs + BossEvents
 │   ├── eventsFunctionsExtensions/
 │   └── assets/
 │       ├── characters/
@@ -67,7 +67,7 @@ Les dossiers vides peuvent contenir un fichier `.gitkeep`. Les retirer au besoin
 | Victory | Écran de victoire |
 | GameOver | Écran de défaite |
 
-Flux cible : MainMenu → Prologue → Djurdjura → Tassili → Citadelle → Victory. Les défaites des chapitres conduisent à GameOver. Les transitions et écrans de résultat sont présents ; Djurdjura est construit au MVP.05, Tassili et Citadelle restent préparatoires jusqu'aux MVP.06 et MVP.07.
+Flux cible : MainMenu → Prologue → Djurdjura → Tassili → Citadelle → Victory. Les défaites des chapitres conduisent à GameOver. Les transitions et écrans de résultat sont présents ; Djurdjura est construit au MVP.05. Après SETUP.05, Tassili et Citadelle possèdent les systèmes communs, leur terrain de départ et HUD, mais restent sans parcours, fragments ni portail placé. Les MVP.06 et MVP.07 compléteront chacun leur scène.
 
 ## 4. Calques des chapitres
 
@@ -82,20 +82,21 @@ Ordre de rendu, du fond vers le premier plan :
 | FG | Décor de premier plan | 1,1 |
 | UI | HUD indépendant de la caméra du monde | Fixe à l'écran |
 
-Le calque de base natif est référencé par une chaîne vide (`""`) dans les événements qui demandent un nom de calque ; ne pas créer de deuxième calque Base. Ces coefficients sont appliqués par CameraEvents sur Djurdjura. Le HUD reste fixe. Les décors étendus et les limites de caméra du Djurdjura sont intégrés au MVP.05.
+Le calque de base natif est référencé par une chaîne vide (`""`) dans les événements qui demandent un nom de calque ; ne pas créer de deuxième calque Base. Ces coefficients sont appliqués par CameraEvents sur les trois chapitres. Le HUD reste fixe. Les décors étendus et les limites de caméra du Djurdjura sont intégrés au MVP.05.
 
 ## 5. Objets, événements et données
 
-- Objets globaux : Itri, plateformes communes, ennemis, dangers, collectibles, pierre ancestrale, portail, checkpoint, VFX et objets graphiques du dossier GameplayHUD.
-- Objets locaux : décors et mécanismes spécifiques au chapitre (dont RestorationBridge à Djurdjura), Tafsut, dialogue contextuel et SessionOverlay ; éléments des menus.
-- Groupes de Djurdjura : Platforms, SolidPlatforms, Enemies, RestorableObjects, Hazards. Les groupes devront être définis dans chaque futur chapitre en fonction de ses objets.
-- Dix feuilles d’événements externes : GameSessionEvents, ScoreEvents, CombatEvents, EnemyEvents, HazardEvents, PlayerEvents, CollectibleEvents, PowerEvents, ProgressionEvents, CameraEvents.
-- Les feuilles communes sont actuellement toutes liées à Djurdjura. ScoreEvents est également lié aux écrans nécessaires au démarrage et au résultat.
+- 31 objets globaux : Itri, anciennes plateformes globales réservées en pratique à Djurdjura, ennemis, dangers, collectibles, pierre ancestrale, portail, checkpoint, VFX et objets graphiques GameplayHUD. Les anciennes plateformes ne sont ni modifiées ni utilisées dans les deux nouveaux chapitres.
+- Objets locaux : décors, sols, plateformes et mécanismes propres à chaque nouveau chapitre ; RestorationBridge et tutoriel Tafsut locaux à Djurdjura ; objets du boss et de l'intervention finale de Tafsut locaux à Citadelle ; SessionOverlay par chapitre.
+- Groupes locaux dans chaque chapitre : Platforms, SolidPlatforms, Enemies, RestorableObjects, Hazards. Les Jumpthru appartiennent à Platforms, non à SolidPlatforms. Tassili exclut CorruptionWave ; Citadelle l'inclut. FallenGuardian et les mécanismes du boss sont exclus des groupes Enemies, Hazards et RestorableObjects.
+- Dix feuilles communes liées dans le même ordre dans les trois scènes : GameSessionEvents, ScoreEvents, CombatEvents, EnemyEvents, HazardEvents, PlayerEvents, CollectibleEvents, PowerEvents, ProgressionEvents, CameraEvents. Des groupes locaux sont intercalés selon la scène. ScoreEvents est également lié aux écrans de démarrage et de résultat.
+- Onzième feuille BossEvents : réservée à Citadelle, entre HazardEvents et PlayerEvents ; groupes natifs vides au setup. Aucun combat final encore implémenté.
 
 | Portée | Données principales |
 |---|---|
 | Globale | Score, BestScore, Health, MaxHealth, WindUnlocked, MemoryDjurdjura, MemoryTassili, MemoryCitadelle, RunResult, ScoreStorage |
-| Scène | TimeLimit, TimeRemaining, GameState, FragmentsRequired, FragmentsCollected, NextScene, FallLimitY, CheckpointX/Y, DamageRequest, HealRequest, FallRequested, RespawnRequested, InteractionConsumed, StateBeforeInput, GrimoireSummary |
+| Scène | TimeLimit, TimeRemaining, GameState, FragmentsRequired, FragmentsCollected, NextScene, FallLimitY, CheckpointX/Y, DamageRequest, HealRequest, FallRequested, RespawnRequested, InteractionConsumed, StateBeforeInput, GrimoireSummary, LevelLeft, LevelRight, CameraRiseLimit, PortalAccessGranted |
+| Scène Citadelle uniquement | BossPurified, TafsutFinalShown |
 | Objet Itri | State, Facing, Invulnerable, AttackId, DashActive, DashSpeed, DashDuration, DashCooldown, NormalMaxSpeed |
 
 Le meilleur score est chargé depuis le stockage local AZRU et mis à jour à l’écran Victory uniquement si le score est supérieur au record. Les données de la nouvelle partie sont réinitialisées dans Prologue, pas à chaque chapitre.
@@ -194,7 +195,7 @@ Le dash horizontal est disponible uniquement après déblocage du vent, depuis I
 - E restaure un objet compatible, non restauré, à portée (350 px), depuis Idle/Run. +50 points ; aucun coût en fragments ni en charges.
 - La pierre globale a UnlocksWind = False par défaut ; l’instance spéciale de Djurdjura est explicitement True.
 - Le pont conserve ses dimensions de surface et ses extrémités après restauration grâce aux groupes locaux de capture/alignement. Il ne débloque pas le vent. Aucun système de charges n’est introduit.
-- Le portail s’ouvre après trois fragments ; E en collision avec le portail permet de passer au chapitre suivant. Les pages du grimoire ne sont pas requises.
+- Le portail s’ouvre après trois fragments si PortalAccessGranted=true ; E en collision avec le portail permet de passer au chapitre suivant selon les conditions d'interaction existantes. Djurdjura et Tassili démarrent avec le verrou à true, Citadelle à false. Les pages du grimoire ne sont pas requises. Le bonus temporel de sortie s'ajoute au score sans le réinitialiser.
 - TimeLimit : 300 s / 420 s / 540 s (Djurdjura / Tassili / Citadelle).
 
 ### Effet de collecte
@@ -204,7 +205,7 @@ Les règles de score, de mémoire et de soins sont inchangées.
 
 ### Couverture et limites
 
-Le socle est conçu pour être réutilisé pour les trois chapitres. Djurdjura est le premier parcours complet (MVP.05). Tassili et Citadelle devront recevoir leurs variables, groupes, objets, liens et HUD pendant les MVP.06 et MVP.07. Les musiques, SFX et interfaces définitives restent à intégrer.
+Le socle est conçu pour être réutilisé pour les trois chapitres. Djurdjura est le premier parcours complet (MVP.05). Tassili et Citadelle disposent déjà de leurs variables, groupes, objets locaux, liens et HUD depuis MVP.06-07-SETUP. Le level design, le boss, les musiques, SFX et interfaces définitives restent à intégrer.
 
 Voir [MVP04.md](MVP04.md) pour la clôture, les décisions et le protocole de recette.
 
@@ -217,7 +218,18 @@ Voir [MVP04.md](MVP04.md) pour la clôture, les décisions et le protocole de re
 - GameplayHUD contient les objets visuels globaux (icônes, textes blancs contour noir de 2 px, cœurs et fragments, sans fond) ; les cinq cœurs et trois fragments sont des instances individuelles avec SlotIndex. Leur animation Full/Empty dépend directement de Health/FragmentsCollected et leur visibilité du maximum/requis. Le HUD n'écrit pas dans les variables de gameplay.
 - Le HUD V3 est directement ancré aux bords de la caméra UI ; les deux panneaux du HUD V2 sont supprimés. Dialogue Tafsut local à droite, décalé sous la barre si la largeur logique est inférieure à 1 170 px. Le record n'est plus affiché en cours de partie, mais reste global et présent sur les écrans de résultat.
 - PurificationEffect : Sprite global (Tween) créé quand l'animation de purification est terminée ; fondu et suppression après 0,5 s ; récompense unique et suppression du gardien.
-- 10 feuilles externes communes conservées, sans nouveau code JavaScript ; les objets spécifiques aux chapitres sont locaux et les groupes doivent être adaptés aux scènes suivantes.
+- 10 feuilles externes communes conservées, sans nouveau code JavaScript ; les objets spécifiques des nouveaux chapitres sont locaux et leurs groupes ont été préparés durant MVP.06-07-SETUP.
 - L'outil de mesure temporaire TerrainProbe a été supprimé de Djurdjura lors de la clôture. Les tests et tutoriels ne dépendent plus de cette instrumentation.
 
-Les positions et paramètres du chapitre sont détaillés dans [MVP05.md](MVP05.md). Protocole manuel : [RECETTE_MVP05.md](../tests/RECETTE_MVP05.md). Les 69 tests statiques réussis ne constituent pas une recette moteur. Au MVP.06, réutiliser les événements communs et instancier le HUD dans Tassili ; ne pas faire une copie complète du level design Djurdjura.
+Les positions et paramètres du chapitre sont détaillés dans [MVP05.md](MVP05.md). Protocole manuel : [RECETTE_MVP05.md](../tests/RECETTE_MVP05.md). Les 69 tests statiques réussis ne constituent pas une recette moteur. Au MVP.06, réutiliser les événements et le HUD déjà instancié dans Tassili ; ne pas faire une copie complète du level design Djurdjura.
+
+## MVP.06-07-SETUP — Socle commun stabilisé
+
+- PowerEvents ne dépend plus de RestorationBridge ; la restauration spécifique du pont est située dans Djurdjura entre capture de géométrie et restauration générique. Le pont et les récompenses validées sont conservés. Le groupe Bridge — Capture Inactive Geometry précède Power — Bridge Restoration, puis PowerEvents, puis Bridge — Align Restored Geometry.
+- Tassili et Citadelle : 420 et 540 s ; trois fragments et une page optionnelle par chapitre ; santé, score (+ bonus temporel), vent et souvenirs conservés à la transition. Les données globales se réinitialisent à Prologue, pas dans GameSessionEvents. BestScore est relu depuis le stockage local.
+- Tassili (9 objets locaux), Citadelle (17), 20 instances de départ chacun : deux sols locaux, Itri, HUD V3 et SessionOverlay. LevelRight=1920, LevelLeft=0, FallLimitY=1000, CameraRiseLimit=300 et spawn initial (270,575). Les sept placements temporaires par scène ont été retirés ; les parcours et leurs limites sont à établir localement.
+- 142 PNG existants déclarés, dont 17 frames du Fallen Guardian, 31 objets globaux, 11 External Events. BossEvents vide, associé à Citadelle ; sept animations natives, sceaux et cœur locaux ; aucun boss, dialogue ni décor spécifique placé. Tafsut est absente de Tassili ; intervention finale réservée à Citadelle.
+- Itri et ses paramètres globaux ne sont pas modifiés. Aucun nouveau JavaScript GDevelop. Les utilitaires Python de tests n'appartiennent pas au jeu ; ils évaluent les contrats et créent des copies de prévisualisation isolées.
+- Option C : aucune exigence supplémentaire liée au vent dans Djurdjura, gérer le cas sans vent dans la future conception de Tassili.
+
+Voir [MVP06-07-SETUP.md](MVP06-07-SETUP.md) pour les contrats complets (transition, boss, prévisualisation isolée, périmètres Git). SETUP.01 à SETUP.04 validés par le binôme ; 106 tests statiques réussis à SETUP.05. La recette finale et la fusion sur main restent à valider. Après fusion et tag, AZRU.json, les systèmes communs, Djurdjura, les ressources et les tests communs sont gelés pour les branches MVP.06 et MVP.07.

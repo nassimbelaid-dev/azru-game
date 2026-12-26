@@ -1,14 +1,14 @@
 {
-  "b": 18,
+  "b": 117,
   "disableInputWhenNotFocused": true,
   "mangledName": "Tassili",
   "name": "Tassili",
-  "r": 33,
+  "r": 229,
   "renderer3DWorldScale": 100,
   "standardSortMethod": true,
   "stopSoundsOnStartup": true,
   "title": "",
-  "v": 26,
+  "v": 185,
   "uiSettings": {
     "grid": false,
     "gridType": "rectangular",
@@ -74,6 +74,32 @@
         },
         {
           "name": "CorruptedOrb"
+        }
+      ]
+    },
+    {
+      "name": "MirroredDecorations",
+      "objects": [
+        {
+          "name": "TassiliSky"
+        },
+        {
+          "name": "TassiliDistantRocks"
+        },
+        {
+          "name": "TassiliCliffs"
+        },
+        {
+          "name": "TassiliRockShelter"
+        },
+        {
+          "name": "TassiliDesertShrub"
+        },
+        {
+          "name": "TassiliSanctuary"
+        },
+        {
+          "name": "TassiliDecorRock"
         }
       ]
     }
@@ -185,7 +211,7 @@
       "name": "LevelRight",
       "persistentUuid": "dc751ea6-cc9a-44b5-8b9c-94935b5cc127",
       "type": "number",
-      "value": 1920
+      "value": 16800
     },
     {
       "name": "CameraRiseLimit",
@@ -557,6 +583,1831 @@
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "fdf5b3ee-b173-4662-97a3-e465ecdafb3a",
+      "width": 930,
+      "x": 1920.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "b332c293-c264-4e9e-bfb9-db8d75ec94a7",
+      "width": 930,
+      "x": 2850.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "a3d525d9-fee5-4b0c-9f87-873aa854a7d2",
+      "width": 930,
+      "x": 3780.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "64ca875b-a7e1-4a87-9473-5f2e62a9c8ec",
+      "width": 930,
+      "x": 4710.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "63c7f471-fb5a-4e59-a79a-136ad43fc45a",
+      "width": 930,
+      "x": 5640.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "319d1840-bfde-42f2-b79d-c6b794b9c42b",
+      "width": 930,
+      "x": 6570.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "14a71347-3f30-46d2-bda8-9b3eda89e7e4",
+      "width": 930,
+      "x": 7500.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "9a7e3cf8-7e20-4f9f-9251-8d0522f92200",
+      "width": 930,
+      "x": 8430.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "5182a44b-bc52-45cf-8021-c85470d0d222",
+      "width": 930,
+      "x": 9360.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "028df600-c0ac-4b32-adc7-818832faa4c2",
+      "width": 930,
+      "x": 10290.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "03a2ae9d-ff82-428f-9424-c879b451ff2c",
+      "width": 930,
+      "x": 11220.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "2f685d58-a9b2-4707-8cc0-b37cb83c9001",
+      "width": 930,
+      "x": 12150.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "e99c423b-dcdb-4747-8d55-083f8680bff4",
+      "width": 930,
+      "x": 13080.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "9247367e-e591-44d0-aa8e-a828e725a2c6",
+      "width": 930,
+      "x": 14010.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "1101f7cc-0e09-4d0d-bc29-c39c805a690b",
+      "width": 930,
+      "x": 14940.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 310,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "5366eded-6b95-400d-8cb8-eda7f3f7c703",
+      "width": 930,
+      "x": 15870.0,
+      "y": 431.560773480663,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 724,
+      "layer": "BG",
+      "name": "TassiliSky",
+      "persistentUuid": "163b8102-b7b8-4599-83aa-e819e15f45f1",
+      "width": 2172,
+      "x": 966.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 724,
+      "layer": "BG",
+      "name": "TassiliSky",
+      "persistentUuid": "d17cea76-5876-4e7c-8ce7-28c33c69e955",
+      "width": 2172,
+      "x": 3137.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "012f7d37-2fa1-4d1b-80df-7cf20d64abd5",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 724,
+      "layer": "BG",
+      "name": "TassiliSky",
+      "persistentUuid": "09a2731b-c96f-4ba2-b777-08697fe239e4",
+      "width": 2172,
+      "x": 5308.0,
+      "y": 362.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 724.0,
+      "layer": "BG",
+      "name": "TassiliDistantRocks",
+      "persistentUuid": "5d695c65-1bc0-4c2f-9c13-84dce9a6745a",
+      "width": 2172.0,
+      "x": 736.0,
+      "y": 458.0,
+      "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 666.08,
+      "layer": "BG",
+      "name": "TassiliDistantRocks",
+      "persistentUuid": "f4391b6f-8ab1-4782-addc-436ea1135bdf",
+      "width": 1998.24,
+      "x": 2820.12,
+      "y": 466.4,
+      "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "34727ecd-22f9-49d8-88a0-a18f8e78510f",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 774.68,
+      "layer": "BG",
+      "name": "TassiliDistantRocks",
+      "persistentUuid": "fb8dadd5-0474-4a8a-baf7-4acfd0a59940",
+      "width": 2324.04,
+      "x": 4980.26,
+      "y": 441.35,
+      "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 724.0,
+      "layer": "BG_Near",
+      "name": "TassiliCliffs",
+      "persistentUuid": "4a6d3a59-f6ec-44d8-8a38-e7493a04f76f",
+      "width": 2172.0,
+      "x": 666.0,
+      "y": 515.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 629.88,
+      "layer": "BG_Near",
+      "name": "TassiliCliffs",
+      "persistentUuid": "c3968591-981f-49b0-8d9d-5fab25c4f143",
+      "width": 1889.64,
+      "x": 2695.82,
+      "y": 485.75,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "0e4953f4-a0ce-439b-ab5c-ed43e0d1673e",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 810.88,
+      "layer": "BG_Near",
+      "name": "TassiliCliffs",
+      "persistentUuid": "2c814f9d-01d0-424c-b95a-2cb853fbad81",
+      "width": 2432.64,
+      "x": 4855.96,
+      "y": 506.0,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 673.32,
+      "layer": "BG_Near",
+      "name": "TassiliCliffs",
+      "persistentUuid": "4d8a3ae0-fb8b-4631-9a04-32dad9521f4f",
+      "width": 2019.96,
+      "x": 7081.26,
+      "y": 463.25,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "0e4953f4-a0ce-439b-ab5c-ed43e0d1673e",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 760.2,
+      "layer": "BG_Near",
+      "name": "TassiliCliffs",
+      "persistentUuid": "fe09d496-ab42-4084-b3e1-da04a8702739",
+      "width": 2280.6,
+      "x": 9230.54,
+      "y": 472.97,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 340.0,
+      "layer": "",
+      "name": "TassiliSanctuary",
+      "persistentUuid": "5f65daaf-2417-41f1-8cff-b6efd96df05e",
+      "width": 510,
+      "x": 1150.0,
+      "y": 445.17578125,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 273.3333333333333,
+      "layer": "",
+      "name": "TassiliSanctuary",
+      "persistentUuid": "f8405e49-bc6a-4539-8d6f-1ce8ac480b28",
+      "width": 410,
+      "x": 11020.0,
+      "y": 470.6315104166667,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "035883dd-52d1-4276-8e37-2581303ab147",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 473.3333333333333,
+      "layer": "",
+      "name": "TassiliSanctuary",
+      "persistentUuid": "43ce53fc-3761-45b1-a6a4-3f0b2a215762",
+      "width": 710,
+      "x": 12450.0,
+      "y": 394.2643229166667,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 313.3333333333333,
+      "layer": "",
+      "name": "TassiliSanctuary",
+      "persistentUuid": "1791ceca-507a-4d3e-b593-23aa6bd3f93b",
+      "width": 470,
+      "x": 15780.0,
+      "y": 455.3580729166667,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "035883dd-52d1-4276-8e37-2581303ab147",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 820.0,
+      "layer": "",
+      "name": "TassiliRockShelter",
+      "persistentUuid": "e35a928d-ce6f-41fb-ab44-dff1e733b824",
+      "width": 1640,
+      "x": 9350.0,
+      "y": 229.71251409244644,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 330.0,
+      "layer": "",
+      "name": "TassiliRockShelter",
+      "persistentUuid": "f4cb446e-2632-4b2a-a492-b0d5f369c639",
+      "width": 660,
+      "x": 10490.0,
+      "y": 436.0428410372041,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6dcbbf32-91e1-401f-9e22-c7814715e9ac",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 77.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "b9091486-1a06-4a76-882a-14fc412e5658",
+      "width": 116,
+      "x": 200.0,
+      "y": 550.3046875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 104.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "2ddd65d8-f952-4ddf-b0b0-821fb6fec9ad",
+      "width": 156,
+      "x": 535.0,
+      "y": 541.7890625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 65.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "4e178467-c2b9-4ce3-a7cc-e78d1922d634",
+      "width": 98,
+      "x": 845.0,
+      "y": 554.13671875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "55128565-f5b4-4bd2-9240-eb85de2ae688",
+      "width": 150,
+      "x": 1450.0,
+      "y": 543.06640625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 66.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "d3f9c755-571e-40e0-93c2-fcc02578cee0",
+      "width": 100,
+      "x": 1630.0,
+      "y": 553.7109375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 82.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "0d580143-1959-440d-94b1-9e2bc8d006fe",
+      "width": 123,
+      "x": 2075.0,
+      "y": 548.814453125,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 60.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "f960cc22-e541-4776-b273-513df9b7a9cb",
+      "width": 90,
+      "x": 2440.0,
+      "y": 555.83984375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 76.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "1288ae0c-3335-43b2-bd95-b8320049e9f7",
+      "width": 115,
+      "x": 2800.0,
+      "y": 550.517578125,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 86.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "f52912c7-4a21-4474-9d3b-93efb870a22d",
+      "width": 130,
+      "x": 3510.0,
+      "y": 547.32421875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 63.333333333333336,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "b0afe2f2-2595-473a-870e-29d934e7ff53",
+      "width": 95,
+      "x": 3910.0,
+      "y": 554.775390625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 106.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "38c3358c-4468-4bed-83ff-1cb84b6aba64",
+      "width": 160,
+      "x": 4650.0,
+      "y": 540.9375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 64.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "85f764c4-90a4-4118-a864-1281d735ef71",
+      "width": 96,
+      "x": 5090.0,
+      "y": 554.5625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 82.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "31d83cc5-f30f-487f-bc4a-4bbfeeb3ac3c",
+      "width": 124,
+      "x": 5570.0,
+      "y": 548.6015625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 69.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "8a649d80-9172-4de5-b20e-1a61f770836b",
+      "width": 104,
+      "x": 6200.0,
+      "y": 552.859375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 54.666666666666664,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "19ca50a8-2e50-4b6c-98d7-84eab8747dd1",
+      "width": 82,
+      "x": 6580.0,
+      "y": 557.54296875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 98.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "177464df-5e89-4758-a4d9-f37832e34112",
+      "width": 148,
+      "x": 7450.0,
+      "y": 543.4921875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 70.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "0fbd87be-c6ad-4778-a597-615b5b7ed9a7",
+      "width": 105,
+      "x": 7950.0,
+      "y": 552.646484375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 85.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "11a0e684-9a08-4e8f-bdf2-5234ff9912ce",
+      "width": 128,
+      "x": 8805.0,
+      "y": 547.75,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 64.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "daf9a2bb-6c0e-41e9-bfe3-368faa00c06c",
+      "width": 96,
+      "x": 10195.0,
+      "y": 554.5625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 92.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "4fcb2d2f-0545-42f7-b128-70603794d7ea",
+      "width": 138,
+      "x": 10700.0,
+      "y": 545.62109375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 82.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "52ee60a9-d49b-45eb-b0ea-7c694395d987",
+      "width": 124,
+      "x": 11310.0,
+      "y": 548.6015625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 61.333333333333336,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "9d18b287-4a5d-4cc3-970d-85c3edb7ded3",
+      "width": 92,
+      "x": 11790.0,
+      "y": 555.4140625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 88.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "85369605-044d-45a5-b3d5-e999512c2857",
+      "width": 132,
+      "x": 12690.0,
+      "y": 546.8984375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 66.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "056644ab-8a3f-4201-90e6-f589bc24daa4",
+      "width": 100,
+      "x": 13250.0,
+      "y": 553.7109375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 98.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "019587a7-7c61-4f78-82de-e91f71fe57a6",
+      "width": 148,
+      "x": 13940.0,
+      "y": 543.4921875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 82.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "7b6d5904-5e3c-4d86-97d2-79f9bb38c57e",
+      "width": 124,
+      "x": 14350.0,
+      "y": 548.6015625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 63.333333333333336,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "15dcd3bf-1120-48d7-8ce7-601420b50e87",
+      "width": 95,
+      "x": 15020.0,
+      "y": 554.775390625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 92.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "734abe37-e7b9-40ae-99a3-d71bef144e30",
+      "width": 138,
+      "x": 15460.0,
+      "y": 545.62109375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 73.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "05a5e23a-9635-410b-a8d9-40d2c5f6260e",
+      "width": 110,
+      "x": 16140.0,
+      "y": 551.58203125,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 86.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "be0b45fa-e631-4ab5-9638-209e0ccc5f76",
+      "width": 130,
+      "x": 16610.0,
+      "y": 547.32421875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 105.0,
+      "layer": "",
+      "name": "TassiliDecorRock",
+      "persistentUuid": "a52e62ae-398f-41a5-a2b0-85bbaf8264df",
+      "width": 105,
+      "x": 1770.0,
+      "y": 539.4138755980862,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 88.0,
+      "layer": "",
+      "name": "TassiliDecorRock",
+      "persistentUuid": "67dbc0c9-7930-4704-9a76-bfd1132fb8d0",
+      "width": 88,
+      "x": 3440.0,
+      "y": 545.1754385964912,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 118.0,
+      "layer": "",
+      "name": "TassiliDecorRock",
+      "persistentUuid": "30def9f4-79a0-4842-9081-926c4e4d4358",
+      "width": 118,
+      "x": 7310.0,
+      "y": 535.0079744816587,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 83.0,
+      "layer": "",
+      "name": "TassiliDecorRock",
+      "persistentUuid": "4f8feab9-fd60-47dc-823c-1df308bad334",
+      "width": 83,
+      "x": 12850.0,
+      "y": 546.8700159489633,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "f438f947-179e-484e-b627-061bba417b08",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 126.66666666666667,
+      "layer": "FG",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "087189c9-8eec-4a1d-b1f7-c9cac54852b1",
+      "width": 190,
+      "x": 651.0000000000001,
+      "y": 678.55078125,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100.0,
+      "layer": "FG",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "9cbbe174-17e4-4df9-9922-e0e25be9b5de",
+      "width": 150,
+      "x": 2532.0,
+      "y": 687.06640625,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 143.33333333333334,
+      "layer": "FG",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "030c8891-b683-4729-878b-b0bd57a16710",
+      "width": 215,
+      "x": 4644.0,
+      "y": 673.228515625,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 106.66666666666667,
+      "layer": "FG",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "c4b25b9a-5386-4658-9d96-8bf8bf4b48ef",
+      "width": 160,
+      "x": 7053.000000000001,
+      "y": 684.9375,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 116.66666666666667,
+      "layer": "FG",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "ee5a5173-be0f-4bab-a176-666b160589d7",
+      "width": 175,
+      "x": 8912.0,
+      "y": 681.744140625,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 126.66666666666667,
+      "layer": "FG",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "fdec1dd1-932f-492e-b630-28f09d7ec5d2",
+      "width": 190,
+      "x": 11266.000000000002,
+      "y": 678.55078125,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 104.0,
+      "layer": "FG",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "9bd79aeb-7cc3-4f2e-a2df-70095639a49e",
+      "width": 156,
+      "x": 13818.000000000002,
+      "y": 685.7890625,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 136.66666666666666,
+      "layer": "FG",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "8e16dce0-9ba0-4edc-b166-0b7be3a04ae8",
+      "width": 205,
+      "x": 16590.0,
+      "y": 675.357421875,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110.0,
+      "layer": "FG",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "84c46e39-7611-4abf-8fee-d647b65fe9b9",
+      "width": 165,
+      "x": 17987.0,
+      "y": 683.873046875,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 230.0,
+      "layer": "",
+      "name": "TassiliRockShelter",
+      "persistentUuid": "e5aabfff-0c07-43c3-b58f-c97c888ed861",
+      "width": 460,
+      "x": 2200.0,
+      "y": 478.1510710259301,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6dcbbf32-91e1-401f-9e22-c7814715e9ac",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 225.0,
+      "layer": "",
+      "name": "TassiliRockShelter",
+      "persistentUuid": "3addb26c-3f29-4997-b8e7-c0e73dc43b45",
+      "width": 450,
+      "x": 4250.0,
+      "y": 480.25648252536644,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 210.0,
+      "layer": "",
+      "name": "TassiliRockShelter",
+      "persistentUuid": "1240b3c0-9e6f-49ef-b6bc-76b87d3c973d",
+      "width": 420,
+      "x": 6650.0,
+      "y": 486.5727170236753,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6dcbbf32-91e1-401f-9e22-c7814715e9ac",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 190.0,
+      "layer": "",
+      "name": "TassiliRockShelter",
+      "persistentUuid": "f495e898-e212-4a80-8c5d-96ca2dff532b",
+      "width": 380,
+      "x": 8170.0,
+      "y": 494.99436302142055,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6dcbbf32-91e1-401f-9e22-c7814715e9ac",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 225.0,
+      "layer": "",
+      "name": "TassiliRockShelter",
+      "persistentUuid": "04092a03-43b6-42bd-b6f8-c0f3b9b096a6",
+      "width": 450,
+      "x": 14800.0,
+      "y": 480.25648252536644,
+      "zOrder": -3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 66.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "492355da-1a7c-4687-97d1-46a2c60e5860",
+      "width": 100,
+      "x": 360.0,
+      "y": 553.7109375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 77.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "3e64ea06-c481-4d30-8fd7-d74905a8d5db",
+      "width": 116,
+      "x": 680.0,
+      "y": 550.3046875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 58.666666666666664,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "1dac52e1-dc7f-4097-826c-0be325a16db2",
+      "width": 88,
+      "x": 1840.0,
+      "y": 556.265625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 85.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "7a1aee9c-978a-46db-aaaa-da332ed850c2",
+      "width": 128,
+      "x": 2280.0,
+      "y": 547.75,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 88.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "32af87b2-4b3a-4e5a-8a65-52e1063828cf",
+      "width": 132,
+      "x": 3060.0,
+      "y": 546.8984375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 62.666666666666664,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "145a8675-fddd-4534-b42a-9fdc1f2e5b36",
+      "width": 94,
+      "x": 3280.0,
+      "y": 554.98828125,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 77.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "35efb944-5587-4c1c-9886-afe66ceb0d3d",
+      "width": 116,
+      "x": 3770.0,
+      "y": 550.3046875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 66.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "d97c28b4-8462-4c74-a1d5-4a3aa01a2b69",
+      "width": 100,
+      "x": 4440.0,
+      "y": 553.7109375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 73.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "050228bb-c7f3-4ec6-9c09-66428c8dcc6c",
+      "width": 110,
+      "x": 5310.0,
+      "y": 551.58203125,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 70.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "85f3b69f-42af-422c-95dd-7cff8ce9b894",
+      "width": 105,
+      "x": 5850.0,
+      "y": 552.646484375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 54.666666666666664,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "d2617867-b513-40c9-8da9-6d52158c3206",
+      "width": 82,
+      "x": 6050.0,
+      "y": 557.54296875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 93.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "8135e864-5190-48c6-a9f2-603f9451efab",
+      "width": 140,
+      "x": 6900.0,
+      "y": 545.1953125,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 60.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "1d752675-fa58-49cf-82d6-fd2213dbafd4",
+      "width": 90,
+      "x": 7160.0,
+      "y": 555.83984375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 76.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "af213bcb-3ae9-4a53-aba7-ef95fd9f28aa",
+      "width": 115,
+      "x": 8460.0,
+      "y": 550.517578125,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 58.666666666666664,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "3fe7cf95-c93b-486d-9ed0-e2df84f643c9",
+      "width": 88,
+      "x": 9910.0,
+      "y": 556.265625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 70.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "14056aa1-345a-49e3-9f05-eebd45ac3721",
+      "width": 105,
+      "x": 10920.0,
+      "y": 552.646484375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 86.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "68e9e31e-3a93-4002-a279-a92dcdb89487",
+      "width": 130,
+      "x": 11610.0,
+      "y": 547.32421875,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 62.666666666666664,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "c08f6d32-0092-4bb1-a8a8-f752da73abc2",
+      "width": 94,
+      "x": 12020.0,
+      "y": 554.98828125,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 76.66666666666667,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "f5442ddb-d429-45c9-8b67-5ef834c579e5",
+      "width": 115,
+      "x": 13590.0,
+      "y": 550.517578125,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 68.0,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "31af701d-2e43-444f-a024-3243643455b9",
+      "width": 102,
+      "x": 14560.0,
+      "y": 553.28515625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 57.333333333333336,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "40baa557-5c5f-4fe4-a1e3-578fbbe240fe",
+      "width": 86,
+      "x": 16000.0,
+      "y": 556.69140625,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 81.33333333333333,
+      "layer": "",
+      "name": "TassiliDesertShrub",
+      "persistentUuid": "36401923-ee72-4127-8ede-4438514a428c",
+      "width": 122,
+      "x": 16480.0,
+      "y": 549.02734375,
+      "zOrder": -1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": true
+        }
+      ]
     }
   ],
   "objects": [
@@ -749,7 +2600,14 @@
       "persistentUuid": "6698d395-50ad-49e7-b9fa-092af9a45d69",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "012f7d37-2fa1-4d1b-80df-7cf20d64abd5",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -810,7 +2668,14 @@
       "persistentUuid": "cf8745c4-ff17-4efc-89ea-1a94aca14596",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "34727ecd-22f9-49d8-88a0-a18f8e78510f",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -871,7 +2736,14 @@
       "persistentUuid": "ce0b1e4e-93da-4554-920d-c330c8159875",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "0e4953f4-a0ce-439b-ab5c-ed43e0d1673e",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -932,7 +2804,14 @@
       "persistentUuid": "2a251a12-9e02-4404-add3-ad701f335bc2",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6dcbbf32-91e1-401f-9e22-c7814715e9ac",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -993,7 +2872,14 @@
       "persistentUuid": "39ffdb20-c0d8-49db-8c8b-1dbe0c17722c",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "6bff122e-8e23-497f-bbef-7eab10fc4796",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -1054,7 +2940,14 @@
       "persistentUuid": "3a0d5270-1f90-423d-87da-094faf2e3d0c",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "035883dd-52d1-4276-8e37-2581303ab147",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -1107,6 +3000,74 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TassiliDecorRock",
+      "persistentUuid": "02e44166-cbb8-483e-829c-704ad774da82",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "MirrorX",
+          "persistentUuid": "f438f947-179e-484e-b627-061bba417b08",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/tassili/terrain/sandstone_rock.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 627,
+                    "y": 627
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 520,
+                        "y": 244
+                      },
+                      {
+                        "x": 734,
+                        "y": 244
+                      },
+                      {
+                        "x": 734,
+                        "y": 400
+                      },
+                      {
+                        "x": 520,
+                        "y": 400
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -1138,10 +3099,70 @@
       },
       {
         "objectName": "TassiliSanctuary"
+      },
+      {
+        "objectName": "TassiliDecorRock"
       }
     ]
   },
   "events": [
+    {
+      "colorB": 133,
+      "colorG": 177,
+      "colorR": 80,
+      "creationTime": 0,
+      "name": "Environment — Initialize Decorations",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "MirroredDecorations",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "MirroredDecorations",
+                    "MirrorX",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "FlippableCapability::FlippableBehavior::FlipX"
+                  },
+                  "parameters": [
+                    "MirroredDecorations",
+                    "Flippable",
+                    "yes"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
     {
       "type": "BuiltinCommonInstructions::Link",
       "include": {

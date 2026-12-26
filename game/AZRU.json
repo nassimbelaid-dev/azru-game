@@ -859,6 +859,22 @@
         "name": "assets/ui/icons/grimoire.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/environments/tassili/terrain/sandstone_ground.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/tassili/terrain/sandstone_ground.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/environments/citadelle/terrain/stone_ground.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/environments/citadelle/terrain/stone_ground.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },

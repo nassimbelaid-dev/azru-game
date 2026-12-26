@@ -54,3 +54,67 @@ Vérifications fonctionnelles GDevelop à faire par le binôme :
 - Portail fermé avec 0 à 2 fragments, ouvert avec 3, interaction E vers Tassili. Aucun nouveau prérequis de vent.
 - Pause/grimoire, dégâts/chute/checkpoint et conservation des données globales.
 - Tassili et Citadelle restent des squelettes dans ce lot. Leur aperçu fonctionnel et celui du verrou final seront validés après SETUP.03/04.
+
+## SETUP.03 — Préparation technique des chapitres
+
+SETUP.02 : les neuf scénarios fonctionnels ont été validés par le binôme dans GDevelop.
+
+### Configuration des scènes
+
+| Paramètre | Tassili | Citadelle |
+|---|---|---|
+| TimeLimit / TimeRemaining | 420 | 540 |
+| FragmentsRequired / FragmentsCollected | 3 / 0 | 3 / 0 |
+| NextScene | Citadelle | Victory |
+| PortalAccessGranted | true | false |
+| GameState / StateBeforeInput | Playing | Playing |
+| Spawn Itri / checkpoint initial | (270, 575) | (270, 575) |
+| LevelLeft / LevelRight (provisoires) | 0 / 2200 | 0 / 2200 |
+| CameraRiseLimit / FallLimitY | 300 / 1000 | 300 / 1000 |
+
+Chaque scène dispose des 20 variables de scène communes (dont PortalAccessGranted, sans TutorialHint). Les UUID de TimeLimit, TimeRemaining, PortalAccessGranted et de l'instance Itri préexistants sont conservés.
+
+Les dix feuilles communes sont liées dans le même ordre qu'à Djurdjura. Les deux groupes locaux `Terrain — Horizontal Bounds` et `UI — Session Status` sont repris à l'identique, respectivement avant et après CameraEvents. Les 17 instances UI (dont SessionOverlay et 16 instances HUD) ont des UUID d'instance propres ; les valeurs SlotIndex et leurs identifiants d'override sont conservés. Le SessionOverlay est un objet local dans chaque scène et n'est pas un dialogue de Tafsut. Aucun tutoriel ni personnage Tafsut n'a été importé.
+
+### Sols locaux et recette provisoire
+
+Le sol physique est nécessaire pour prévisualiser les systèmes. Deux ressources sont donc déclarées dès SETUP.03, en anticipation de SETUP.04 :
+
+- assets/environments/tassili/terrain/sandstone_ground.png
+- assets/environments/citadelle/terrain/stone_ground.png
+
+Les objets locaux TassiliGroundSprite et CitadelleGroundSprite utilisent le comportement natif Platform (NormalPlatform), avec des masques rectangles adaptés à la surface opaque réelle de leurs textures (Y sprite 335 et 306 respectivement). Les deux groupes Platforms et SolidPlatforms contiennent uniquement le sol local à cette étape. Aucun objet global de terrain n'est utilisé dans les deux nouvelles scènes. Les plateformes supplémentaires seront ajoutées durant SETUP.04.
+
+Les groupes Enemies, Hazards et RestorableObjects sont définis localement. Tassili exclut CorruptionWave du groupe Hazards, Citadelle l'inclut. FallenGuardian reste exclu d'Enemies. Aucun objet local de Djurdjura n'y est référencé.
+
+Deux modules de sol de 960 × 320 sont placés sur X=0–1920 avec surface Y=575. La limite provisoire du monde est X=2200 afin de permettre la recette de chute à droite. Le placement de départ et de réapparition est X=270, Y=575.
+
+Sept instances ordinaires sont placées provisoirement sur ce sol, exclusivement pour tester les systèmes :
+
+| Objet | X | Y | Rôle |
+|---|---:|---:|---|
+| MemoryFragment I | 450 | 500 | Collecte |
+| GrimoirePage | 650 | 500 | Souvenir du chapitre (MemoryChapter attribué à la scène) |
+| MemoryFragment II | 850 | 500 | Collecte |
+| Checkpoint | 1050 | 575 | Activation et réapparition |
+| MemoryFragment III | 1250 | 500 | Collecte |
+| HealthTalisman | 1420 | 510 | Soin si vie non pleine |
+| Portal | 1670 | 575 | Transition et verrouillage de la victoire |
+
+Chaque scène compte ainsi 27 instances : Itri, deux sols, sept objets de recette et 17 instances UI. Aucune mécanique ni variable de triche, aucun événement de simulation, aucun changement des règles globales. Les sept placements de recette et la marge de chute seront retirés ou reconduits explicitement comme éléments du socle à la stabilisation SETUP.05 ; ils ne constituent pas le parcours définitif. Les futurs membres composeront entièrement les parcours et leurs limites propres en MVP.06/07.
+
+Le panneau et les menus de session restent identiques au HUD V3. Les décors ne sont pas préparés à cette étape.
+
+### Recette fonctionnelle SETUP.03
+
+1. Aperçu Tassili directement : Itri apparaît sur le terrain, sans chute automatique ; son attaque, ses déplacements et son saut fonctionnent. HUD 07:00, 0/3, cinq cœurs sur une nouvelle prévisualisation.
+2. Aperçu Citadelle directement : même logique, chronomètre 09:00, sans Tafsut, portail verrouillé.
+3. Dans Tassili, ouvrir pause et grimoire, vérifier le gel du chronomètre et la reprise. Collecter la page et vérifier que Tassili (pas Djurdjura) est indiqué comme souvenir retrouvé.
+4. Collecter les trois fragments (100 pts chacun), activer le checkpoint, constater le portail ouvert ; E fait passer vers Citadelle.
+5. À l'arrivée en Citadelle, vérifier que score, PV, vent et souvenirs globaux persistent ; chronomètre 09:00, fragments à 0, checkpoint au spawn. Collecter la page Citadelle et vérifier le grimoire.
+6. En Citadelle, collecter trois fragments : le portail doit rester fermé ; E ne doit pas déclencher la victoire. Aucun boss ni accès final n'est implémenté.
+7. Tester la chute au-delà de l'extrémité du sol (X>1920) : un PV perdu, respawn au checkpoint activé ou au spawn.
+8. Si un aperçu lancé depuis Djurdjura possède le vent, tester le Dash après la transition vers Tassili. Une prévisualisation directe d'une scène débute avec WindUnlocked=false par défaut ; ce n'est pas une régression.
+9. Si nécessaire, utiliser le débogueur de prévisualisation pour consulter les variables globales et locales ; n'enregistrer aucun changement permanent de variables pour simuler le boss.
+
+Les 76 tests existants sont conservés sans modification ; neuf tests supplémentaires vérifient les contrats des scènes, leur HUD, leurs groupes, leurs objets locaux et l'absence de tutoriel. Les objets de recette ne sont pas imposés comme futurs placements définitifs par ces tests.

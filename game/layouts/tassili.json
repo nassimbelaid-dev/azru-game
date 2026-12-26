@@ -27,7 +27,54 @@
     "gameEditorMode": "instances-editor",
     "editorMode": "2d-editor"
   },
-  "objectsGroups": [],
+  "objectsGroups": [
+    {
+      "name": "Platforms",
+      "objects": [
+        {
+          "name": "TassiliGroundSprite"
+        }
+      ]
+    },
+    {
+      "name": "SolidPlatforms",
+      "objects": [
+        {
+          "name": "TassiliGroundSprite"
+        }
+      ]
+    },
+    {
+      "name": "Enemies",
+      "objects": [
+        {
+          "name": "StoneGuardian"
+        },
+        {
+          "name": "FlyingSpirit"
+        }
+      ]
+    },
+    {
+      "name": "RestorableObjects",
+      "objects": [
+        {
+          "name": "RestorationStone"
+        }
+      ]
+    },
+    {
+      "name": "Hazards",
+      "objects": [
+        {
+          "name": "CorruptedRotor"
+        },
+        {
+          "name": "CorruptedOrb"
+        }
+      ]
+    }
+  ],
   "variables": [
     {
       "name": "TimeLimit",
@@ -36,10 +83,112 @@
       "value": 420
     },
     {
+      "name": "FragmentsRequired",
+      "persistentUuid": "d2c9fdff-1bf2-4144-8965-f862e5cb0f48",
+      "type": "number",
+      "value": 3
+    },
+    {
+      "name": "NextScene",
+      "persistentUuid": "2ea8abed-31a0-48bc-aa4d-68237c2f21d8",
+      "type": "string",
+      "value": "Citadelle"
+    },
+    {
+      "name": "FallLimitY",
+      "persistentUuid": "021f3a33-e9e5-45e4-a53e-c25486aafa7a",
+      "type": "number",
+      "value": 1000
+    },
+    {
+      "name": "GameState",
+      "persistentUuid": "9cbb58b3-4ea8-4b8e-9b09-a91c061bcce0",
+      "type": "string",
+      "value": "Playing"
+    },
+    {
+      "name": "FragmentsCollected",
+      "persistentUuid": "a7243965-c7bf-4de3-88cd-c4dc3fd4db9d",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "CheckpointX",
+      "persistentUuid": "1ed72c13-2d1c-4d88-aede-7498617dadca",
+      "type": "number",
+      "value": 270
+    },
+    {
+      "name": "CheckpointY",
+      "persistentUuid": "9ee40c38-e9dc-45e7-9ebd-ac8d0c5f1ba1",
+      "type": "number",
+      "value": 575
+    },
+    {
+      "name": "DamageRequest",
+      "persistentUuid": "4b35602f-dd51-44ae-9821-e08bee48a114",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "HealRequest",
+      "persistentUuid": "2673a044-2f5a-41af-90c7-d32f2127e336",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "FallRequested",
+      "persistentUuid": "405c53a9-ba21-4d67-ace5-5e4b0a229c8f",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "RespawnRequested",
+      "persistentUuid": "cf062124-3e89-4fe4-ba2f-ac17e99205d1",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "InteractionConsumed",
+      "persistentUuid": "87b85cb2-0339-4212-b8b3-7f061694b9b5",
+      "type": "boolean",
+      "value": false
+    },
+    {
       "name": "TimeRemaining",
       "persistentUuid": "2f09ebc2-439d-4456-9942-82ba9acacc22",
       "type": "number",
       "value": 420
+    },
+    {
+      "name": "StateBeforeInput",
+      "persistentUuid": "17d30e5f-20a6-4232-8f25-b0409998af70",
+      "type": "string",
+      "value": "Playing"
+    },
+    {
+      "name": "GrimoireSummary",
+      "persistentUuid": "780e50cc-eb6e-4ac2-9664-deacf3ea05c0",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "LevelLeft",
+      "persistentUuid": "2d01562b-094a-405c-9054-386c3ab38d36",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "LevelRight",
+      "persistentUuid": "dc751ea6-cc9a-44b5-8b9c-94935b5cc127",
+      "type": "number",
+      "value": 2200
+    },
+    {
+      "name": "CameraRiseLimit",
+      "persistentUuid": "8abf1801-672b-4bf9-a6df-d80232251943",
+      "type": "number",
+      "value": 300
     },
     {
       "name": "PortalAccessGranted",
@@ -59,18 +208,1571 @@
       "persistentUuid": "eed3a86d-5abf-4fd1-8913-7b0ed2c44f55",
       "width": 350,
       "x": 270,
-      "y": 600,
+      "y": 575,
       "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 320,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "71b1d970-e7bb-4e30-ad5e-468240659892",
+      "width": 960,
+      "x": 0,
+      "y": 426.9337016574585,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 320,
+      "layer": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "26718d18-82fe-4f3d-a9a1-5f53eb7b7310",
+      "width": 960,
+      "x": 960,
+      "y": 426.9337016574585,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "cc8e1fb9-41e7-4544-82e0-71812d812be5",
+      "width": 110,
+      "x": 450,
+      "y": 500,
+      "zOrder": 14,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 112,
+      "layer": "",
+      "name": "GrimoirePage",
+      "persistentUuid": "c913a0f9-b1cc-4c6e-a012-7b0483c9de66",
+      "width": 112,
+      "x": 650,
+      "y": 500,
+      "zOrder": 17,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "MemoryChapter",
+          "persistentUuid": "1fb09029-8dcb-4150-ba22-893a771eaf1d",
+          "type": "string",
+          "value": "Tassili"
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "37f4cc66-a1b4-4947-950f-e279d42fd14e",
+      "width": 110,
+      "x": 850,
+      "y": 500,
+      "zOrder": 14,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 172,
+      "layer": "",
+      "name": "Checkpoint",
+      "persistentUuid": "5b1ae1e2-b7fa-4ab3-b516-c0b5d2cfe9cb",
+      "width": 172,
+      "x": 1050,
+      "y": 575,
+      "zOrder": 19,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 110,
+      "layer": "",
+      "name": "MemoryFragment",
+      "persistentUuid": "901559e3-8fc4-48e9-af82-c1e20d875af6",
+      "width": 110,
+      "x": 1250,
+      "y": 500,
+      "zOrder": 14,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 100,
+      "layer": "",
+      "name": "HealthTalisman",
+      "persistentUuid": "fd02a0f2-60df-4c30-88fd-5b4db8bc8c47",
+      "width": 100,
+      "x": 1420,
+      "y": 510,
+      "zOrder": 18,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 430,
+      "layer": "",
+      "name": "Portal",
+      "persistentUuid": "7af8b6ef-528c-40a3-a46e-95abee819ee2",
+      "width": 430,
+      "x": 1670,
+      "y": 575,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "SessionOverlay",
+      "persistentUuid": "a7b4c525-8ba3-45c8-bdec-203539f44fab",
+      "width": 0,
+      "x": 24,
+      "y": 129,
+      "zOrder": 101,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "d7366755-3018-4a65-9eef-d57d8f8ebda7",
+      "width": 40,
+      "x": 347,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "3868e18a-e0cb-4268-a9f2-d5c9c1bf8609",
+      "width": 40,
+      "x": 383,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "f0749a64-c27f-434b-afb5-d56aaeac7bf4",
+      "width": 40,
+      "x": 419,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "9d944ee4-dfe8-4991-b04e-c90a7de9bbcd",
+      "width": 40,
+      "x": 455,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDHeart",
+      "persistentUuid": "e403e22d-e53e-466a-b54f-26022851fd36",
+      "width": 40,
+      "x": 491,
+      "y": 18,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "236f4553-9408-59a5-ae8a-33a222a9a2a7",
+          "type": "number",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDFragment",
+      "persistentUuid": "90c122f5-7631-4272-bc1e-ce30a7686cd4",
+      "width": 40,
+      "x": 347,
+      "y": 58,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "f1fb80a0-9226-58f4-ae23-a4b1007a55a8",
+          "type": "number",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDFragment",
+      "persistentUuid": "78b66983-bc84-4041-a277-6e5eacd697f6",
+      "width": 40,
+      "x": 383,
+      "y": 58,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "f1fb80a0-9226-58f4-ae23-a4b1007a55a8",
+          "type": "number",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 40,
+      "layer": "UI",
+      "name": "HUDFragment",
+      "persistentUuid": "d8343884-9837-43b7-aee1-523895210da6",
+      "width": 40,
+      "x": 419,
+      "y": 58,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "SlotIndex",
+          "persistentUuid": "f1fb80a0-9226-58f4-ae23-a4b1007a55a8",
+          "type": "number",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 37.458432304038006,
+      "layer": "UI",
+      "name": "HUDTimerIcon",
+      "persistentUuid": "b95600ae-8e3b-4758-9bed-ddd19aeb8ee0",
+      "width": 38,
+      "x": 164,
+      "y": 20,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDTimerText",
+      "persistentUuid": "f6bf5401-e73d-4e38-a69a-13ba7de633dd",
+      "width": 0,
+      "x": 205,
+      "y": 24,
+      "zOrder": 92,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDFragmentCount",
+      "persistentUuid": "35fb0641-78fc-4a04-be3e-1f3eb794081f",
+      "width": 0,
+      "x": 467,
+      "y": 66,
+      "zOrder": 92,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDScoreText",
+      "persistentUuid": "6b214773-af1c-4e3f-b3c4-f9f22dd2b9b2",
+      "width": 0,
+      "x": 169,
+      "y": 67,
+      "zOrder": 92,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 32,
+      "layer": "UI",
+      "name": "HUDPauseIcon",
+      "persistentUuid": "19280988-a957-4b8a-9c64-57b14731b828",
+      "width": 32,
+      "x": 23,
+      "y": 20,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDPauseKey",
+      "persistentUuid": "26697594-c0c4-4152-9ac4-ecbbfa206af4",
+      "width": 0,
+      "x": 58,
+      "y": 26,
+      "zOrder": 92,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 32,
+      "layer": "UI",
+      "name": "HUDGrimoireIcon",
+      "persistentUuid": "f8276068-3ba0-4e6d-8b95-3aae1b798ef5",
+      "width": 32,
+      "x": 23,
+      "y": 61,
+      "zOrder": 91,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "layer": "UI",
+      "name": "HUDGrimoireKey",
+      "persistentUuid": "c83dddc4-3e7c-4a07-af1e-cbfb5bf3fd20",
+      "width": 0,
+      "x": 58,
+      "y": 67,
+      "zOrder": 92,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
     }
   ],
-  "objects": [],
+  "objects": [
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TassiliGroundSprite",
+      "persistentUuid": "3b0be465-fac2-4d03-a9aa-d5efab83f141",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior",
+          "canBeGrabbed": true,
+          "platformType": "NormalPlatform",
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/environments/tassili/terrain/sandstone_ground.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 335
+                      },
+                      {
+                        "x": 2172,
+                        "y": 335
+                      },
+                      {
+                        "x": 2172,
+                        "y": 724
+                      },
+                      {
+                        "x": 0,
+                        "y": 724
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": true,
+      "italic": false,
+      "name": "SessionOverlay",
+      "persistentUuid": "3a3702a1-eafc-4ffa-84c7-2b62b163edba",
+      "smoothed": false,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 28,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": true,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": false,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 28,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    }
+  ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "TassiliGroundSprite"
+      },
+      {
+        "objectName": "SessionOverlay"
+      }
+    ]
   },
-  "events": [],
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "GameSessionEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "ScoreEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "CombatEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "EnemyEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "HazardEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "PlayerEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "CollectibleEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "PowerEvents"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "ProgressionEvents"
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Terrain — Horizontal Bounds",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "Itri.X()",
+                "<",
+                "LevelLeft + Itri.Width() * 70 / 1024"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Itri",
+                "=",
+                "LevelLeft + Itri.Width() * 70 / 1024"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
+              },
+              "parameters": [
+                "Itri",
+                "PlatformerObject",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "Itri.X()",
+                ">",
+                "LevelRight - Itri.Width() * 70 / 1024"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Itri",
+                "=",
+                "LevelRight - Itri.Width() * 70 / 1024"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
+              },
+              "parameters": [
+                "Itri",
+                "PlatformerObject",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "CameraEvents"
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "UI — Session Status",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDPauseIcon",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 23",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 20"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDPauseKey",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 58",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 26"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDGrimoireIcon",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 23",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 61"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDGrimoireKey",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 58",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 67"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDTimerIcon",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 164",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 20"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDTimerText",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 205",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 24"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDScoreText",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 169",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 67"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDFragmentCount",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 467",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 66"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 24",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 129"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "HUDTimerText",
+                "Text",
+                "=",
+                "SubStr(ToString(100 + floor(ceil(TimeRemaining) / 60)), 1, 2) + \":\" + SubStr(ToString(100 + ceil(TimeRemaining) - 60 * floor(ceil(TimeRemaining) / 60)), 1, 2)"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "HUDFragmentCount",
+                "Text",
+                "=",
+                "ToString(FragmentsCollected) + \"/\" + ToString(FragmentsRequired)"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "HUDScoreText",
+                "Text",
+                "=",
+                "\"Score  \" + ToString(Score)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "HUDHeart",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDHeart",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 347 + (HUDHeart.Variable(SlotIndex) - 1) * 36",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 18"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "SlotIndex",
+                    "<=",
+                    "Health"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "Animation",
+                    "=",
+                    "\"Full\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "SlotIndex",
+                    ">",
+                    "Health"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "Animation",
+                    "=",
+                    "\"Empty\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "SlotIndex",
+                    "<=",
+                    "MaxHealth"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDHeart",
+                    "SlotIndex",
+                    ">",
+                    "MaxHealth"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "HUDHeart"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "HUDFragment",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "HUDFragment",
+                "=",
+                "CameraCenterX(\"UI\",0) - CameraWidth(\"UI\",0)/2 + 347 + (HUDFragment.Variable(SlotIndex) - 1) * 36",
+                "=",
+                "CameraCenterY(\"UI\",0) - CameraHeight(\"UI\",0)/2 + 58"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "SlotIndex",
+                    "<=",
+                    "FragmentsCollected"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "Animation",
+                    "=",
+                    "\"Full\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "SlotIndex",
+                    ">",
+                    "FragmentsCollected"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "Animation",
+                    "=",
+                    "\"Empty\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "SlotIndex",
+                    "<=",
+                    "FragmentsRequired"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VarObjet"
+                  },
+                  "parameters": [
+                    "HUDFragment",
+                    "SlotIndex",
+                    ">",
+                    "FragmentsRequired"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "HUDFragment"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Playing\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Paused\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"PAUSE\" + NewLine() + \"Échap : reprendre\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Dialogue\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"DIALOGUE\" + NewLine() + \"Échap : reprendre\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Grimoire\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "GrimoireSummary",
+                "=",
+                "\"GRIMOIRE\" + NewLine()"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryDjurdjura",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Djurdjura : souvenir retrouvé\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryDjurdjura",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Djurdjura : souvenir à découvrir\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryTassili",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Tassili : souvenir retrouvé\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryTassili",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Tassili : souvenir à découvrir\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryCitadelle",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Citadelle : souvenir retrouvé\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "MemoryCitadelle",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GrimoireSummary",
+                    "=",
+                    "GrimoireSummary + \"Citadelle : souvenir à découvrir\" + NewLine()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "SessionOverlay",
+                    "Text",
+                    "=",
+                    "GrimoireSummary + \"G / Échap : fermer\""
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Defeat\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"DÉFAITE\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Transition\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"CHAPITRE TERMINÉ\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "\"Victory\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "SessionOverlay",
+                "Text",
+                "=",
+                "\"VICTOIRE\""
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    }
+  ],
   "layers": [
     {
       "ambientLightColorB": 200,
